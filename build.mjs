@@ -3,7 +3,7 @@ import fs from 'node:fs'; import path from 'node:path'; import { createRequire }
 import { webcrypto as wc } from 'node:crypto'; import { pathToFileURL } from 'node:url';
 import QR from 'qrcode';
 const { chromium } = createRequire('/opt/node-tools/node_modules/')('playwright');
-const BASE = (process.env.BASE_URL || 'https://jonarvin.github.io/fallet-grynnan/').replace(/\/?$/, '/');
+const BASE = (process.env.BASE_URL || 'https://jonarvin.github.io/murdermystery/').replace(/\/?$/, '/');
 const only = (process.argv.find(a => a.startsWith('--only=')) || '').slice(7);
 const want = s => !only || only === s;
 const CODES = {
