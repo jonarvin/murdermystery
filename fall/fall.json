@@ -1,128 +1,273 @@
 {
-  "titel": "Exempelfallet",
-  "slug": "exempel",
-  "kort": "Ett litet övningsfall som visar hur mallen fungerar.",
-  "myndighet": "Exempelpolisen",
-  "arende": "EX-2025-001",
-  "ingress": [
-    "Direktör Berg hittades död i biblioteket klockan nio på kvällen.",
-    "Tre personer fanns i huset. Alla säger att de var någon annanstans."
+ "titel": "Fallet Vakaren",
+ "slug": "vakaren",
+ "kort": "Fem ensamma människor har dött i en by i Norrlands inland. Någon har suttit hos dem hela natten. Svår.",
+ "myndighet": "Inlandspolisen",
+ "arende": "IP-2026-1122-05",
+ "ingress": [
+  "I Tysttjärn bor sextioen människor på vintern. För ett år sedan var de sextiosex.",
+  "Fem av dem har hittats döda i sina hem. Vid varje säng stod en stol, och på stolen hade någon suttit hela natten. Tidningarna kallar honom Vakaren.",
+  "Sju personer hade nyckel till alla husen. En av dem är död. Kvar är sex, och alla sex har alibi. Ni är inkallade för att gå igenom utredningen en sista gång."
+ ],
+ "regler": [
+  [
+   "Läs kuvert A.",
+   "Dela upp handlingarna och berätta för varandra vad ni ser."
   ],
-  "regler": [
-    [
-      "Läs kuvert A.",
-      "Där finns koden till mobilen."
-    ],
-    [
-      "Öppna mobilen.",
-      "Koden går att räkna ut."
-    ],
-    [
-      "Väck åtal",
-      "när alla är eniga."
-    ]
+  [
+   "Öppna mobilen.",
+   "Den tillhörde Ebba Norén. Koden går att räkna ut."
   ],
-  "kuvert": [
-    {
-      "id": "a",
-      "namn": "Kuvert A",
-      "text": "Rapport och beslag."
-    },
-    {
-      "id": "b",
-      "namn": "Kuvert B",
-      "text": "Öppnas med lösenordet ni hittar i mobilen.",
-      "textOppen": "Kompletterande handling.",
-      "kod": "KORPEN"
-    }
+  [
+   "Bryt kuvert B och C.",
+   "Lösenorden finns i det ni redan har. Varje del ändrar bilden."
   ],
-  "mobil": {
-    "rubrik": "Direktör Bergs mobil",
-    "text": "Låg i jackfickan. Låst med fyrsiffrig kod.",
-    "kod": "1874",
-    "datum": "Måndag 3 mars",
-    "tapet": "bakgrund-mobil",
-    "notiser": [
-      [
-        "meddelanden",
-        "Meddelanden",
-        "Nytt meddelande",
-        "20:41"
-      ]
-    ]
-  },
-  "lasta": {
-    "anteckning": "UGGLA"
-  },
-  "personer": [
-    {
-      "id": "alva",
-      "namn": "Alva Ek",
-      "roll": "41 år, bibliotekarie"
-    },
-    {
-      "id": "bo",
-      "namn": "Bo Lind",
-      "roll": "58 år, trädgårdsmästare"
-    },
-    {
-      "id": "cleo",
-      "namn": "Cleo Ask",
-      "roll": "33 år, sekreterare"
-    }
+  [
+   "Följ länkarna.",
+   "Webbplatserna i handlingarna är en del av utredningen. Ljud finns, men allt går att lösa utan."
   ],
-  "atal": [
-    {
-      "typ": "person",
-      "fraga": "Vem dödade direktör Berg?",
-      "svar": "Cleo Ask"
-    },
-    {
-      "typ": "val",
-      "fraga": "Vilket föremål användes?",
-      "alternativ": [
-        "Ljusstaken",
-        "Brevpressen",
-        "Eldgaffeln"
-      ],
-      "svar": "Ljusstaken"
-    }
-  ],
-  "faser": [
-    "a",
-    "mobil",
-    "b"
-  ],
-  "slutsatser": [
-    {
-      "id": "foremal",
-      "text": "Ljusstaken saknar damm och har fått ny plats",
-      "faser": [
-        "a"
-      ],
-      "nodvandig": true,
-      "svarar": [
-        2
-      ]
-    },
-    {
-      "id": "mote",
-      "text": "Mördaren hade lånat biblioteksnyckeln",
-      "faser": [
-        "mobil"
-      ],
-      "nodvandig": true
-    },
-    {
-      "id": "vem",
-      "text": "Nyckelkvittensen visar vem som hade nyckeln",
-      "faser": [
-        "b"
-      ],
-      "nodvandig": true,
-      "svarar": [
-        1
-      ]
-    }
+  [
+   "Väck åtal",
+   "när alla är eniga. Ta ledtrådar om ni kör fast. Och släck inte."
   ]
+ ],
+ "kuvert": [
+  {
+   "id": "a",
+   "namn": "Kuvert A",
+   "text": "Rapporter, förhör och fynd från Tysttjärn. Börja här."
+  },
+  {
+   "id": "b",
+   "namn": "Kuvert B",
+   "text": "Kompletterande utredning, 30 november. Lösenordet skrev Ebba på luckan till vinden.",
+   "textOppen": "Kompletterande utredning, 30 november.",
+   "kod": "KOM IGEN ALDRIG"
+  },
+  {
+   "id": "c",
+   "namn": "Kuvert C",
+   "text": "Teknikerns material, 3 december. Fem siffror: antalet vekbitar på fatet, plats för plats i den ordning de dog.",
+   "textOppen": "Teknikerns material, 3 december.",
+   "kod": "78708"
+  }
+ ],
+ "mobil": {
+  "rubrik": "Ebba Noréns mobil",
+  "text": "Låg på golvet bredvid sängen, med skärmen nedåt. Låst med fyrsiffrig kod.",
+  "kod": "2140",
+  "datum": "Söndag 22 november",
+  "tapet": "bakgrund-mobil",
+  "notiser": [
+   [
+    "samtal",
+    "Samtal",
+    "Missat samtal: Rut",
+    "08:05"
+   ],
+   [
+    "samtal",
+    "Samtal",
+    "Missat samtal: Gunvor",
+    "08:16"
+   ],
+   [
+    "meddelanden",
+    "Morgonringningen",
+    "Ebba, nu ringer jag.",
+    "08:15"
+   ],
+   [
+    "rost",
+    "Röstmeddelande",
+    "Nytt röstmeddelande",
+    "08:17"
+   ]
+  ],
+  "felkod": [
+   "Fel kod.",
+   "Fel kod. Lyssna bättre.",
+   "Fortfarande fel. Det är sent.",
+   "Fel kod. Hör ni forsen?"
+  ]
+ },
+ "lasta": {
+  "anteckning": "LAVSKRIKA",
+  "studio": "VK0317116"
+ },
+ "personer": [
+  {
+   "id": "alma",
+   "namn": "Alma Rönnlund",
+   "roll": "86 år, död 6 januari"
+  },
+  {
+   "id": "birger",
+   "namn": "Birger Stenmark",
+   "roll": "79 år, död 14 maj"
+  },
+  {
+   "id": "ebba",
+   "namn": "Ebba Norén",
+   "roll": "37 år, ljudtekniker och poddare, död 22 november"
+  },
+  {
+   "id": "gunvor",
+   "namn": "Gunvor Hellman",
+   "roll": "70 år, pensionerad lärare"
+  },
+  {
+   "id": "josef",
+   "namn": "Josef Wikander",
+   "roll": "54 år, begravningsentreprenör"
+  },
+  {
+   "id": "katarina",
+   "namn": "Katarina Sund",
+   "roll": "48 år, komminister"
+  },
+  {
+   "id": "malin",
+   "namn": "Malin Rönnlund",
+   "roll": "43 år, undersköterska i hemtjänsten"
+  },
+  {
+   "id": "pontus",
+   "namn": "Pontus Ahl",
+   "roll": "29 år, plogförare och larmtekniker"
+  },
+  {
+   "id": "roland",
+   "namn": "Roland Lundmark",
+   "roll": "64 år, lantbrevbärare, död 1 november"
+  },
+  {
+   "id": "siv",
+   "namn": "Siv Åkerlind",
+   "roll": "72 år, före detta telefonist, död 13 september"
+  },
+  {
+   "id": "torbjorn",
+   "namn": "Torbjörn Lundmark",
+   "roll": "51 år, skogsarbetare och jaktledare"
+  }
+ ],
+ "atal": [
+  {
+   "typ": "person",
+   "fraga": "Vem dödade Alma Rönnlund?",
+   "svar": "Roland Lundmark"
+  },
+  {
+   "typ": "person",
+   "fraga": "Vem dödade Roland Lundmark?",
+   "svar": "Malin Rönnlund"
+  },
+  {
+   "typ": "person",
+   "fraga": "Vem dödade Ebba Norén?",
+   "svar": "Malin Rönnlund"
+  },
+  {
+   "typ": "val",
+   "fraga": "Hur tog sig gärningspersonen till Kantorsgården den 21 november?",
+   "alternativ": [
+    "Med bil längs Byvägen",
+    "Med spark längs Byvägen",
+    "Till fots över isen",
+    "Med skoter genom skogen",
+    "Personen fanns redan i huset"
+   ],
+   "svar": "Till fots över isen"
+  },
+  {
+   "typ": "val",
+   "fraga": "Varför dog Roland Lundmark?",
+   "alternativ": [
+    "Han var ensam och passade in i Vakarens mönster",
+    "Han hade räknat ut vem Vakaren var",
+    "Någon ville komma åt arvet efter honom",
+    "Någon ville hämnas ett av Vakarens offer",
+    "Han visste vem som körde på Linnea Ahl"
+   ],
+   "svar": "Han visste vem som körde på Linnea Ahl"
+  }
+ ],
+ "faser": [
+  "a",
+  "mobil",
+  "b",
+  "c"
+ ],
+ "slutsatser": [
+  {
+   "id": "snon",
+   "text": "Den som dödade Roland lämnade huset före 22.40",
+   "faser": [
+    "a"
+   ],
+   "nodvandig": true
+  },
+  {
+   "id": "samtalet",
+   "text": "Pontus satt i telefon hemifrån när Roland dog, och stegen på Ebbas vind upphörde samma natt",
+   "faser": [
+    "mobil"
+   ],
+   "nodvandig": true
+  },
+  {
+   "id": "tidningen",
+   "text": "Plats 4 följer tidningens felaktiga beskrivning: någon annan än Vakaren dödade Roland",
+   "faser": [
+    "b"
+   ],
+   "nodvandig": true
+  },
+  {
+   "id": "boken",
+   "text": "Numren i boken är Rolands sorteringsfack: han var Vakaren",
+   "faser": [
+    "c"
+   ],
+   "nodvandig": true,
+   "svarar": [
+    1
+   ]
+  },
+  {
+   "id": "nitton",
+   "text": "Gästen var Almas anhörig, kom från norra stranden och skulle vara tillbaka till två. Josef och Torbjörn frias av bommens kamera",
+   "faser": [
+    "c"
+   ],
+   "nodvandig": true,
+   "svarar": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "isen",
+   "text": "Isen bar den 20 november",
+   "faser": [
+    "c"
+   ],
+   "nodvandig": true,
+   "svarar": [
+    4
+   ]
+  },
+  {
+   "id": "motivet",
+   "text": "Roland såg den skadade bilen den 12 december 2025, och körjournalen visar vem som körde",
+   "faser": [
+    "c"
+   ],
+   "nodvandig": true,
+   "svarar": [
+    5
+   ]
+  }
+ ]
 }
