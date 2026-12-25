@@ -68,10 +68,28 @@ function show(k, i) {
   const f = $('r-frame'), d = e.docs[i];
   frameH = (d.html.match(/<section[^>]*class="[^"]*\bsheet\b/g) || [1]).length * 1154 + 31;
   f.title = d.title;
-  f.onload = () => { fit(); f.contentDocument?.fonts?.ready.then(fit); };
+  f.onload = () => { fit(); ruler(f.contentDocument, /a1[48]/.test(d.html.match(/<section[^>]*class="([^"]*)/)?.[1] || '')); f.contentDocument?.fonts?.ready.then(fit); };
   f.srcdoc = `<!doctype html><html lang="sv"><meta charset="utf-8"><base target="_blank"><link rel="stylesheet" href="${new URL('lib/fonts.css', location.href).href}"><style>${e.css}body{background:#4a545e;overflow:hidden}</style>${d.html}<style>${FLOW}</style>`;
   canFlow = /class="sheet police/.test(d.html) && !/class="sheet police a14/.test(d.html);
   $('r-body').scrollTo(0, 0); fit();
+}
+// Linjal på kartor och ritningar: tryck på två punkter så dras en linje.
+let ruling = false;
+function ruler(doc, on) {
+  const b = $('r-rule'), u = $('r-undo'), tip = $('r-tip'), sheet = doc?.querySelector('.sheet');
+  ruling = false; b.hidden = !(on && sheet); u.hidden = tip.hidden = true; b.setAttribute('aria-pressed', 'false');
+  if (b.hidden) return;
+  const NS = 'http://www.w3.org/2000/svg', svg = doc.createElementNS(NS, 'svg'), lines = []; let start = null;
+  svg.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:99'; sheet.append(svg);
+  const mk = (t, a) => { const n = doc.createElementNS(NS, t); for (const k in a) n.setAttribute(k, a[k]); svg.append(n); };
+  const draw = () => { svg.replaceChildren();
+    for (const [x1, y1, x2, y2] of lines) { mk('line', { x1, y1, x2, y2, stroke: '#d3122a', 'stroke-width': 1.4 }); mk('circle', { cx: x1, cy: y1, r: 3, fill: 'none', stroke: '#d3122a' }); mk('circle', { cx: x2, cy: y2, r: 3, fill: 'none', stroke: '#d3122a' }); }
+    if (start) mk('circle', { cx: start[0], cy: start[1], r: 5, fill: 'none', stroke: '#d3122a', 'stroke-width': 2 });
+    tip.textContent = start ? 'Tryck på den andra punkten.' : 'Tryck på två punkter så dras en linje.'; u.hidden = !(ruling && (lines.length || start)); };
+  sheet.addEventListener('click', e => { if (!ruling) return; const r = sheet.getBoundingClientRect(), p = [e.clientX - r.left, e.clientY - r.top];
+    if (start) { lines.push([...start, ...p]); start = null; } else start = p; draw(); });
+  b.onclick = () => { ruling = !ruling; start = null; b.setAttribute('aria-pressed', ruling); tip.hidden = !ruling; draw(); };
+  u.onclick = () => { if (start) start = null; else lines.pop(); draw(); };
 }
 function fit() {
   const fl = flowing(), doc = $('r-frame').contentDocument;
