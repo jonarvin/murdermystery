@@ -23,7 +23,7 @@ $('f').onsubmit = async e => {
     const ok = (await Promise.all([unlock('svar1', vem), unlock('svar2', t), unlock('svar3', n)])).filter(Boolean).length;
     set(K + '-forsok', (+get(K + '-forsok') || 0) + 1); rakna();
     if (ok === 3) { const kod = normCode(vem) + t + n; if (await slut(kod, true)) { set(K, kod); r.textContent = ''; } else r.textContent = 'Alla tre är rätt, men slutet kunde inte öppnas. Ladda om sidan.'; }
-    else r.textContent = ok === 0 ? 'Inget av de tre svaren är rätt. Åklagaren skickar tillbaka akten.' : `${ok} av 3 svar är rätt. Det räcker inte för åtal.`;
+    else r.textContent = 'Åtalet håller inte. Gå igenom bevisen en gång till och lämna in på nytt när ni är eniga.';
   } catch (err) { r.textContent = err.message; }
   $('prova').disabled = false;
 };
