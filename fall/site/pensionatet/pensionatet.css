@@ -1,0 +1,29 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+:root{--red:#94301f;--green:#234a47;--cream:#fbf4e6;--ink:#2d2723}
+body{margin:0;background:var(--cream);color:var(--ink);font:18px/1.65 'Source Serif 4',serif}
+.hero{position:relative;height:min(78vh,720px);min-height:430px;overflow:hidden;background:#5d7d80}
+.hero>img{width:100%;height:100%;object-fit:cover;display:block}
+.plate{position:absolute;left:50%;bottom:0;transform:translateX(-50%);background:var(--cream);text-align:center;padding:30px 56px 8px;width:min(640px,92vw)}
+.plate p{margin:0}.est{color:var(--red);font-style:italic}
+h1{font:700 clamp(38px,6.4vw,62px)/1.05 'Playfair Display',serif;color:var(--green);margin:2px 0 8px;text-wrap:balance}
+h2{font:700 clamp(31px,4.4vw,44px)/1.15 'Playfair Display',serif;color:var(--red);margin:0 0 20px;text-wrap:balance}
+h3{font:700 23px/1.2 'Playfair Display',serif;color:var(--green);margin:0 0 6px}
+nav{position:sticky;top:0;z-index:2;background:var(--cream);display:flex;justify-content:center;gap:4px 6px;flex-wrap:nowrap;overflow-x:auto;border-bottom:1px solid #d9c9a8;padding:0 12px}
+nav a{color:var(--green);text-decoration:none;padding:14px 12px;white-space:nowrap}nav a:hover{color:var(--red);text-decoration:underline;text-underline-offset:5px}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.notice{background:var(--green);color:#fff;margin:0;padding:14px 20px;text-align:center}
+main{max-width:1060px;margin:0 auto;padding:0 24px}
+section{padding:72px 0 0}
+.text{max-width:660px;margin-left:auto;margin-right:auto}.text p{margin:0 0 16px}p.text{margin-top:26px;margin-bottom:0}div.text{margin-top:34px}
+.big{font-size:25px;line-height:1.45;color:var(--green)}
+#rum>h2,#farjan>h2,#familjen>h2{text-align:center}
+.rooms{display:grid;grid-template-columns:repeat(3,1fr);border-block:2px solid var(--green)}
+.rooms article{padding:26px 26px 22px}.rooms article+article{border-left:1px solid #d9c9a8}.rooms p{margin:0}
+.no{font:700 74px/1 'Playfair Display',serif;color:var(--red);display:block;margin-bottom:6px}
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:52px;align-items:center}.split svg{width:100%;display:block}
+.split.rev{grid-template-columns:1fr 240px}.split.rev svg{order:2}.split p{margin:0 0 14px}
+.tt{max-width:660px;margin:26px auto 0;overflow-x:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}caption{font-style:italic;text-align:left;padding-bottom:8px}th{text-align:left;color:var(--green);border-bottom:2px solid var(--green);padding:8px 10px 8px 0;line-height:1.3}td{border-bottom:1px solid #d9c9a8;padding:11px 10px 11px 0}
+.fam{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}figure{margin:0}.fam img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}figcaption{padding-top:12px;line-height:1.5}figcaption b{display:block;font:700 21px/1.3 'Playfair Display',serif;color:var(--green)}
+footer{margin-top:80px;background:var(--green);color:#fff;text-align:center;padding:36px 20px}footer p{margin:0 0 4px}.fine{font-size:14px;opacity:.85;margin-top:14px!important}
+@media(max-width:760px){section{padding-top:52px}.rooms,.fam{grid-template-columns:1fr}.rooms article+article{border:0;border-top:1px solid #d9c9a8}.split,.split.rev{grid-template-columns:1fr;gap:24px}.split.rev svg{order:0;max-width:190px;margin:0 auto}nav{justify-content:flex-start}.plate{padding:22px 18px 6px}.fam figure{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:start}figcaption{padding:0}main{padding:0 18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

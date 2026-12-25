@@ -1,91 +1,135 @@
 {
-  "titel": "Exempelfallet",
-  "slug": "exempel",
-  "kort": "Ett litet övningsfall som visar hur mallen fungerar.",
-  "myndighet": "Exempelpolisen",
-  "arende": "EX-2025-001",
+  "titel": "Fallet Grynnan",
+  "slug": "grynnan",
+  "kort": "En pensionatsägare hittas död i kallbadhuset på en ö. Ingen färja gick den natten.",
+  "myndighet": "Kustpolisen Väst",
+  "arende": "KV-2025-1026-07",
   "ingress": [
-    "Direktör Berg hittades död i biblioteket klockan nio på kvällen.",
-    "Tre personer fanns i huset. Alla säger att de var någon annanstans."
+    "Natten till söndagen den 26 oktober 2025 dog Henrik Wallgren i kallbadhuset på Stora Grynnan. Ingen färja gick. Sex personer fanns kvar på pensionatet.",
+    "En av dem är anhållen, och i morgon ska det avgöras om hon häktas. Kriminalinspektör Eva Strandh är inte säker på att det är rätt person. Hon vill att ni går igenom allt en gång till."
   ],
   "regler": [
     [
-      "Läs kuvert A.",
-      "Där finns koden till mobilen."
+      "Börja med kuvert A.",
+      "Läs det här i mobilen, ingen utskrift behövs. På sjökortet finns en linjal."
     ],
     [
       "Öppna mobilen.",
-      "Koden går att räkna ut."
+      "Den är låst. Koden går att räkna ut, den behöver inte gissas."
+    ],
+    [
+      "Sök själva.",
+      "Webbadresser, nummer och namn i dokumenten går att använda på riktigt."
+    ],
+    [
+      "Lita på bevis, inte på folk.",
+      "Sex personer har pratat med polisen. Alla har inte sagt allt."
     ],
     [
       "Väck åtal",
-      "när alla är eniga."
+      "när ni kan säga vem, när och varför. Räkna med 2–3 timmar, 1–6 spelare."
     ]
   ],
   "kuvert": [
     {
       "id": "a",
       "namn": "Kuvert A",
-      "text": "Rapport och beslag."
+      "text": "Förundersökningen så långt: rapporter, förhör och bevismaterial."
     },
     {
       "id": "b",
       "namn": "Kuvert B",
-      "text": "Öppnas med lösenordet ni hittar i mobilen.",
-      "textOppen": "Kompletterande handling.",
-      "kod": "KORPEN"
+      "text": "Handlingar från tisdagen den 28 oktober. Kuvertet öppnas med samma kod som mobilen.",
+      "textOppen": "Nya förhör och kompletterande undersökningar.",
+      "kod": "1409"
     }
   ],
   "mobil": {
-    "rubrik": "Direktör Bergs mobil",
-    "text": "Låg i jackfickan. Låst med fyrsiffrig kod.",
-    "kod": "1874",
-    "datum": "Måndag 3 mars",
+    "rubrik": "Henrik Wallgrens mobil",
+    "text": "Låg på laddning på kontoret. Låst med fyrsiffrig kod.",
+    "kod": "1409",
+    "datum": "Onsdag 29 oktober",
     "tapet": "bakgrund-mobil",
     "notiser": [
       [
         "meddelanden",
         "Meddelanden",
-        "Nytt meddelande",
-        "20:41"
+        "Nya meddelanden. Lås upp för att läsa.",
+        "måndag"
+      ],
+      [
+        "samtal",
+        "Missade samtal",
+        "Du har missade samtal",
+        "måndag"
+      ],
+      [
+        "halsa",
+        "Hälsa",
+        "Dags för medicin. Morgon, 1 tablett.",
+        "08:00"
       ]
+    ],
+    "felkod": [
+      "Fel kod.",
+      "Fortfarande fel kod.",
+      "Fel igen. Kriminalteknikern har redan provat 1234.",
+      "Nej. Telefonen har tålamod. Har du?",
+      "Fel kod. Gissa mindre, läs mer.",
+      "Fel. Det finns tiotusen möjligheter. Någon har redan berättat hur han tänkte."
     ]
   },
   "lasta": {
-    "anteckning": "UGGLA"
+    "anteckning": "SJHL",
+    "deposition": "VENDELA38"
   },
   "personer": [
     {
-      "id": "alva",
-      "namn": "Alva Ek",
-      "roll": "41 år, bibliotekarie"
+      "id": "agneta",
+      "namn": "Agneta Wallgren",
+      "roll": "55 år, hustru och delägare"
     },
     {
-      "id": "bo",
-      "namn": "Bo Lind",
-      "roll": "58 år, trädgårdsmästare"
+      "id": "simon",
+      "namn": "Simon Wallgren",
+      "roll": "27 år, son och kock"
     },
     {
-      "id": "cleo",
-      "namn": "Cleo Ask",
-      "roll": "33 år, sekreterare"
+      "id": "rolf",
+      "namn": "Rolf Edsberg",
+      "roll": "65 år, granne och fiskare"
+    },
+    {
+      "id": "mira",
+      "namn": "Mira Holst",
+      "roll": "34 år, gäst, journalist"
+    },
+    {
+      "id": "cecilia",
+      "namn": "Cecilia Brandt",
+      "roll": "56 år, gäst, vd"
+    },
+    {
+      "id": "jonas",
+      "namn": "Jonas Tegner",
+      "roll": "44 år, gäst, fastighetsutvecklare"
     }
   ],
   "atal": [
     {
       "typ": "person",
-      "fraga": "Vem dödade direktör Berg?",
-      "svar": "Cleo Ask"
+      "fraga": "Vem dödade Henrik Wallgren?",
+      "svar": "Cecilia Brandt"
     },
     {
-      "typ": "val",
-      "fraga": "Vilket föremål användes?",
-      "alternativ": [
-        "Ljusstaken",
-        "Brevpressen",
-        "Eldgaffeln"
-      ],
-      "svar": "Ljusstaken"
+      "typ": "tid",
+      "fraga": "Vad visade golvuret i salongen när Henrik dog?",
+      "svar": "03:41"
+    },
+    {
+      "typ": "text",
+      "fraga": "Vad hette den person i efternamn som ägde Vendela tillsammans med Henrik?",
+      "svar": "Norling"
     }
   ],
   "faser": [
@@ -95,8 +139,8 @@
   ],
   "slutsatser": [
     {
-      "id": "foremal",
-      "text": "Ljusstaken saknar damm och har fått ny plats",
+      "id": "timmen",
+      "text": "02:00–03:00 inträffade två gånger; dödstiden är den andra",
       "faser": [
         "a"
       ],
@@ -106,23 +150,34 @@
       ]
     },
     {
-      "id": "mote",
-      "text": "Mördaren hade lånat biblioteksnyckeln",
+      "id": "garningsperson",
+      "text": "Rum 2 öppnas direkt efter offrets kort; lappens handstil är protokollförarens",
       "faser": [
-        "mobil"
-      ],
-      "nodvandig": true
-    },
-    {
-      "id": "vem",
-      "text": "Nyckelkvittensen visar vem som hade nyckeln",
-      "faser": [
-        "b"
+        "a"
       ],
       "nodvandig": true,
       "svarar": [
         1
       ]
+    },
+    {
+      "id": "motiv",
+      "text": "Kompanjonen från 1996 hette Norling och visste att pojken sov ombord",
+      "faser": [
+        "mobil"
+      ],
+      "nodvandig": true,
+      "svarar": [
+        3
+      ]
+    },
+    {
+      "id": "friade",
+      "text": "De andra fem har alibi för rätt timme",
+      "faser": [
+        "b"
+      ],
+      "nodvandig": false
     }
   ]
 }
