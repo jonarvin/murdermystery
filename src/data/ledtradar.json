@@ -1,0 +1,163 @@
+{
+ "delar": [
+  {
+   "namn": "Med kuvert A",
+   "problem": [
+    {
+     "id": "kod",
+     "rubrik": "Mobilens kod",
+     "steg": [
+      "Henrik använde samma kod till allting. Någon som levde nära honom har berättat för polisen hur han själv beskrev den. Läs förhöret med Agneta.",
+      "Hon trodde att han menade bröllopet, men det gjorde han inte. Vad gick till botten på riktigt? Titta på vad han bar i plånboken.",
+      "Koden är ett datum: dag och månad. Tidningsartikeln skriver inte ut det, men den säger vilken veckodag det gällde, och tidningens eget datum står högst upp.",
+      "Tidningen kom ut måndagen den 16 september 1996. Vendela sjönk natten till lördagen, alltså den 14 september. Koden är 1409."
+     ]
+    },
+    {
+     "id": "kuvertb",
+     "rubrik": "Kuvert B",
+     "steg": [
+      "Lås upp mobilen först. Det finns ingen separat gåta till kuvertet.",
+      "Kuvert B öppnas på utredningsportalen med samma kod som mobilen.",
+      "Koden är 1409."
+     ]
+    }
+   ]
+  },
+  {
+   "namn": "När mobilen är öppen",
+   "problem": [
+    {
+     "id": "anteckning",
+     "rubrik": "Den låsta anteckningen",
+     "steg": [
+      "Ledtråden vid låset talar om ”henne”. Det är ingen människa. Vad kallar sjöfolk för hon?",
+      "Ett fartyg har en anropssignal på fyra bokstäver. Leta bland Henriks bilder efter ett foto där signalen syns.",
+      "På fotot av Vendela hänger fyra flaggor. De läses uppifrån och ned. En tabell över flaggorna finns i pensionatets broschyr i kuvert A.",
+      "Flaggorna betyder S, J, H och L. Skriv SJHL."
+     ]
+    },
+    {
+     "id": "deposition",
+     "rubrik": "Lådan i Skärgårdsarkivet",
+     "steg": [
+      "Ni behöver två saker: ett nummer och ett lösenord. Numret finns i Henriks mejl. Lösenordet beskriver han i den låsta anteckningen.",
+      "Adressen till arkivet står i mejlet och i anteckningen. ”Hon” är fortfarande samma hon. Djupet hittar ni på sjökortet i kuvert A.",
+      "Lägg en linjal mellan fyren och kyrkan och en annan mellan kallbadhuset och Måsskärs båk. Använd de röda punkterna. Läs siffran där linjerna korsar varandra.",
+      "Siffran är 38. Depositionen har nummer 2025-117 och lösenordet är VENDELA38."
+     ]
+    },
+    {
+     "id": "lapp",
+     "rubrik": "Den osignerade lappen",
+     "steg": [
+      "Fotot av lappen finns bland Henriks bilder. Den har ingen underskrift, men den är skriven för hand. Vilka handskrivna saker finns i kuvert A?",
+      "Lägg lappen bredvid gästboken och protokollet från kortspelet. Se på formen, inte på innehållet.",
+      "Protokollet är skrivet av en enda person hela kvällen. Vem det var framgår av förhören.",
+      "Det är Cecilia Brandts handstil. Samma hand har skrivit lappen, kortprotokollet och hennes hälsning i gästboken."
+     ]
+    },
+    {
+     "id": "tider",
+     "rubrik": "Tider som inte går ihop",
+     "steg": [
+      "Ställ två saker bredvid varandra: när Henrik dog enligt hans klocka, och vad som hänger på väggen i Jonas bild från salongen. Hur kan båda stämma?",
+      "Titta på golvuret i den bilden och i teknikerns foto av salongen på söndagen. Jämför båda med tiden då fotot togs. Läs sedan de små notiserna i Grynnebladet från den 25 oktober 2025.",
+      "Natten till den 26 oktober ställdes klockorna om från sommartid till vintertid. Klockan 03.00 blev den 02.00 igen, så alla klockslag mellan 02.00 och 02.59 inträffade två gånger. Mobiler, passersystem och aktivitetsklockor ställer om sig själva. Ett golvur gör det inte.",
+      "Selfien togs och kortpartiet bröts den första gången klockan var kvart i tre. Henrik dog 02.41 den andra gången, nästan en timme senare. Då var kortspelet slut sedan länge, och spelarna har inte alibi för varandra."
+     ]
+    },
+    {
+     "id": "logg",
+     "rubrik": "Passerloggen",
+     "steg": [
+      "Polisen har sorterat loggen på ett visst sätt för att den ska bli lättare att läsa. Vad händer med kolumnen längst till vänster?",
+      "Löpnumret ökar alltid med ett. Skriv om loggen i nummerordning och se var klockslagen hoppar bakåt.",
+      "Efter nummer 1179 (02.51) kommer nummer 1180 (02.34). Där går klockan tillbaka en timme. Allt till och med 1179 hände före hoppet, allt från 1180 efter. Vilka rörde sig i huset efter dödsfallet?",
+      "Henrik dog 02.41 andra gången. Efter det kommer nummer 1185, Henriks stulna kort i dörren mot sjön 02.54, och två minuter senare nummer 1186, Cecilia Brandts kort till rum 2. Hon gick alltså in på rummet två gånger: 02.51 första varvet och 02.56 andra."
+     ]
+    }
+   ]
+  },
+  {
+   "namn": "När kuvert B är öppet",
+   "problem": [
+    {
+     "id": "spar",
+     "rubrik": "Sidan med fartygsspår",
+     "steg": [
+      "Adressen står i den kompletterande tekniska undersökningen i kuvert B. Ni behöver något att söka på.",
+      "Polisen kände på en motorhuv på söndagsmorgonen. Båtens namn och signal står i brottsplatsundersökningen.",
+      "Sök på LL-417. Läs kolumnrubriken ovanför tiderna noga.",
+      "Tiderna anges i UTC. Lägg till en timme för att få svensk tid efter omställningen. MAJ-BRITT låg vid Norrgrund när Kustbevakningen talade med Rolf 01.44 UTC, alltså 02.44 svensk tid. Tre minuter tidigare dog Henrik, nästan två kilometer därifrån. Rolf är oskyldig."
+     ]
+    },
+    {
+     "id": "agneta",
+     "rubrik": "Agnetas samtal",
+     "steg": [
+      "Skärmbilden visar en tid och en plats. Platsen är viktigare än den verkar.",
+      "Vad är klockan i Sverige när den är 12.35 i Melbourne i slutet av oktober? Glöm inte vad som händer med svensk tid den natten.",
+      "Melbourne ligger elva timmar före UTC. 12.35 där är 01.35 UTC. Det är 02.35 svensk vintertid, och samtalet varade i 22 minuter.",
+      "Agneta satt i ett videosamtal från 02.35 till 02.57 den andra gången. Henrik dog 02.41. Hon är oskyldig."
+     ]
+    },
+    {
+     "id": "simon",
+     "rubrik": "Simons natt",
+     "steg": [
+      "Simon säger att han sov. Hans kort säger något annat. Vad gjorde han där, och varför vill han inte berätta?",
+      "Läs it-promemorian om filmen. Vems röst hörs, och i vilken tidszon anges tiden?",
+      "Filmen skickades 01.43 UTC, alltså 02.43 svensk vintertid. Han var i vinkällaren från 02.34 till 02.52. Källaren har en enda dörr, och den loggar åt båda håll.",
+      "Simon sålde sin pappas vin för att betala en spelskuld. Det är fult, men det är också ett alibi. Han är oskyldig."
+     ]
+    },
+    {
+     "id": "larm",
+     "rubrik": "Larmet i rum 4",
+     "steg": [
+      "Polisen kallar det för fellarm, eftersom Jonas satt i salongen. Gjorde han det?",
+      "Titta på löpnumren. Larmet har nummer 1181. Jonas gick in i rum 4 med nummer 1178.",
+      "Larmet gick alltså när Jonas redan var på sitt rum, och det återställdes med en knapp inne i rummet. Vem har berättat om larmet och om ett gräl i dörren?",
+      "Mira talade sanning. Hon och Jonas stod och grälade i dörren till rum 4 från 02.38 till 02.48. Henrik dog 02.41. De är varandras alibi, och båda är oskyldiga."
+     ]
+    }
+   ]
+  },
+  {
+   "namn": "Inför åtalet",
+   "problem": [
+    {
+     "id": "rederi",
+     "rubrik": "Rederiets andra delägare",
+     "steg": [
+      "Depositionen innehåller ett registerutdrag. Där står mer än ett namn och en ort.",
+      "Jämför födelsedatumen i utdraget med polisens personakter i kuvert A.",
+      "Titta också på bilden från 1996 i Henriks mobil. Vad har kvinnan på kragen? Har ni sett smycket på något annat porträtt?",
+      "C. Norling är född den 17 mars 1969. Det är Cecilia Brandt också. Hon hette Norling 1996, kallades Cissi och bär fortfarande samma ankarbrosch. Ändå säger hon att hon aldrig har träffat Henrik."
+     ]
+    },
+    {
+     "id": "fraga2",
+     "rubrik": "Den andra frågan i åtalet",
+     "steg": [
+      "Frågan gäller golvuret, inte Henriks aktivitetsklocka. De visade inte samma tid.",
+      "Golvuret ställs för hand, varje söndag efter frukost. Den här söndagen blev det aldrig gjort.",
+      "Aktivitetsklockan visade 02.41 efter omställningen. Uret hade inte ställts tillbaka och gick en timme före.",
+      "Golvuret visade 03.41."
+     ]
+    },
+    {
+     "id": "vem",
+     "rubrik": "Vem var det?",
+     "steg": [
+      "Fråga inte vem som har starkast motiv. Fråga vem som saknar alibi klockan 02.41 den andra gången. Stryk en person i taget.",
+      "Fem av de sex kan strykas med bevis som inte bygger på deras egna ord: ett samtal, en film, ett fartygsspår och ett larm. Vem blir kvar?",
+      "Den som blir kvar var hjälpsam och noga med tiden i salongen. Hon kom in på sitt rum två minuter efter att det stulna kortet användes, har skostorlek 39 och en handstil ni har sett flera gånger.",
+      "Cecilia Brandt, född Norling. Golvuret visade 03.41."
+     ]
+    }
+   ]
+  }
+ ]
+}

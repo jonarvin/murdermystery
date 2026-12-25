@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skärgårdsarkivet – Depositioner</title>
+<link rel="stylesheet" href="../lib/fonts.css">
+<link rel="stylesheet" href="arkiv.css">
+</head>
+<body>
+<div class="page">
+<header class="head">
+<svg viewBox="0 0 70 60" aria-hidden="true"><g fill="none" stroke="#6b2a1f" stroke-width="2"><path d="M8 40h54l-7 13H16zM34 40V6M36 8c14 6 18 18 19 28H36M32 14C22 20 17 28 15 36h17"/><path d="M2 57q6-5 11 0t11 0 11 0 11 0 11 0 11 0"/></g></svg>
+<div><b>Skärgårdsarkivet</b><span>Föreningen för kustens båtar, folk och minnen</span></div>
+</header>
+<div class="cols">
+<nav aria-label="Meny"><h2>Meny</h2><ul><li><a href="index.html">Startsida</a></li><li><a href="fartyg.html">Fartygsregistret</a></li><li><a href="artiklar.html">Ur samlingarna</a></li><li><a href="deposition.html" aria-current="page">Depositioner</a></li></ul>
+<h2>Öppettider</h2><p>Onsdagar 13–16.<br>Övrig tid enligt överenskommelse.</p><h2>Adress</h2><p>Gamla tullhuset, hamnplan. Ring på klockan, vi hör dåligt på vinden.</p></nav>
+<main>
+<div id="las"><h1>Depositioner</h1>
+<p>Privatpersoner kan lämna handlingar i förvar hos arkivet. Vi läser dem inte. Materialet lämnas ut till den som har både depositionsnummer och lösenord.</p>
+<form class="dep" id="f"><label for="nr">Depositionsnummer</label><input id="nr" autocomplete="off" placeholder="ÅÅÅÅ-NNN" aria-describedby="m"><label for="lo">Lösenord</label><input id="lo" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="m"><button>Lämna ut</button></form>
+<p class="msg" id="m" role="status"></p>
+<p>Numret står på kvittot som skickades till den som deponerade. Lösenordet har deponenten valt på egen hand. Det skrivs ihop utan mellanslag. Vi kan inte återställa det.</p></div>
+<div id="ut" hidden tabindex="-1"></div>
+<p id="igen" hidden><button id="stang">Lås depositionen igen</button></p>
+</main>
+</div>
+<footer class="foot"><span>Sidan sköts ideellt av arkivets webbgrupp (Bengt).</span><span>Bäst i 1024 × 768</span><span>Fiktivt spelmaterial</span></footer>
+</div>
+<script src="../lib/lock.js"></script>
+<script src="../data/deposition.js"></script>
+<script src="deposition.js"></script>
+</body>
+</html>

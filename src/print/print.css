@@ -1,0 +1,17 @@
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;background:#777;color:#1a1a1a;font:10.5pt/1.45 'Source Serif 4',serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sheet{position:relative;width:210mm;height:297mm;padding:18mm;background:#fff;margin:0 auto;overflow:hidden;break-after:page}
+.sheet.bleed{padding:0}
+@media screen{.sheet{margin:8mm auto;box-shadow:0 2px 14px #0007}}
+.police{font-family:'Courier Prime',monospace;font-size:10pt;line-height:1.38}
+.phead{border-bottom:2px solid #1c2f4a;padding-bottom:3mm;margin-bottom:5mm;color:#1c2f4a;font-family:Inter,sans-serif}
+.phead h1{font-size:15pt;margin:1mm 0 0;font-weight:700}.phead small{letter-spacing:.08em;text-transform:uppercase;font-size:7.5pt}
+.police h2{font:700 10.5pt Inter,sans-serif;margin:4mm 0 1.5mm;color:#1c2f4a}
+.police p{margin:0 0 2.2mm}
+.kv{display:grid;grid-template-columns:42mm 1fr;gap:.6mm 4mm;margin:0 0 4mm}.kv dt{font:700 8pt/1.7 Inter,sans-serif;color:#555}.kv dd{margin:0}
+table.grid{border-collapse:collapse;width:100%;font-size:9pt}table.grid th,table.grid td{border:1px solid #8a93a0;padding:1mm 2mm;text-align:left;vertical-align:top}table.grid th{background:#e6eaf0;font:700 8pt Inter,sans-serif}
+.stamp{position:absolute;border:2.5px solid #a3231f;color:#a3231f;font:700 13pt Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:1mm 4mm;transform:rotate(-8deg);opacity:.75}
+.hand{font-family:Kalam,cursive;color:#1f3f8f}
+.qa .q{font-weight:700;margin-bottom:.8mm}.qa .a{margin:0 0 2.4mm 6mm}
+.pfoot{position:absolute;left:18mm;right:18mm;bottom:8mm;font:7pt Inter,sans-serif;color:#777;display:flex;justify-content:space-between;border-top:1px solid #ccc;padding-top:1.5mm}
