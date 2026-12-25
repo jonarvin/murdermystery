@@ -1,0 +1,2 @@
+# Webbplatsen byggs från rotmappen. Allt som inte hör till spelet hålls utanför.
+exclude: [design, src, docs, build, node_modules, build.mjs, shot.mjs, package.json, package-lock.json, README.md]

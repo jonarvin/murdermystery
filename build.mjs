@@ -89,5 +89,7 @@ if (want('site')) {
   w('docs/.nojekyll', '');
 }
 await browser.close();
+// Kopiera spelet till rotmappen, som GitHub Pages publicerar (se _config.yml)
+for (const f of fs.readdirSync('docs')) if (f !== '.nojekyll') { fs.rmSync(f, { recursive: true, force: true }); fs.cpSync('docs/' + f, f, { recursive: true }); }
 if (missing.size) console.warn('Saknad art:', [...missing].join(', '));
 console.log('Klart', only || 'allt');
