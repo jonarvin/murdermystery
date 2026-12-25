@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fallet Grynnan – utredningsportal</title>
+<link rel="stylesheet" href="lib/fonts.css">
+<link rel="stylesheet" href="portal.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <span class="crest" aria-hidden="true"><svg viewBox="0 0 40 46"><path d="M20 1 38 7v17c0 11-8 17-18 21C10 41 2 35 2 24V7z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 20q4-4 8 0t8 0 8 0M8 27q4-4 8 0t8 0 8 0" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+    <span class="org">Kustpolisen Väst<small>Utredningsportal</small></span>
+    <span class="nr">KV-2025-1026-07</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro">
+    <div>
+      <h1>Fallet Grynnan</h1>
+      <p class="lead">Natten till söndagen den 26 oktober 2025 dog Henrik Wallgren i kallbadhuset på Stora Grynnan. Ingen färja gick. Sex personer fanns kvar på pensionatet.</p>
+      <p>En av dem är anhållen, och i morgon ska det avgöras om hon häktas. Kriminalinspektör Eva Strandh är inte säker på att det är rätt person. Hon vill att ni går igenom allt en gång till.</p>
+    </div>
+    <ol class="rules">
+      <li><b>Börja med kuvert A.</b> Skriv ut det eller läs det här. Allt ni behöver för att komma vidare finns i materialet.</li>
+      <li><b>Öppna mobilen.</b> Den är låst. Koden går att räkna ut, den behöver inte gissas.</li>
+      <li><b>Sök själva.</b> Webbadresser, nummer och namn i dokumenten går att använda på riktigt.</li>
+      <li><b>Lita på bevis, inte på folk.</b> Sex personer har pratat med polisen. Alla har inte sagt allt.</li>
+      <li><b>Väck åtal</b> när ni kan säga vem, när och varför. Räkna med 2–3 timmar, 1–6 spelare.</li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="h-bevis">
+    <h2 id="h-bevis">Beslag och handlingar</h2>
+    <div class="items">
+      <article class="env" id="env-a">
+        <div class="flap" aria-hidden="true"></div>
+        <h3>Kuvert A</h3>
+        <p>Förundersökningen så långt: rapporter, förhör och bevismaterial.</p>
+        <p class="count" id="count-a">Hämtar handlingarna …</p>
+        <div class="act"><button class="btn" data-open="a" disabled>Läs handlingarna</button><a class="btn alt" href="pdf/Kuvert-A.pdf" download>Ladda ner PDF</a></div>
+      </article>
+      <article class="bag">
+        <div class="zip" aria-hidden="true"></div>
+        <h3>Henrik Wallgrens mobil</h3>
+        <p>Låg på laddning på kontoret. Låst med fyrsiffrig kod.</p>
+        <svg class="phone" viewBox="0 0 90 60" aria-hidden="true"><rect x="28" y="2" width="33" height="58" rx="5" fill="#14181d"/><rect x="31" y="7" width="27" height="46" fill="#2c3d4c"/><path d="M39 14h11M41 19h7" stroke="#cfdbe4" stroke-width="2"/><g fill="#cfdbe4"><circle cx="38" cy="32" r="1.6"/><circle cx="44.5" cy="32" r="1.6"/><circle cx="51" cy="32" r="1.6"/><circle cx="38" cy="39" r="1.6"/><circle cx="44.5" cy="39" r="1.6"/><circle cx="51" cy="39" r="1.6"/></g></svg>
+        <div class="act"><a class="btn" href="mobil/">Ta fram mobilen</a></div>
+      </article>
+      <article class="env locked" id="env-b">
+        <div class="flap" aria-hidden="true"></div>
+        <h3>Kuvert B</h3>
+        <div id="b-locked">
+          <p>Handlingar från tisdagen den 28 oktober. Kuvertet öppnas med samma kod som mobilen.</p>
+          <form id="b-form" class="code"><label for="b-code">Kod</label><input id="b-code" inputmode="numeric" autocomplete="off" maxlength="8"><button class="btn">Bryt förseglingen</button></form>
+          <p class="msg" id="b-msg" role="status"></p>
+        </div>
+        <div id="b-open" hidden>
+          <p>Nya förhör och kompletterande undersökningar.</p>
+          <p class="count" id="count-b"></p>
+          <div class="act"><button class="btn" data-open="b">Läs handlingarna</button><a class="btn alt" id="b-pdf" download="Kuvert-B.pdf">Ladda ner PDF</a></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-not">
+    <h2 id="h-not">Era anteckningar</h2>
+    <p class="sub">Sparas bara i den här webbläsaren.</p>
+    <div class="notes" id="notes"></div>
+  </section>
+
+  <section class="exit">
+    <a href="ledtradar/"><b>Har ni kört fast?</b><span>Ledtrådar i små steg. Ni väljer själva hur mycket ni vill veta.</span></a>
+    <a href="atal/" class="charge"><b>Redo att väcka åtal?</b><span>Tre frågor. Öppna först när ni har enats om ett svar.</span></a>
+  </section>
+</main>
+
+<footer class="wrap foot"><span>Fiktivt spelmaterial. Personer, platser och myndigheter är påhittade.</span><button id="reset">Börja om från början</button></footer>
+
+<div class="reader" id="reader" role="dialog" aria-modal="true" aria-label="Handlingar" hidden>
+  <div class="rbar">
+    <button class="rb" id="r-close" aria-label="Stäng">✕</button>
+    <select id="r-sel" aria-label="Välj handling"></select>
+    <button class="rb" id="r-mode" hidden>A4</button>
+    <span class="grp"><button class="rb" id="r-out" aria-label="Zooma ut">−</button><button class="rb" id="r-in" aria-label="Zooma in">+</button></span>
+    <span class="grp"><button class="rb" id="r-prev" aria-label="Föregående handling">‹</button><button class="rb" id="r-next" aria-label="Nästa handling">›</button></span>
+  </div>
+  <div class="rbody" id="r-body"><div class="rfit" id="r-fit"><iframe id="r-frame" title="Handling"></iframe></div></div>
+</div>
+<script src="lib/lock.js"></script>
+<script>
+window.PERSONER = [
+  ['agneta', 'Agneta Wallgren', '55 år, hustru och delägare'],
+  ['simon', 'Simon Wallgren', '27 år, son och kock'],
+  ['rolf', 'Rolf Edsberg', '65 år, granne och fiskare'],
+  ['mira', 'Mira Holst', '34 år, gäst, journalist'],
+  ['cecilia', 'Cecilia Brandt', '56 år, gäst, vd'],
+  ['jonas', 'Jonas Tegner', '44 år, gäst, fastighetsutvecklare'],
+];
+window.PORTRATT = {
+  agneta: '{{art:portratt-agneta}}', simon: '{{art:portratt-simon}}', rolf: '{{art:portratt-rolf}}',
+  mira: '{{art:portratt-mira}}', cecilia: '{{art:portratt-cecilia}}', jonas: '{{art:portratt-jonas}}',
+};
+</script>
+<script src="portal.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{"batar":[
+{"sig":"LL-417","namn":"MAJ-BRITT","typ":"Fiskebåt, 9 m","hamn":"Stora Grynnan",
+ "spar":[["25 okt","13:40",90,209,"Förtöjd","0,0"],["26 okt","01:02",90,209,"Lägger ut från bryggan","1,2"],["26 okt","01:09",104,225,"","1,9"],["26 okt","01:17",122,232,"Låg fart, nord om Tistelholmen","1,6"],["26 okt","01:25",140,232,"","1,5"],["26 okt","01:32",153,222,"","2,8"],["26 okt","01:38",168,190,"Låg fart, Norrgrund","0,9"],["26 okt","01:44",172,183,"Stilla, Norrgrund","0,1"],["26 okt","02:06",172,160,"Låg fart, Norrgrund","0,7"],["26 okt","02:31",179,153,"Låg fart, Norrgrund","0,6"],["26 okt","02:48",157,184,"","2,6"],["26 okt","02:59",153,222,"","2,3"],["26 okt","03:08",119,240,"Nord om Tistelholmen","2,1"],["26 okt","03:15",104,225,"","2,2"],["26 okt","03:20",90,209,"Förtöjd","0,0"]],
+ "vhf":[["26 okt","01:44","16, 11","Kustbevakningen anropar MAJ-BRITT, som ligger utan lanternor vid Norrgrund. Skepparen svarar själv. På frågan vad han gör ute säger han att han inte kunde sova. Uppmanas tända lanternorna. Samtalet slut 01:47."]]},
+{"sig":"LL-231","namn":"FRIDA AV HAMNSKÄR","typ":"Trålare, 19 m","hamn":"Södra Hamnskär",
+ "spar":[["25 okt","18:20",196,120,"In i området från öster","7,8"],["25 okt","18:52",150,118,"Trålar","2,6"],["25 okt","20:40",84,124,"Trålar","2,5"],["25 okt","22:15",62,64,"Trålar","2,4"],["25 okt","23:05",12,64,"Lämnar området västerut","8,1"]],
+ "vhf":[["25 okt","22:31","12","FRIDA AV HAMNSKÄR anropar TÄRNAN. Undrar hur räkan går där ute. Svar: dåligt."]]},
+{"sig":"LL-058","namn":"TÄRNAN","typ":"Fiskebåt, 12 m","hamn":"Södra Hamnskär",
+ "spar":[["25 okt","21:50",12,112,"In i området från väster","6,4"],["25 okt","22:28",60,118,"Låg fart","1,8"],["25 okt","23:20",118,122,"","6,0"],["25 okt","23:46",196,136,"Lämnar området österut","6,6"]],
+ "vhf":[["25 okt","22:31","12","Svarar FRIDA AV HAMNSKÄR. Räkan går dåligt."]]},
+{"sig":"SGLD","namn":"GRYNNLEDEN","typ":"Personfärja","hamn":"Södra Hamnskär",
+ "spar":[["25 okt","20:18",45,250,"Ankommer Stora Grynnan","0,0"],["25 okt","20:30",45,250,"Avgår Stora Grynnan enligt tidtabell","0,4"],["25 okt","20:37",70,276,"","9,6"],["25 okt","20:48",196,274,"Lämnar området österut","10,4"],["26 okt","08:15",196,274,"In i området från öster","10,2"],["26 okt","08:30",45,250,"Ankommer Stora Grynnan enligt tidtabell","0,0"],["26 okt","08:41",45,250,"Avgår Stora Grynnan","0,4"]],
+ "vhf":[["25 okt","20:33","13","GRYNNLEDEN meddelar att sista turen för kvällen har lämnat Stora Grynnan. Inga resande."]]},
+{"sig":"KP-3","namn":"KUSTPOLISEN 3","typ":"Polisbåt","hamn":"Södra Hamnskär",
+ "spar":[["26 okt","07:21",196,268,"In i området från öster","27,5"],["26 okt","07:26",112,275,"","26,8"],["26 okt","07:31",45,250,"Förtöjd Stora Grynnan","0,0"]],
+ "vhf":[["26 okt","07:33","74","KUSTPOLISEN 3 har förtöjt på Stora Grynnan. Två personer går i land."]]}
+]}

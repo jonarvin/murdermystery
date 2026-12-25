@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skärgårdsarkivet – Fartygsregistret</title>
+<link rel="stylesheet" href="../lib/fonts.css">
+<link rel="stylesheet" href="arkiv.css">
+</head>
+<body>
+<div class="page">
+<header class="head">
+<svg viewBox="0 0 70 60" aria-hidden="true"><g fill="none" stroke="#6b2a1f" stroke-width="2"><path d="M8 40h54l-7 13H16zM34 40V6M36 8c14 6 18 18 19 28H36M32 14C22 20 17 28 15 36h17"/><path d="M2 57q6-5 11 0t11 0 11 0 11 0 11 0 11 0"/></g></svg>
+<div><b>Skärgårdsarkivet</b><span>Föreningen för kustens båtar, folk och minnen</span></div>
+</header>
+<div class="cols">
+<nav aria-label="Meny"><h2>Meny</h2><ul><li><a href="index.html">Startsida</a></li><li><a href="fartyg.html" aria-current="page">Fartygsregistret</a></li><li><a href="artiklar.html">Ur samlingarna</a></li><li><a href="deposition.html">Depositioner</a></li></ul>
+<h2>Öppettider</h2><p>Onsdagar 13–16.<br>Övrig tid enligt överenskommelse.</p><h2>Adress</h2><p>Gamla tullhuset, hamnplan. Ring på klockan, vi hör dåligt på vinden.</p></nav>
+<main>
+<h1>Fartygsregistret</h1>
+<p>Registret omfattar bruksfartyg med hemmahamn i vårt område. Sök på namn, typ, ägare eller hamn. Klicka på ett namn för hela posten.</p>
+<form class="sok" id="sok" role="search"><input id="q" aria-label="Sökord" placeholder="Sökord" autocomplete="off"><button>Sök</button><button type="button" id="alla">Visa alla</button></form>
+<p id="antal" role="status"></p>
+<div id="post" tabindex="-1"></div>
+<div class="scroll" id="lista"></div>
+<h2>Om uppgifterna</h2>
+<p>Posterna är avskrivna för hand från kort i låda 4–9. Fel förekommer. Vrakdjup anges bara där föreningen själv har lodat. Rättelser lämnas skriftligt.</p>
+</main>
+</div>
+<footer class="foot"><span>Sidan sköts ideellt av arkivets webbgrupp (Bengt).</span><span>Bäst i 1024 × 768</span><span>Fiktivt spelmaterial</span></footer>
+</div>
+<script src="fartyg.js"></script>
+</body>
+</html>
