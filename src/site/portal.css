@@ -65,4 +65,4 @@ h2{font:700 26px/1.2 Oswald,sans-serif;color:var(--navy);margin:44px 0 16px}
 .rfit iframe{border:0;transform-origin:0 0;display:block;position:absolute;left:0;top:0}
 body.lock{overflow:hidden}
 @media(max-width:900px){.items,.notes{grid-template-columns:1fr 1fr}.intro{grid-template-columns:1fr;gap:20px;padding-top:28px}}
-@media(max-width:640px){.items,.notes,.exit{grid-template-columns:1fr}.items article{min-height:0}.wrap{padding:0 16px}.rbar{gap:5px;padding:6px}.rb{width:40px}.exit{gap:14px}}
+@media(max-width:640px){.rbar{flex-wrap:wrap;justify-content:space-between}.rbar select{order:9;flex:1 0 100%}.items,.notes,.exit{grid-template-columns:1fr}.items article{min-height:0}.wrap{padding:0 16px}.rbar{gap:5px;padding:6px}.rb{width:40px}.exit{gap:14px}}

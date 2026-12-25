@@ -37,6 +37,25 @@ if (get('kuvertb')) openB(get('kuvertb')).then(fromHash, () => {});
 // Läsare. Adressen #a/3 pekar på en handling, så bakåtknappen fungerar.
 let cur, zoom = 1, frameH = 1123, last;
 const W = 794, SW = W + 24;
+// Läsläge på smala skärmar: textdokument flödar om i skärmens bredd. Kartor, tidningar och ritningar visas alltid som A4.
+let flow = get('visning') !== 'a4', canFlow = false;
+const FLOW = `html.flow body{background:#fff;font-size:16px}
+.flow .sheet{width:auto;height:auto;min-height:0;padding:22px 18px 26px;margin:0;box-shadow:none;overflow:visible;font-size:16px;line-height:1.5}
+.flow .sheet+.sheet{border-top:8px solid #4a545e}
+.flow .sheet *{max-width:100%}.flow .sheet p,.flow .sheet dd,.flow .sheet li,.flow .sheet td{font-size:max(15px,1em);overflow-wrap:break-word}
+.flow .phead h1{font-size:22px;line-height:1.2}.flow .phead small{font-size:11px}
+.flow .kv{grid-template-columns:minmax(0,34%) minmax(0,1fr);gap:4px 12px}.flow .kv dt{font-size:12px;line-height:1.5}
+.flow table{display:block;overflow-x:auto}.flow table.grid td,.flow table.grid th{font-size:14px;min-width:4.5em}
+.flow .sheet :is(.tva,.film,.gr,article,.par){display:block}
+.flow .sheet article img{width:112px;height:140px;margin-bottom:10px}.flow .sheet .film img{width:100%}.flow .sheet .par figure{margin-bottom:18px}
+.flow .sheet .tel{margin:22px auto 0}
+.flow .sheet .mn{float:none;display:block;width:auto;margin:6px 0 14px;font-size:17px;transform:rotate(-1deg)}
+.flow .sheet pre,.flow .sheet .ra{overflow-x:auto}.flow .sheet .ra pre{overflow:visible;width:max-content;max-width:none}
+.flow .sheet .ph{display:block}.flow .sheet .ph div:last-child{text-align:left;font-size:12px;margin-top:6px}
+.flow .sheet table.grid th{min-width:2.6em}.flow .sheet .a06 table.grid td:last-child{min-width:12em}
+.flow figure img,.flow .sheet img[alt^=Bild]{width:100%;height:auto}.flow .pfoot{position:static;margin-top:22px;font-size:10px;gap:8px}
+.flow .stamp{position:static;display:inline-block;margin:10px 0 14px}`;
+const flowing = () => flow && canFlow && $('r-body').clientWidth < 700;
 function show(k, i) {
   const e = env[k]; if (!e || !e.docs[i]) return close();
   if (!cur) last = document.activeElement;
@@ -49,16 +68,27 @@ function show(k, i) {
   const f = $('r-frame'), d = e.docs[i];
   frameH = (d.html.match(/<section[^>]*class="[^"]*\bsheet\b/g) || [1]).length * 1154 + 31;
   f.title = d.title;
-  f.onload = () => { try { frameH = Math.max(f.contentDocument.body.scrollHeight, 1123); } catch {} fit(); };
-  f.srcdoc = `<!doctype html><html lang="sv"><meta charset="utf-8"><base target="_blank"><link rel="stylesheet" href="${new URL('lib/fonts.css', location.href).href}"><style>${e.css}body{background:#4a545e;overflow:hidden}</style>${d.html}`;
+  f.onload = () => { fit(); f.contentDocument?.fonts?.ready.then(fit); };
+  f.srcdoc = `<!doctype html><html lang="sv"><meta charset="utf-8"><base target="_blank"><link rel="stylesheet" href="${new URL('lib/fonts.css', location.href).href}"><style>${e.css}body{background:#4a545e;overflow:hidden}</style>${d.html}<style>${FLOW}</style>`;
+  canFlow = /class="sheet police/.test(d.html) && !/class="sheet police a14/.test(d.html);
   $('r-body').scrollTo(0, 0); fit();
 }
 function fit() {
+  const fl = flowing(), doc = $('r-frame').contentDocument;
+  $('r-mode').hidden = !(canFlow && $('r-body').clientWidth < 700); $('r-mode').textContent = fl ? 'A4' : 'Text';
+  $('r-mode').setAttribute('aria-label', fl ? 'Visa som A4-sida' : 'Visa som lättläst text');
+  doc?.documentElement?.classList.toggle('flow', fl);
+  if (fl) { const f = $('r-frame'), b = $('r-fit'), w = $('r-body').clientWidth;
+    f.style.transform = 'none'; f.style.width = b.style.width = w + 'px'; f.style.height = '10px';
+    if (doc?.body) { doc.body.style.zoom = zoom; frameH = Math.ceil(doc.documentElement.scrollHeight); }
+    f.style.height = b.style.height = frameH + 'px'; return; }
+  if (doc?.body) { doc.body.style.zoom = ''; $('r-frame').style.width = SW + 'px'; $('r-frame').style.height = '10px'; frameH = Math.max(doc.documentElement.scrollHeight, 1123); }
   const s = Math.min(1.25, $('r-body').clientWidth / SW) * zoom, f = $('r-frame'), b = $('r-fit');
   f.style.width = SW + 'px'; f.style.height = frameH + 'px'; f.style.transform = `scale(${s})`;
   b.style.width = SW * s + 'px'; b.style.height = frameH * s + 'px';
 }
 function setZoom(z) { const b = $('r-body'), r = z / zoom, y = b.scrollTop, x = b.scrollLeft; zoom = z; fit();
+  if (flowing()) { b.scrollTo(0, y * r); $('r-out').disabled = z <= 1; $('r-in').disabled = z >= 3; return; }
   // Första zoomsteget: börja vid textens vänsterkant, inte mitt i raden.
   const s = $('r-fit').offsetWidth / SW, left = r > 1 && x < 5 ? 60 * s : (x + b.clientWidth / 2) * r - b.clientWidth / 2;
   b.scrollTo(left, (y + b.clientHeight / 2) * r - b.clientHeight / 2);
@@ -66,6 +96,7 @@ function setZoom(z) { const b = $('r-body'), r = z / zoom, y = b.scrollTop, x = 
 function close() { if (!cur) return; cur = null; $('reader').hidden = true; document.body.classList.remove('lock'); last?.focus?.(); }
 function go(k, i, replace) { const h = `#${k}/${i + 1}`; if (replace) { history.replaceState(null, '', h); fromHash(); } else location.hash = h; }
 function fromHash() { const m = location.hash.match(/^#([ab])\/(\d+)$/); if (m) { if (env[m[1]]) show(m[1], m[2] - 1); } else close(); }
+$('r-mode').onclick = () => { flow = !flow; set('visning', flow ? 'text' : 'a4'); zoom = 1; $('r-out').disabled = true; $('r-in').disabled = false; fit(); $('r-body').scrollTo(0, 0); };
 addEventListener('hashchange', fromHash); addEventListener('resize', () => cur && fit());
 document.querySelectorAll('[data-open]').forEach(b => b.onclick = () => { go(b.dataset.open, +(get('sida-' + b.dataset.open) || 0)); $('r-close').focus(); });
 const step = i => { set('sida-' + cur.k, i); go(cur.k, i, true); };
