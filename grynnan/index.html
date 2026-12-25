@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fallet Grynnan</title>
+<link rel="stylesheet" href="lib/fonts.css">
+<link rel="stylesheet" href="portal.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <span class="crest" aria-hidden="true"><svg viewBox="0 0 40 46"><path d="M20 1 38 7v17c0 11-8 17-18 21C10 41 2 35 2 24V7z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 20q4-4 8 0t8 0 8 0M8 27q4-4 8 0t8 0 8 0" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+    <span class="org">Kustpolisen Väst<small>Utredningsportal</small></span>
+    <span class="nr">KV-2025-1026-07</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro">
+    <div>
+      <h1>Fallet Grynnan</h1>
+      <div id="ingress"></div>
+    </div>
+    <ol class="rules" id="regler"></ol>
+  </section>
+
+  <section aria-labelledby="h-bevis">
+    <h2 id="h-bevis">Beslag och handlingar</h2>
+    <div class="items" id="items"></div>
+  </section>
+
+  <section aria-labelledby="h-not">
+    <h2 id="h-not">Era anteckningar</h2>
+    <p class="sub">Sparas bara i den här webbläsaren.</p>
+    <div class="notes" id="notes"></div>
+  </section>
+
+  <section class="exit">
+    <a href="ledtradar/"><b>Har ni kört fast?</b><span>Ledtrådar i små steg. Ni väljer själva hur mycket ni vill veta.</span></a>
+    <a href="atal/" class="charge"><b>Redo att väcka åtal?</b><span>Öppna först när ni har enats om ett svar.</span></a>
+  </section>
+</main>
+
+<footer class="wrap foot"><span>Fiktivt spelmaterial. Personer, platser och myndigheter är påhittade.</span><button id="reset">Börja om från början</button></footer>
+
+<div class="reader" id="reader" role="dialog" aria-modal="true" aria-label="Handlingar" hidden>
+  <div class="rbar">
+    <button class="rb" id="r-close" aria-label="Stäng">✕</button>
+    <select id="r-sel" aria-label="Välj handling"></select>
+    <button class="rb" id="r-mode" hidden>A4</button>
+    <button class="rb tx" id="r-rule" aria-pressed="false" hidden>Linjal</button><button class="rb tx" id="r-undo" hidden>Ångra</button><p id="r-tip" role="status" hidden></p>
+    <span class="grp"><button class="rb" id="r-out" aria-label="Zooma ut">−</button><button class="rb" id="r-in" aria-label="Zooma in">+</button></span>
+    <span class="grp"><button class="rb" id="r-prev" aria-label="Föregående handling">‹</button><button class="rb" id="r-next" aria-label="Nästa handling">›</button></span>
+  </div>
+  <div class="rbody" id="r-body"><div class="rfit" id="r-fit"><iframe id="r-frame" title="Handling"></iframe></div></div>
+</div>
+<script src="lib/lock.js"></script>
+<script src="data/fall.js"></script>
+<script src="portal.js"></script>
+</body>
+</html>
