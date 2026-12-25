@@ -11,15 +11,15 @@
   "regler": [
     [
       "Börja med kuvert A.",
-      "Läs det här i mobilen, ingen utskrift behövs. På sjökortet finns en linjal."
+      "Läs det här i mobilen, ingen utskrift behövs."
     ],
     [
       "Öppna mobilen.",
-      "Den är låst. Koden går att räkna ut, den behöver inte gissas."
+      "Koden går att räkna ut, den behöver inte gissas. Samma kod öppnar kuvert B."
     ],
     [
-      "Sök själva.",
-      "Webbadresser, nummer och namn i dokumenten går att använda på riktigt."
+      "Öppna kuvert B.",
+      "Där finns bevisen som avgör. På sjökortet finns en linjal. Webbadresser, nummer och namn går att använda på riktigt."
     ],
     [
       "Lita på bevis, inte på folk.",
@@ -140,9 +140,10 @@
   "slutsatser": [
     {
       "id": "timmen",
-      "text": "02:00–03:00 inträffade två gånger; dödstiden är den andra",
+      "text": "Klockan 02 till 03 inträffade två gånger; kortspelarnas alibi gäller fel timme",
       "faser": [
-        "a"
+        "a",
+        "mobil"
       ],
       "nodvandig": true,
       "svarar": [
@@ -150,10 +151,18 @@
       ]
     },
     {
-      "id": "garningsperson",
-      "text": "Rum 2 öppnas direkt efter offrets kort; lappens handstil är protokollförarens",
+      "id": "bakgrund",
+      "text": "Henrik brände Vendela med en kompanjon; beviset ligger i arkivet, nummer och lösenordets uppbyggnad",
       "faser": [
-        "a"
+        "mobil"
+      ],
+      "nodvandig": true
+    },
+    {
+      "id": "garningsperson",
+      "text": "Rum 2 öppnas direkt efter offrets kort (B11); lappens handstil är protokollförarens (B13, B14)",
+      "faser": [
+        "b"
       ],
       "nodvandig": true,
       "svarar": [
@@ -162,9 +171,9 @@
     },
     {
       "id": "motiv",
-      "text": "Kompanjonen från 1996 hette Norling och visste att pojken sov ombord",
+      "text": "Djupet på sjökortet (B12) öppnar arkivet: kompanjonen hette Norling",
       "faser": [
-        "mobil"
+        "b"
       ],
       "nodvandig": true,
       "svarar": [
@@ -173,11 +182,11 @@
     },
     {
       "id": "friade",
-      "text": "De andra fem har alibi för rätt timme",
+      "text": "Agneta, Simon och Rolf har alibi för rätt timme",
       "faser": [
         "b"
       ],
-      "nodvandig": false
+      "nodvandig": true
     }
   ]
 }

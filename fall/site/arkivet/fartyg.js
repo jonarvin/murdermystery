@@ -6,7 +6,7 @@ const F = [
   { n: 'INGEBORG', typ: 'Galeas', b: '1897', h: 'Stora Grynnan', l: '22 m', a: 'Partrederi, 8 delägare', s: 'JQTB (före 1934)', o: 'Brann vid kaj 1926. Kaminen.' },
   { n: 'MAJ-BRITT', typ: 'Fiskebåt', b: '1981', h: 'Stora Grynnan', l: '9 m', a: 'R. Edsberg', s: 'Ej tilldelad', o: 'I drift. Köpt begagnad 1999.' },
   { n: 'TRE SYSTRAR', typ: 'Kutter', b: '1944', h: 'Södra Hamnskär', l: '15 m', a: 'O. Bäck', s: 'Uppgift saknas', o: 'Skrotad 1987. Roderhjulet finns hos arkivet.' },
-  { n: 'VENDELA', typ: 'Kutter (M/S)', b: '1958', h: 'Stora Grynnan', l: '18 m', a: 'Grynnans Rederi HB (H. Wallgren, C. Norling)', s: 'Kortet är vattenskadat och bokstäverna går inte att läsa. Fotografier där fartyget för sin signal ska finnas i privat ägo.', o: 'Brann och sjönk i september 1996. En man omkom. Skeppare: R. Edsberg. Se Grynnebladet samma månad. Ej lodat av föreningen, djupet framgår av sjökortet.' },
+  { n: 'VENDELA', typ: 'Kutter (M/S)', b: '1958', h: 'Stora Grynnan', l: '18 m', a: 'Grynnans Rederi HB', s: 'Kortet är vattenskadat och bokstäverna går inte att läsa. Fotografier där fartyget för sin signal ska finnas i privat ägo.', o: 'Brann och sjönk i september 1996. En man omkom. Skeppare: R. Edsberg. Se Grynnebladet samma månad. Ej lodat av föreningen, djupet framgår av sjökortet.' },
 ];
 const $ = i => document.getElementById(i);
 const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9 ]/g, ' ');

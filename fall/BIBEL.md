@@ -1,4 +1,5 @@
-> Fallet byggdes före den nuvarande mallen. Där texten nämner `src/…` gäller nu `fall/…`. Kända fel i `npm run kontroll`: fasen b behövs inte för åtalet.
+> Texten nämner `src/…`; där gäller nu `fall/…`.
+> **Version 2 (efter första spelomgången).** Kuvert A och mobilen räcker till tidstricket men inte till en gärningsperson. Avgörande bevis ligger i kuvert B: B11 resten av passerloggen (allt med klockslag efter 02.41), B12 sjökortet (enda vägen till arkivets lösenord), B13 kortprotokollet och B14 gästboken (handstilen), B10 skostorleken. Personakterna är A18. A06 innehåller 1171–1177, 1180 och 1181. Kompanjonen beskrivs inte i A eller mobilen. Jonas nekar till grälet i A12 och erkänner i B07. Att K01 är borta framgår först i B10. Där äldre text nedan säger annat gäller detta.
 
 # FALLET GRYNNAN – fallbibel (SPOILER)
 
@@ -71,7 +72,7 @@ Bevis för den dubbla timmen: notisen; golvuret 11:12 vs foto 10:12; lodet på v
 1. **Mobilens PIN = 1409.** Agneta (förhör 1): "Han har samma kod till allting. 'Dagen då allt gick till botten', sa han när jag frågade. Jag trodde han menade vårt bröllop." Urklippet i plånboken: Grynnebladet **måndag 16 september 1996**: "…sjönk natten till lördagen". → 14/9. (Artikeln skriver ALDRIG ut datumet 14.) 
 2. **Kuvert B** låses upp i portalen med mobilens PIN (1409).
 3. **Låst anteckning i mobilen = SJHL.** Ledtråd vid låset: "Hennes anropssignal". Foto i mobilen av Vendela har fyra signalflaggor uppifrån och ned: S, J, H, L. Flaggtabell finns i pensionatets broschyr (kuvert A).
-4. **Deposition i Skärgårdsarkivet: nr 2025-117, lösenord VENDELA38.** Numret står i mejl i mobilen. Den låsta anteckningen: "Lösenordet är hennes namn följt av djupet där hon ligger. Hon ligger där linjen fyren–kyrkan korsar linjen kallbadhuset–Måsskärs båk." Sjökortet (kuvert A) har siffran **38** i skärningen. 
+4. **Deposition i Skärgårdsarkivet: nr 2025-117, lösenord VENDELA38.** Numret står i mejl i mobilen. Den låsta anteckningen: "Lösenordet är hennes namn följt av djupet där hon ligger. Hon ligger där linjen fyren–kyrkan korsar linjen kallbadhuset–Måsskärs båk." Sjökortet (kuvert B) har siffran **38** i skärningen. 
    Depositionen har fem blad: följebrev, kuvert, brevet, fotot "Henrik & Cissi" och registerutdraget. "Cissi" nämns inte före depositionen.
 5. **Kustspår**: sök LL-417 (står i tekniska rapporten).
 6. **Åtalet** (sidan /atal/): mördare = Cecilia Brandt; vad visade golvuret i salongen när Henrik dog = 03:41; efternamnet på den som ägde Vendela tillsammans med Henrik = Norling. Sidan säger bara om åtalet håller eller inte, aldrig antal rätt.
@@ -80,7 +81,7 @@ Bevis för den dubbla timmen: notisen; golvuret 11:12 vs foto 10:12; lodet på v
 Cecilia/Cissi: `Homemade Apple`. Henrik: `Caveat`. Agneta: `Dancing Script`. Simon: `Permanent Marker`. Rolf: `Patrick Hand`. Mira: `Shadows Into Light`. Jonas: `Rock Salt`. Polisens anteckningar: `Kalam`. Använd ALDRIG Homemade Apple för något annat än Cecilia. (Kursiv etc. förändras inte.)
 
 ## Fördelning av spelarmaterial
-**Kuvert A**: A01 välkomstbrev till utredarna (från Eva Strandh, 29 okt 2025: häktning av Mira avgörs i morgon, "något skaver"; hur man spelar, länk/QR till portal), A02 anmälan/händelserapport, A03 brottsplatsundersökning, A04 rättsmedicinskt utlåtande + klockbilaga, A05 beslagslista, A06 loggen, A07–A12 förhör 1 (sön 26 okt; ordning Agneta, Simon, Rolf, Mira, Cecilia, Jonas), A13 bevisfoton, A14 planritning, A15 Grynnebladet 16 sept 1996, A16 Grynnebladet 25 okt 2025, A17 broschyr med signalflaggor, A18 sjökort, A19 kortprotokoll, A20 gästboksuppslag, A21 personakter med porträtt.
+**Kuvert A**: A01 välkomstbrev till utredarna (från Eva Strandh, 29 okt 2025: häktning av Mira avgörs i morgon, "något skaver"; hur man spelar, länk/QR till portal), A02 anmälan/händelserapport, A03 brottsplatsundersökning, A04 rättsmedicinskt utlåtande + klockbilaga, A05 beslagslista, A06 loggen, A07–A12 förhör 1 (sön 26 okt; ordning Agneta, Simon, Rolf, Mira, Cecilia, Jonas), A13 bevisfoton, A14 planritning, A15 Grynnebladet 16 sept 1996, A16 Grynnebladet 25 okt 2025, A17 broschyr med signalflaggor, B12 sjökort, B13 kortprotokoll, B14 gästboksuppslag, A18 personakter med porträtt.
 **Kuvert B** (tis 28 okt): B01 PM om misstanken mot Mira (polisens felaktiga teori), B02–B07 förhör 2 (samma ordning), B08 skärmbild från Karin Lindh, B09 it-PM om Simons film (01:43 UTC), B10 kompletterande teknik (K01 i blomlådan, adress till Kustspår, inget handskrivet meddelande till offret har hittats).
 
 ## Titel och spoilers

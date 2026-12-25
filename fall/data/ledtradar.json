@@ -14,14 +14,6 @@
      ]
     },
     {
-     "id": "protokoll",
-     "rubrik": "Kortprotokollet",
-     "steg": [
-      "Protokollet är inget chiffer. Siffrorna är bud och poäng i ett vanligt parti plump, och de döljer ingen kod.",
-      "Lägg det åt sidan, men släng det inte. Det är skrivet för hand, och det kan ni få nytta av när mobilen är öppen."
-     ]
-    },
-    {
      "id": "kuvertb",
      "rubrik": "Kuvert B",
      "steg": [
@@ -46,26 +38,6 @@
      ]
     },
     {
-     "id": "deposition",
-     "rubrik": "Lådan i Skärgårdsarkivet",
-     "steg": [
-      "Ni behöver två saker: ett nummer och ett lösenord. Numret finns i Henriks mejl. Lösenordet beskriver han i den låsta anteckningen.",
-      "Adressen till arkivet står i mejlet och i anteckningen. ”Hon” är fortfarande samma hon. Djupet hittar ni på sjökortet i kuvert A.",
-      "Lägg en linjal mellan fyren och kyrkan och en annan mellan kallbadhuset och Måsskärs båk. Använd de röda punkterna. Läs siffran där linjerna korsar varandra.",
-      "Siffran är 38. Depositionen har nummer 2025-117 och lösenordet är VENDELA38."
-     ]
-    },
-    {
-     "id": "lapp",
-     "rubrik": "Den osignerade lappen",
-     "steg": [
-      "Fotot av lappen finns bland Henriks bilder. Den har ingen underskrift, men den är skriven för hand. Vilka handskrivna saker finns i kuvert A?",
-      "Lägg lappen bredvid gästboken och protokollet från kortspelet. Se på formen, inte på innehållet.",
-      "Protokollet är skrivet av en enda person hela kvällen. Vem det var framgår av förhören.",
-      "Det är Cecilia Brandts handstil. Samma hand har skrivit lappen, kortprotokollet och hennes hälsning i gästboken."
-     ]
-    },
-    {
      "id": "tider",
      "rubrik": "Tider som inte går ihop",
      "steg": [
@@ -76,13 +48,12 @@
      ]
     },
     {
-     "id": "logg",
-     "rubrik": "Passerloggen",
+     "id": "misstankta",
+     "rubrik": "Vem kan det vara, så här långt?",
      "steg": [
-      "Polisen har sorterat loggen på ett visst sätt för att den ska bli lättare att läsa. Vad händer med kolumnen längst till vänster?",
-      "Löpnumret ökar alltid med ett. Skriv om loggen i nummerordning och se var klockslagen hoppar bakåt.",
-      "Efter nummer 1179 (02.51) kommer nummer 1180 (02.34). Där går klockan tillbaka en timme. Allt till och med 1179 hände före hoppet, allt från 1180 efter. Vilka rörde sig i huset efter dödsfallet?",
-      "Henrik dog 02.41 andra gången. Efter det kommer nummer 1185, Henriks stulna kort i dörren mot sjön 02.54, och två minuter senare nummer 1186, Cecilia Brandts kort till rum 2. Hon gick alltså in på rummet två gånger: 02.51 första varvet och 02.56 andra."
+      "Det går inte att avgöra ännu. Ni ska ha flera namn kvar när mobilen är genomgången.",
+      "Fundera i stället på om kortspelarnas alibi verkligen gäller rätt tidpunkt. Se Tider som inte går ihop.",
+      "Skriv upp vad varje person påstår att de gjorde när Henrik dog. I kuvert B kan ni pröva påståendena ett i taget."
      ]
     }
    ]
@@ -90,6 +61,16 @@
   {
    "namn": "När kuvert B är öppet",
    "problem": [
+    {
+     "id": "logg",
+     "rubrik": "Passerloggen",
+     "steg": [
+      "Loggen är delad: A06 i kuvert A och B11 i kuvert B. Polisen har sorterat båda för att de ska bli lättare att läsa. Vad händer med kolumnen längst till vänster?",
+      "Löpnumret ökar alltid med ett. Lägg ihop utdragen, skriv om dem i nummerordning och se var klockslagen hoppar bakåt.",
+      "Efter nummer 1179 (02.51) kommer nummer 1180 (02.34). Där går klockan tillbaka en timme. Allt till och med 1179 hände före hoppet, allt från 1180 efter. Vilka rörde sig i huset efter dödsfallet?",
+      "Henrik dog 02.41 andra gången. Efter det kommer nummer 1185, Henriks stulna kort i dörren mot sjön 02.54, och två minuter senare nummer 1186, Cecilia Brandts kort till rum 2. Hon gick alltså in på rummet två gånger: 02.51 första varvet och 02.56 andra."
+     ]
+    },
     {
      "id": "spar",
      "rubrik": "Sidan med fartygsspår",
@@ -128,6 +109,35 @@
       "Titta på löpnumren. Larmet har nummer 1181. Jonas gick in i rum 4 med nummer 1178.",
       "Larmet gick alltså när Jonas redan var på sitt rum, och det återställdes med en knapp inne i rummet. Vem har berättat om larmet och om ett gräl i dörren? Läs också vad Agneta (B02) och Karin (B08) hörde under sitt samtal.",
       "Mira talade sanning. Hon och Jonas stod och grälade i dörren till rum 4 från 02.38 till 02.48. Agneta och Karin hörde larmet pipa under samtalet som började 02.35, så det gick just då. Henrik dog 02.41. De är varandras alibi, och båda är oskyldiga."
+     ]
+    },
+    {
+     "id": "protokoll",
+     "rubrik": "Kortprotokollet",
+     "steg": [
+      "Protokollet är inget chiffer. Siffrorna är bud och poäng i ett vanligt parti plump, och de döljer ingen kod.",
+      "Det är skrivet för hand. Har ni sett något annat handskrivet som ingen har skrivit under?",
+      "Jämför med fotot av lappen i Henriks mobil. Mer om det finns under Den osignerade lappen."
+     ]
+    },
+    {
+     "id": "lapp",
+     "rubrik": "Den osignerade lappen",
+     "steg": [
+      "Fotot av lappen finns bland Henriks bilder. Den har ingen underskrift, men den är skriven för hand. Vilka handskrivna saker finns i kuvert B?",
+      "Lägg lappen bredvid gästboken och protokollet från kortspelet. Se på formen, inte på innehållet.",
+      "Protokollet är skrivet av en enda person hela kvällen. Vem det var framgår av förhören.",
+      "Det är Cecilia Brandts handstil. Samma hand har skrivit lappen, kortprotokollet och hennes hälsning i gästboken."
+     ]
+    },
+    {
+     "id": "deposition",
+     "rubrik": "Lådan i Skärgårdsarkivet",
+     "steg": [
+      "Ni behöver två saker: ett nummer och ett lösenord. Numret finns i Henriks mejl. Lösenordet beskriver han i den låsta anteckningen.",
+      "Adressen till arkivet står i mejlet och i anteckningen. ”Hon” är fortfarande samma hon. Djupet hittar ni på sjökortet i kuvert B.",
+      "Lägg en linjal mellan fyren och kyrkan och en annan mellan kallbadhuset och Måsskärs båk. Använd de röda punkterna. Läs siffran där linjerna korsar varandra.",
+      "Siffran är 38. Depositionen har nummer 2025-117 och lösenordet är VENDELA38."
      ]
     }
    ]
