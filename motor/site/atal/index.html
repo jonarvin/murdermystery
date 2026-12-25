@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Åtal – {{fall:titel}}</title>
+<link rel="stylesheet" href="../lib/fonts.css">
+<link rel="stylesheet" href="atal.css">
+</head>
+<body>
+<p class="hem"><a href="../">Till utredningsportalen</a></p>
+<main id="blad">
+  <section id="grind">
+    <p class="mal">Mål {{fall:arende}}</p>
+    <h1>Stämningsansökan</h1>
+    <p>Frågorna på nästa sida säger i sig något om fallet. Vänta därför tills ni har gått igenom allt material och enats om vad som hände.</p>
+    <p>Ni får veta om åtalet håller eller inte. När alla svar stämmer öppnas slutet.</p>
+    <button id="redo">Vi är redo</button>
+  </section>
+  <section id="fragor" hidden>
+    <p class="mal">Mål {{fall:arende}}</p>
+    <h1>Stämningsansökan</h1>
+    <form id="f" novalidate>
+      <div id="faltlista"></div>
+      <button id="prova">Lämna in</button>
+      <p class="res" id="res" role="status"></p>
+      <p class="antal" id="antal"></p>
+    </form>
+  </section>
+</main>
+<div id="slut" hidden tabindex="-1"></div>
+<p class="hem" id="efter" hidden><button id="igen">Stäng slutet och visa frågorna igen</button></p>
+<p class="fin">Fiktivt spelmaterial</p>
+<script src="../lib/lock.js"></script>
+<script src="../data/fall.js"></script>
+<script src="../data/lasta-atal.js"></script>
+<script src="atal.js"></script>
+</body>
+</html>

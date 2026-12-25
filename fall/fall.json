@@ -1,0 +1,128 @@
+{
+  "titel": "Exempelfallet",
+  "slug": "exempel",
+  "kort": "Ett litet övningsfall som visar hur mallen fungerar.",
+  "myndighet": "Exempelpolisen",
+  "arende": "EX-2025-001",
+  "ingress": [
+    "Direktör Berg hittades död i biblioteket klockan nio på kvällen.",
+    "Tre personer fanns i huset. Alla säger att de var någon annanstans."
+  ],
+  "regler": [
+    [
+      "Läs kuvert A.",
+      "Där finns koden till mobilen."
+    ],
+    [
+      "Öppna mobilen.",
+      "Koden går att räkna ut."
+    ],
+    [
+      "Väck åtal",
+      "när alla är eniga."
+    ]
+  ],
+  "kuvert": [
+    {
+      "id": "a",
+      "namn": "Kuvert A",
+      "text": "Rapport och beslag."
+    },
+    {
+      "id": "b",
+      "namn": "Kuvert B",
+      "text": "Öppnas med lösenordet ni hittar i mobilen.",
+      "textOppen": "Kompletterande handling.",
+      "kod": "KORPEN"
+    }
+  ],
+  "mobil": {
+    "rubrik": "Direktör Bergs mobil",
+    "text": "Låg i jackfickan. Låst med fyrsiffrig kod.",
+    "kod": "1874",
+    "datum": "Måndag 3 mars",
+    "tapet": "bakgrund-mobil",
+    "notiser": [
+      [
+        "meddelanden",
+        "Meddelanden",
+        "Nytt meddelande",
+        "20:41"
+      ]
+    ]
+  },
+  "lasta": {
+    "anteckning": "UGGLA"
+  },
+  "personer": [
+    {
+      "id": "alva",
+      "namn": "Alva Ek",
+      "roll": "41 år, bibliotekarie"
+    },
+    {
+      "id": "bo",
+      "namn": "Bo Lind",
+      "roll": "58 år, trädgårdsmästare"
+    },
+    {
+      "id": "cleo",
+      "namn": "Cleo Ask",
+      "roll": "33 år, sekreterare"
+    }
+  ],
+  "atal": [
+    {
+      "typ": "person",
+      "fraga": "Vem dödade direktör Berg?",
+      "svar": "Cleo Ask"
+    },
+    {
+      "typ": "val",
+      "fraga": "Vilket föremål användes?",
+      "alternativ": [
+        "Ljusstaken",
+        "Brevpressen",
+        "Eldgaffeln"
+      ],
+      "svar": "Ljusstaken"
+    }
+  ],
+  "faser": [
+    "a",
+    "mobil",
+    "b"
+  ],
+  "slutsatser": [
+    {
+      "id": "foremal",
+      "text": "Ljusstaken saknar damm och har fått ny plats",
+      "faser": [
+        "a"
+      ],
+      "nodvandig": true,
+      "svarar": [
+        2
+      ]
+    },
+    {
+      "id": "mote",
+      "text": "Mördaren hade lånat biblioteksnyckeln",
+      "faser": [
+        "mobil"
+      ],
+      "nodvandig": true
+    },
+    {
+      "id": "vem",
+      "text": "Nyckelkvittensen visar vem som hade nyckeln",
+      "faser": [
+        "b"
+      ],
+      "nodvandig": true,
+      "svarar": [
+        1
+      ]
+    }
+  ]
+}
