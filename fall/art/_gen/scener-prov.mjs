@@ -1,0 +1,3 @@
+import * as M from './scener-motor.mjs'; const { Scen, bild, klar, kor, grid } = M; import { fiolmat, fiol, snacka, SKRUVAR, skruv } from './scener-fiol.mjs';
+bild('prov-fiol', async n => { const S = new Scen({ W: 1200, H: 900, spp: 100, kam: { p: [28, 14, 90], mot: [2, 30, 0], fov: 45 }, himmel: { zenit: '#aab4c0', horisont: '#665c50', I: .5 } }); const m = await fiolmat(S); fiol(S, m); const m2 = await fiolmat(S, { vit: true }); fiol(S, m2, q => q.t(-27, 0, 0), { bara: true }); fiol(S, m, q => q.ry(80).t(28, 0, -5)); S.add(grid(1, 1, (u, v) => [(u - .5) * 400, v * 200 - 60, -30]), S.mat({ c: '#555b60' })); S.ljus({ p: [-60, 90, 80], r: 8, I: 14000 }); await klar(n, S.render(n)); });
+await kor();

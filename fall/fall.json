@@ -1,128 +1,63 @@
 {
-  "titel": "Exempelfallet",
-  "slug": "exempel",
-  "kort": "Ett litet övningsfall som visar hur mallen fungerar.",
-  "myndighet": "Exempelpolisen",
-  "arende": "EX-2025-001",
-  "ingress": [
-    "Direktör Berg hittades död i biblioteket klockan nio på kvällen.",
-    "Tre personer fanns i huset. Alla säger att de var någon annanstans."
+ "titel": "Nattåg 94",
+ "slug": "nattag-94",
+ "kort": "En fiolbyggare hittas död i en sovvagn som har snöat in på fjället. För två spelare med var sin mapp och var sin telefon. Svår.",
+ "myndighet": "Banpolisen Nord",
+ "arende": "BP-2026-0214-94",
+ "ingress": [
+  "Klockan två på natten till alla hjärtans dag 2026 körde nattåg 94 fast i en snödriva på fjället. En halvtimme senare hittades fiolbyggaren Arvid Wessling död i hytt 4.",
+  "Ingen kom till tåget och ingen lämnade det. I sovvagnen fanns en stråkkvartett, kvartettens mecenat och en sovvagnsvärd.",
+  "Polisen har en anhållen och en teori som nästan går ihop. Ni är två granskare. Ni har fått var sin halva av utredningen, och ingen av er kan lösa fallet ensam."
+ ],
+ "regler": [
+  ["Ta var sin telefon och var sin mapp.", "En av er är Spåret, den andra är Vagnen. Läs på egen hand i ungefär tjugo minuter."],
+  ["Berätta, men visa inte.", "Ni får säga och läsa upp allt ur er mapp. Skärmen håller ni för er själva."],
+  ["Öppna mobilen och kofferten ihop.", "Koderna går att räkna ut. Ofta har den ena frågan och den andra svaret."],
+  ["Bryt de sista kuverten.", "Var och en får ett till. Då är ni nära slutet."],
+  ["Väck åtal", "när ni är överens. Räkna med ungefär två timmar."]
+ ],
+ "kuvert": [
+  {"id": "a", "namn": "Spåret", "roll": "Spåret", "text": "Mapp till granskare 1. Tidtabell, spår, signaler, förare och ett mötande godståg."},
+  {"id": "b", "namn": "Vagnen", "roll": "Vagnen", "text": "Mapp till granskare 2. Hytter, resenärer, fynd och förhör."},
+  {"id": "c", "namn": "Kofferten", "text": "Arvid Wesslings koffert ur bagagevagnen. Bokstavslås med sex bokstäver.", "textOppen": "Tre papper låg längst ner. Läs dem ihop.", "kod": "BAGAGE"},
+  {"id": "d", "namn": "Spåret, del 2", "efter": "c", "roll": "Spåret", "text": "Skriv två uppgifter i följd, bara siffror: numren på de hytter där det lyste när godståget gick förbi, i stigande ordning, och sedan numret på Wesslings orderkort.", "textOppen": "Kompletterande utredning, 17 februari.", "kod": "1468118"},
+  {"id": "e", "namn": "Vagnen, del 2", "efter": "c", "roll": "Vagnen", "text": "Skriv tre uppgifter i följd, bara siffror: klockslaget då mötet var över (fyra siffror), numret på hytten där det fanns två personer, och numret på veckan då originalet lämnades in.", "textOppen": "Kompletterande utredning, 17 februari.", "kod": "0136810"}
+ ],
+ "mobil": {
+  "rubrik": "Arvid Wesslings mobil",
+  "text": "Låg på fönsterbordet i hytt 4. Låst med fyrsiffrig kod. Läs den ihop.",
+  "kod": "1364",
+  "datum": "Lördag 14 februari",
+  "tapet": "bakgrund-mobil",
+  "notiser": [
+   ["meddelanden", "Linn", "Är ni framme? Jag ser att tåget står.", "06:52"],
+   ["samtal", "Samtal", "Missat samtal: Linn (3)", "07:15"],
+   ["kalender", "Kalender", "Styrelsemöte, Stjerneska stiftelsen", "13:00"]
   ],
-  "regler": [
-    [
-      "Läs kuvert A.",
-      "Där finns koden till mobilen."
-    ],
-    [
-      "Öppna mobilen.",
-      "Koden går att räkna ut."
-    ],
-    [
-      "Väck åtal",
-      "när alla är eniga."
-    ]
-  ],
-  "kuvert": [
-    {
-      "id": "a",
-      "namn": "Kuvert A",
-      "text": "Rapport och beslag."
-    },
-    {
-      "id": "b",
-      "namn": "Kuvert B",
-      "text": "Öppnas med lösenordet ni hittar i mobilen.",
-      "textOppen": "Kompletterande handling.",
-      "kod": "KORPEN"
-    }
-  ],
-  "mobil": {
-    "rubrik": "Direktör Bergs mobil",
-    "text": "Låg i jackfickan. Låst med fyrsiffrig kod.",
-    "kod": "1874",
-    "datum": "Måndag 3 mars",
-    "tapet": "bakgrund-mobil",
-    "notiser": [
-      [
-        "meddelanden",
-        "Meddelanden",
-        "Nytt meddelande",
-        "20:41"
-      ]
-    ]
-  },
-  "lasta": {
-    "anteckning": "UGGLA"
-  },
-  "personer": [
-    {
-      "id": "alva",
-      "namn": "Alva Ek",
-      "roll": "41 år, bibliotekarie"
-    },
-    {
-      "id": "bo",
-      "namn": "Bo Lind",
-      "roll": "58 år, trädgårdsmästare"
-    },
-    {
-      "id": "cleo",
-      "namn": "Cleo Ask",
-      "roll": "33 år, sekreterare"
-    }
-  ],
-  "atal": [
-    {
-      "typ": "person",
-      "fraga": "Vem dödade direktör Berg?",
-      "svar": "Cleo Ask"
-    },
-    {
-      "typ": "val",
-      "fraga": "Vilket föremål användes?",
-      "alternativ": [
-        "Ljusstaken",
-        "Brevpressen",
-        "Eldgaffeln"
-      ],
-      "svar": "Ljusstaken"
-    }
-  ],
-  "faser": [
-    "a",
-    "mobil",
-    "b"
-  ],
-  "slutsatser": [
-    {
-      "id": "foremal",
-      "text": "Ljusstaken saknar damm och har fått ny plats",
-      "faser": [
-        "a"
-      ],
-      "nodvandig": true,
-      "svarar": [
-        2
-      ]
-    },
-    {
-      "id": "mote",
-      "text": "Mördaren hade lånat biblioteksnyckeln",
-      "faser": [
-        "mobil"
-      ],
-      "nodvandig": true
-    },
-    {
-      "id": "vem",
-      "text": "Nyckelkvittensen visar vem som hade nyckeln",
-      "faser": [
-        "b"
-      ],
-      "nodvandig": true,
-      "svarar": [
-        1
-      ]
-    }
-  ]
+  "felkod": ["Fel kod.", "Fel kod. Han bytte den varje gång han reste.", "Fortfarande fel. Fråga varandra, inte telefonen.", "Fel kod.", "Fel kod. Tänk på när han satte den."]
+ },
+ "lasta": {"anteckning": "435"},
+ "personer": [
+  {"id": "helena", "namn": "Helena Roos", "roll": "51 år, förste violin, hytt 8"},
+  {"id": "dario", "namn": "Dario Levin", "roll": "38 år, andre violin, hytt 6"},
+  {"id": "nadja", "namn": "Nadja Öberg", "roll": "29 år, viola, hytt 3"},
+  {"id": "leif", "namn": "Leif Anker", "roll": "67 år, cello, hytt 2"},
+  {"id": "margareta", "namn": "Margareta Stjerne", "roll": "72 år, stiftelsens ordförande, hytt 1"},
+  {"id": "emil", "namn": "Emil Norrby", "roll": "26 år, sovvagnsvärd"}
+ ],
+ "atal": [
+  {"typ": "person", "fraga": "Vem dödade Arvid Wessling?", "svar": "Leif Anker"},
+  {"typ": "val", "fraga": "Varifrån kastades kniven ut?", "alternativ": ["Fönstret i hytt 3", "Fönstret i hytt 4", "Ett fönster i korridoren", "Toaletten i vagnens ände", "Dörren till bagagevagnen"], "svar": "Ett fönster i korridoren"},
+  {"typ": "val", "fraga": "Vad berättade gärningspersonen om som inte går att se från den egna hytten?", "alternativ": ["Godståget i Vindskaret", "Det gula ljuset", "Det upplysta kapellet", "Snödrivan vid tunneln", "Forsen under bron"], "svar": "Det upplysta kapellet"},
+  {"typ": "val", "fraga": "Varför dödades Arvid Wessling?", "alternativ": ["Han hade värderat ner någons instrument", "Han hade ruinerat någons familj", "Han tänkte köpa fiolen själv", "Han visste vem som hade beställt kopian", "Han ville stoppa lördagens konsert"], "svar": "Han visste vem som hade beställt kopian"}
+ ],
+ "faser": ["a", "b", "mobil", "c", "d", "e"],
+ "slutsatser": [
+  {"id": "lok", "text": "Älvkroken är en säckstation och godstågets förare såg sovvagnen näst sist", "faser": ["a"], "nodvandig": true},
+  {"id": "vand", "text": "Vagnen är vänd jämfört med vagnsplanen: Wessling levde 01.35, två satt i hytt 8, och kniven kom från korridorsidan", "faser": ["b"], "nodvandig": true, "svarar": [2]},
+  {"id": "motet", "text": "Mötet är tågmötet 01.36, och fiolen är en kopia", "faser": ["mobil"], "nodvandig": true},
+  {"id": "bestallaren", "text": "Någon med originalet vecka 10–13 2017 beställde kopian", "faser": ["c"], "nodvandig": true, "svarar": [4]},
+  {"id": "sidan", "text": "Kapellet ligger på korridorsidan, det gula ljuset på hyttsidan. Levin satt i loket", "faser": ["d"], "nodvandig": true, "svarar": [3]},
+  {"id": "vem", "text": "Anker säger att han såg kapellet från sängen och hade originalet; Roos och Norrby var tillsammans", "faser": ["e"], "nodvandig": true, "svarar": [1, 3]}
+ ]
 }
