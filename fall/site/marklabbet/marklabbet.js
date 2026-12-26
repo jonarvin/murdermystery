@@ -19,7 +19,7 @@ $('form').onsubmit = async e => {
   $('in').disabled = true; s.textContent = 'Letar i arkivet …';
   try {
     if (await visa(o + l, true)) { set(o + l); s.textContent = ''; $('form').reset(); fel = 0; }
-    else { fel++; s.textContent = 'Ordernumret och lösenordet hör inte ihop.' + (fel > 1 ? ' Har du glömt lösenordet? Läs mejlet vi skickade när rapporten blev klar.' : ' Kontrollera båda och försök igen.'); }
+    else { fel++; s.textContent = 'Ordernumret och lösenordet hör inte ihop.' + (fel > 1 ? ' Lösenordet är namnet på en provpunkt på beställarens egen karta. Utan kartan går det inte att gissa.' : ' Kontrollera båda och försök igen.'); }
   } catch (err) { s.textContent = err.message; }
   $('in').disabled = false;
 };
