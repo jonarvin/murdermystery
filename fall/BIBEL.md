@@ -42,7 +42,7 @@ Bruksort i Småland, 380 invånare, bruket grundat **1876**, 150 år. Bäcken **
 - **Kyrkparkeringen** med laddstolpar: **450 m** från hyttan, utanför grinden, 5–6 minuters gång.
 - **Bruksgatan 2–24**: tolv arbetarbostäder från 1948 på andra sidan bäcken, 250 m österut. Lekplats med gungor och sandlåda. Ägs av Byabolaget sedan 2023. Mona bor i nr 4, Evert i nr 10 (husen har bara jämna nummer). Nour hyr ett rum hos Evert.
 - **Kvarntorpet**: Oves hus med egen brunn, 600 m nedströms.
-- Grinden låstes **21.00** när allmänheten gått. Inifrån öppnas den fritt, utifrån krävs kod. Grindens logg: ut 21.59 (Broman), in 22.24 (Bromans kod). Loggen kommer först i C. Ingen utomstående var inne. Kvar fanns åtta personer vid långbordet samt kökshjälpen **Tilde Berg**, 17, i värdshuset.
+- Grinden låstes **21.00** när allmänheten gått. Inifrån öppnas den fritt, utifrån krävs kod. Grindens logg: ut 22.01 (Broman), in 22.24 (Bromans kod). Loggen kommer först i C. Ingen utomstående var inne. Kvar fanns åtta personer vid långbordet samt kökshjälpen **Tilde Berg**, 17, i värdshuset.
 
 ## Personer
 | Id | Namn | Född | Ålder | Roll | Motiv som syns | Hemlighet | Röst | Porträtt | Skor den kvällen |
@@ -83,7 +83,7 @@ Alla som arbetat på bruket eller vuxit upp i byn vet hur inläggningsluckan fun
 | 21.50–21.57 | Gästglas 2, Stellan (Nour hjälper) |
 | 21.55 | Ingegerd till Kristallsalen. Ljuset tänds |
 | 21.58–22.05 | Gästglas 3, Camilla (Nour hjälper) |
-| 21.59 | Stellan ut genom grinden till laddstolpen |
+| 22.01 | Stellan ut genom grinden till laddstolpen |
 | 22.03 | Mona byter lapp med Ove: "Ta min du, jag har ostkakan i ugnen." Hon får sexan |
 | 22.04 | Mona in i Kristallsalen |
 | 22.05 | Nour lämnar över till Evert: hon är orolig för skålen och går till kylugn A |
@@ -115,7 +115,7 @@ Alla som arbetat på bruket eller vuxit upp i byn vet hur inläggningsluckan fun
 |---|---|---|---|---|
 | Filip | ute på gården, rökte, ensam | "Jag stod på terrassen med Camilla." (Lögn) | på kontoret med Camilla | skannern 22.08, advokat Sandell i telefon 22.09–22.14 |
 | Camilla | i hyttan, filmade | "På terrassen, med Filip." (Lögn) | samma | samma |
-| Stellan | i hyttan | "I bilen. Jag ringde några samtal." Vill inte säga varför han satt där | vid laddstolpen, 450 m bort | laddlogg 22.08 och 22.17, grinden ut 21.59, in 22.24 |
+| Stellan | i hyttan | "I bilen. Jag ringde några samtal." Vill inte säga varför han satt där | vid laddstolpen, 450 m bort | laddlogg 22.08 och 22.17, grinden ut 22.01, in 22.24 |
 | Evert | i hyttan, blåste | vid ugnen med nummer fyra, "Mona" | vid ugnen med Ove | Hyttkameran 22.10 |
 | Nour | i hyttan | "I kylrummet. Ensam." | sant | panelens logg, en tryckning varje minut 22.07–22.13, användare NH |
 | Ove | på bryggan, ensam | "Jag har sagt när jag blåste. Ni har skrivit upp något annat." | vid ugnen med Evert | Hyttkameran 22.10 (gröna stövlar), klart gästglas |
@@ -132,7 +132,7 @@ Alla som arbetat på bruket eller vuxit upp i byn vet hur inläggningsluckan fun
 ## Gåtkedja
 1. **Mobilens PIN = 4162.** A12 (Nour): *"Hon hade samma kod till telefonen som till Uranskåpet. 'Fyra hyllor, fyra siffror, uppifrån och ner. Men du ser dem inte i dagsljus.' Hon tyckte att hon var rolig."* A06: i hennes kofta en liten **UV-ficklampa**. A20: uranglas lyser grönt i ultraviolett ljus; webbplatsen har en UV-lampa. Webbplatsens Uranskåp: fyra hyllor med sju glas var; med lampan lyser **4, 1, 6, 2**.
 2. **Låst anteckning = GULD.** Ledtext: "Det som gör farfars vas röd". A19 Mängboken: rubinrött = guld (selen ger rosa, koppar ger turkost).
-3. **Kuvert B = 2211.** Portalen: "Fyra siffror: klockslaget då någon rörde sig i Kristallsalen för sista gången före larmet." Rimlig felgissning: 2221, 2247. Trådens rader + mejlet om tio minuter. A03 och en broschyr nämner inte fördröjningen.
+3. **Kuvert B = 2211.** Portalen: "Fyra siffror: klockslaget då någon rörde sig i Kristallsalen för sista gången innan skålen gick sönder." Rimlig felgissning: 2221, 2247. Trådens rader + mejlet om tio minuter. A03 och en broschyr nämner inte fördröjningen.
 4. **Kuvert C = 196147.** Portalen: "Sex siffror: inventarienumret på det som saknas i Kristallsalen." B03 har 22 föremål, katalogen 24. Två saknas: 1990-64 (massiv klar kula) är utlånad enligt katalogen, 1961-47 är borta.
 5. **Provsvaret** på webbplatsen Marklabbet: ordernummer **ML-2087** (mejlet i mobilen, B13) och lösenord = namnet på provpunkt 9 = **RABARBERLANDET** (Ingegerds handritade provkarta C08; ledtråd om lösenordet i labbets mejl i mobilen). Id i `lasta`: `provsvar`, kod `ML2087RABARBERLANDET`. Webbsidan normaliserar "2087", "ML 2087", "ML-2087".
 6. **Åtalet.**
