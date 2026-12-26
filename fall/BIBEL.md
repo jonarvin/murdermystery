@@ -154,6 +154,13 @@ Kamerarutor 420x360: ruta-1 … ruta-10. Korniga, nattliga, snö i luften, tidko
 - Hunden: cellon låg i en filt i överbädden medan Puck åkte i fodralet. På morgonen var cellon tillbaka i fodralet.
 
 ## Ändrat efter blindtest 3
-- **Skenalibi för Anker:** ljudboken om fyrvaktare gick i hytt 2 från 01.00. Öberg hörde den genom väggen (B08), Anker nämner den själv (B07). I E framgår att den gick även medan han var hos Helena, så den bevisar ingenting.
+- Ett skenalibi med ljudbok provades och togs bort igen: genrevana testare läste det som en vink.
 - Vännen nämns inte längre av Anker före E. Han gråter inte i B07. Arvid skriver inte längre att han känt "alla utom pojken".
 - Fiolerna byttes på Wienresan 9–12 september 2017 (D05, epilogen).
+
+## Ändrat efter blindtest 4
+- Kvällen den 13:e: 23.00 Margareta går till toaletten utan kryckor (Emil ser det). 23.30 Emil ser Arvid läsa. 23.35 Arvid och Helena talas vid utanför hytt 8: hon ska inte oroa sig för värderingen. 23.40 Arvid och Leif. 23.45 Arvid ger Dario tidtabellen. 23.52 anteckningen.
+- Nadja hör någon gå förbi igen en stund efter toaletten: det är Emil 01.56. Ser ut att peka på någon längre bort (Helena, Dario).
+- Falck såg Helena och Emil i hytt 8 01.50 (med hunden i knät). Därmed har alla utom Leif oberoende alibi för knivkastet.
+- "Räven": Emil rastade Puck efter stoppet. Köttbullarna: Leif bad Helena köpa en portion till Puck.
+- 09.50 ringde Strömbäck trafikledningen om ficklampan (A06), därför kunde Dahl få frågan 11.05.

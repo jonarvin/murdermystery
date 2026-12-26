@@ -43,7 +43,7 @@ static bool isect(V o,V d,Hit&h,float tmin=1e-3f){V id(1/(fabsf(d.x)<1e-9f?1e-9f
 static float shadow(V o,V d,float tmax){V id(1/(fabsf(d.x)<1e-9f?1e-9f:d.x),1/(fabsf(d.y)<1e-9f?1e-9f:d.y),1/(fabsf(d.z)<1e-9f?1e-9f:d.z));int st[96],sp=0;float tn,T=1;if(!boxhit(bvh[0],o,id,tmax,tn))return 1;st[sp++]=0;while(sp){const Node&n=bvh[st[--sp]];if(n.n){for(int k=0;k<n.n;k++){int i=ord[n.a+k];float t,u,v;if(trih(i,o,d,2e-3f,tmax,t,u,v)&&alphaAt(i,u,v)>.5f){const Mat&m=mats[MI[i]];if(m.type==1){T*=.88f;continue;}if(m.type==3&&m.p1>0)continue;return 0;}}}else{if(boxhit(bvh[n.a],o,id,tmax,tn))st[sp++]=n.a;if(boxhit(bvh[n.a+1],o,id,tmax,tn))st[sp++]=n.a+1;}}return T;}
 static V sky(V d){V z(cfg[20],cfg[21],cfg[22]),h(cfg[23],cfg[24],cfg[25]),g(cfg[26],cfg[27],cfg[28]);if(cfg[30]>=0){float o[4];sample(tex[(int)cfg[30]],atan2f(d.x,-d.z)/6.2831853f+.5f,min(.9999f,max(.0001f,acosf(max(-1.f,min(1.f,d.y)))/3.14159265f)),o);return V(o[0],o[1],o[2])*cfg[31];}if(d.y<0)return g;return h+(z-h)*powf(d.y,cfg[29]);}
 static void basis(V n,V&a,V&b){a=fabsf(n.x)>.5f?V(0,1,0):V(1,0,0);a=norm(cross(a,n));b=cross(n,a);}
-static V fres(V f0,float c){float k=powf(1-min(1.f,max(0.f,c)),5);return f0+(V(1)-f0)*k;}
+static V fres(V f0,float c){if(mx(f0)<=0)return V(0);float k=powf(1-min(1.f,max(0.f,c)),5);return f0+(V(1)-f0)*k;}
 static float Dg(float nh,float a){float a2=a*a,d=nh*nh*(a2-1)+1;return a2/(3.14159265f*d*d);} static float G1(float c,float a){float a2=a*a;return 2*c/(c+sqrtf(a2+(1-a2)*c*c));}
 static float spot(const Light&l,V w){if(l.pw<=0&&l.cmin<=-1)return 1;float c=dot(-w,l.d);if(c<l.cmin)return 0;float e=min(1.f,(c-l.cmin)/max(1e-3f,l.p1));return powf(max(0.f,c),l.pw)*e*e*(3-2*e);}
 struct Feat{V alb,n;float z;};
