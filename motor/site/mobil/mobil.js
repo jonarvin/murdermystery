@@ -189,7 +189,7 @@
     samtal() {
       return appView('Samtal', null, h('div', { class: 'body' }, D.calls.map(c => h('div', { class: 'row' }, avatar(c.n),
         h('span', { class: 'm' }, h('b', { class: c.k === 'missat' ? 'miss' : '', text: c.n }), h('span', { text: { in: 'Inkommande', ut: 'Utgående', missat: 'Missat' }[c.k] + (c.l ? ', ' + c.l : '') })),
-        h('time', {}, dShort(c.d), h('br'), c.t))), h('p', { class: 'foot', text: 'Visar samtal från och med 20 september' })));
+        h('time', {}, dShort(c.d), h('br'), c.t))), h('p', { class: 'foot', text: 'Visar samtal från och med ' + dLong(D.calls.map(c => c.d).sort()[0]).replace(/^\S+ /, '') })));
     },
     bilder(id) {
       if (id) return photoView(id);
