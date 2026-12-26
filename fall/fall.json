@@ -1,128 +1,251 @@
 {
-  "titel": "Exempelfallet",
-  "slug": "exempel",
-  "kort": "Ett litet övningsfall som visar hur mallen fungerar.",
-  "myndighet": "Exempelpolisen",
-  "arende": "EX-2025-001",
-  "ingress": [
-    "Direktör Berg hittades död i biblioteket klockan nio på kvällen.",
-    "Tre personer fanns i huset. Alla säger att de var någon annanstans."
+ "titel": "Fallet Glimmeryd",
+ "slug": "glimmeryd",
+ "kort": "Ett glasbruk i Småland firar hundrafemtio år. Klockan 22.47 krossas jubileumsskålen, och ägaren ligger död bland skärvorna. Medelsvår, 4–8 spelare.",
+ "myndighet": "Smålandspolisen",
+ "arende": "SP-2026-0815-03",
+ "ingress": [
+  "Lördagen den 15 augusti 2026 firade Glimmeryds glasbruk hundrafemtio år med hyttsill vid ugnen. Klockan 22.47 hördes en krasch tvärs över gården.",
+  "Bland skärvorna av jubileumsskålen låg ägaren Ingegerd Hammar, 71 år. Grinden var låst. Sju personer hade suttit till bords med henne.",
+  "En av dem är anhållen, och på fredag klockan tio är det häktningsförhandling. Utredaren är inte säker på sin sak. Därför har hon ringt er."
+ ],
+ "regler": [
+  [
+   "Dela upp kuvert A.",
+   "Det består av fyra spår. Brevet visar hur ni fördelar dem på fyra till åtta personer."
   ],
-  "regler": [
-    [
-      "Läs kuvert A.",
-      "Där finns koden till mobilen."
-    ],
-    [
-      "Öppna mobilen.",
-      "Koden går att räkna ut."
-    ],
-    [
-      "Väck åtal",
-      "när alla är eniga."
-    ]
+  [
+   "Berätta för varandra.",
+   "Ingen har hela bilden. Jämför det ni har läst innan ni drar slutsatser."
   ],
-  "kuvert": [
-    {
-      "id": "a",
-      "namn": "Kuvert A",
-      "text": "Rapport och beslag."
-    },
-    {
-      "id": "b",
-      "namn": "Kuvert B",
-      "text": "Öppnas med lösenordet ni hittar i mobilen.",
-      "textOppen": "Kompletterande handling.",
-      "kod": "KORPEN"
-    }
+  [
+   "Öppna mobilen.",
+   "Den tillhörde Ingegerd Hammar. Koden går att räkna ut."
   ],
-  "mobil": {
-    "rubrik": "Direktör Bergs mobil",
-    "text": "Låg i jackfickan. Låst med fyrsiffrig kod.",
-    "kod": "1874",
-    "datum": "Måndag 3 mars",
-    "tapet": "bakgrund-mobil",
-    "notiser": [
-      [
-        "meddelanden",
-        "Meddelanden",
-        "Nytt meddelande",
-        "20:41"
-      ]
-    ]
-  },
-  "lasta": {
-    "anteckning": "UGGLA"
-  },
-  "personer": [
-    {
-      "id": "alva",
-      "namn": "Alva Ek",
-      "roll": "41 år, bibliotekarie"
-    },
-    {
-      "id": "bo",
-      "namn": "Bo Lind",
-      "roll": "58 år, trädgårdsmästare"
-    },
-    {
-      "id": "cleo",
-      "namn": "Cleo Ask",
-      "roll": "33 år, sekreterare"
-    }
+  [
+   "Bryt kuvert B och C.",
+   "Koderna finns i det ni redan har. Varje del ändrar bilden."
   ],
-  "atal": [
-    {
-      "typ": "person",
-      "fraga": "Vem dödade direktör Berg?",
-      "svar": "Cleo Ask"
-    },
-    {
-      "typ": "val",
-      "fraga": "Vilket föremål användes?",
-      "alternativ": [
-        "Ljusstaken",
-        "Brevpressen",
-        "Eldgaffeln"
-      ],
-      "svar": "Ljusstaken"
-    }
+  [
+   "Följ länkarna.",
+   "Webbplatserna i handlingarna hör till utredningen."
   ],
-  "faser": [
-    "a",
-    "mobil",
-    "b"
-  ],
-  "slutsatser": [
-    {
-      "id": "foremal",
-      "text": "Ljusstaken saknar damm och har fått ny plats",
-      "faser": [
-        "a"
-      ],
-      "nodvandig": true,
-      "svarar": [
-        2
-      ]
-    },
-    {
-      "id": "mote",
-      "text": "Mördaren hade lånat biblioteksnyckeln",
-      "faser": [
-        "mobil"
-      ],
-      "nodvandig": true
-    },
-    {
-      "id": "vem",
-      "text": "Nyckelkvittensen visar vem som hade nyckeln",
-      "faser": [
-        "b"
-      ],
-      "nodvandig": true,
-      "svarar": [
-        1
-      ]
-    }
+  [
+   "Väck åtal",
+   "när alla är eniga. Räkna med två och en halv till tre timmar."
   ]
+ ],
+ "kuvert": [
+  {
+   "id": "a",
+   "namn": "Kuvert A",
+   "text": "Grundutredningen, 17 augusti. Fyra spår att dela på. Börja med brevet."
+  },
+  {
+   "id": "b",
+   "namn": "Kuvert B",
+   "text": "Kompletterande utredning, 19 augusti. Fyra siffror: klockslaget då någon rörde sig i Kristallsalen för sista gången före larmet.",
+   "textOppen": "Kompletterande utredning, 19 augusti.",
+   "kod": "2211"
+  },
+  {
+   "id": "c",
+   "namn": "Kuvert C",
+   "text": "Teknikerns material, 20 augusti. Sex siffror: inventarienumret på det som saknas i Kristallsalen.",
+   "textOppen": "Teknikerns material, 20 augusti.",
+   "kod": "196147"
+  }
+ ],
+ "mobil": {
+  "rubrik": "Ingegerd Hammars mobil",
+  "text": "Låg i koftfickan. Låst med fyrsiffrig kod.",
+  "kod": "4162",
+  "datum": "Söndag 16 augusti",
+  "tapet": "bakgrund-mobil",
+  "notiser": [
+   [
+    "meddelanden",
+    "Kristallsalen ljus",
+    "Rörelse. Ljuset tänt.",
+    "22:48"
+   ],
+   [
+    "samtal",
+    "Samtal",
+    "Missat samtal: Filip",
+    "22:49"
+   ],
+   [
+    "mejl",
+    "Glasbygden",
+    "Bilder från kvällen?",
+    "07:40"
+   ]
+  ],
+  "felkod": [
+   "Fel kod.",
+   "Fel kod. Titta en gång till.",
+   "Fortfarande fel. Se det i ett annat ljus.",
+   "Fel kod. Hon hade skrattat åt er."
+  ]
+ },
+ "lasta": {
+  "anteckning": "GULD",
+  "provsvar": "ML2087RABARBERLANDET"
+ },
+ "personer": [
+  {
+   "id": "camilla",
+   "namn": "Camilla Rooth",
+   "roll": "48 år, vd för Rooth Resorts"
+  },
+  {
+   "id": "evert",
+   "namn": "Evert Ståhl",
+   "roll": "64 år, hyttmästare"
+  },
+  {
+   "id": "filip",
+   "namn": "Filip Hammar",
+   "roll": "41 år, vd och son till offret"
+  },
+  {
+   "id": "mona",
+   "namn": "Mona Fransson",
+   "roll": "62 år, krögare"
+  },
+  {
+   "id": "nour",
+   "namn": "Nour Haddad",
+   "roll": "24 år, lärling i hyttan"
+  },
+  {
+   "id": "ove",
+   "namn": "Ove Karlsson",
+   "roll": "67 år, pensionerad glasslipare"
+  },
+  {
+   "id": "stellan",
+   "namn": "Stellan Broman",
+   "roll": "59 år, kommunalråd"
+  }
+ ],
+ "atal": [
+  {
+   "typ": "person",
+   "fraga": "Vem dödade Ingegerd Hammar?",
+   "svar": "Mona Fransson"
+  },
+  {
+   "typ": "val",
+   "fraga": "Varför gick jubileumsskålen sönder klockan 22.47?",
+   "alternativ": [
+    "Den slogs sönder mot offret",
+    "Någon välte podiet",
+    "Någon kastade ett föremål på den",
+    "Den var full av spänningar och sprack av sig själv",
+    "Offret föll mot den"
+   ],
+   "svar": "Den var full av spänningar och sprack av sig själv"
+  },
+  {
+   "typ": "val",
+   "fraga": "Var finns mordvapnet nu?",
+   "alternativ": [
+    "I Glimmesjön",
+    "Bland skärvorna i Kristallsalen",
+    "Nedsmält i gästernas glas",
+    "I värdshusets kök",
+    "Det har aldrig lämnat Kristallsalen"
+   ],
+   "svar": "Nedsmält i gästernas glas"
+  },
+  {
+   "typ": "person",
+   "fraga": "Vem blåste sitt glas vid ugnen när Ingegerd Hammar dog?",
+   "svar": "Ove Karlsson"
+  },
+  {
+   "typ": "val",
+   "fraga": "Varför dog Ingegerd Hammar?",
+   "alternativ": [
+    "Hon tänkte stoppa försäljningen till Rooth Resorts",
+    "Hon hade skrivit om sitt testamente",
+    "Hon tänkte pensionera sin hyttmästare",
+    "Hon tänkte avslöja vem som gömt en rapport",
+    "Hon berättade att hus som bruket sålt står på förgiftad mark",
+    "Någon ville hämnas en förgiftad brunn"
+   ],
+   "svar": "Hon berättade att hus som bruket sålt står på förgiftad mark"
+  }
+ ],
+ "faser": [
+  "a",
+  "mobil",
+  "b",
+  "c"
+ ],
+ "slutsatser": [
+  {
+   "id": "skalen",
+   "text": "Skålen togs ut för varm och sprack av sig själv, 22.47 är inte dödstiden",
+   "faser": [
+    "a"
+   ],
+   "nodvandig": true,
+   "svarar": [
+    2
+   ]
+  },
+  {
+   "id": "tiden",
+   "text": "Sista rörelsen i Kristallsalen var 22.11",
+   "faser": [
+    "mobil"
+   ],
+   "nodvandig": true
+  },
+  {
+   "id": "vapnet",
+   "text": "Vapnet är Droppen 1961-47, och den är borta",
+   "faser": [
+    "b"
+   ],
+   "nodvandig": true
+  },
+  {
+   "id": "nedsmalt",
+   "text": "Droppen smältes ner i degel 2 mellan fjärde och femte gästglaset",
+   "faser": [
+    "c"
+   ],
+   "nodvandig": true,
+   "svarar": [
+    3
+   ]
+  },
+  {
+   "id": "ordning",
+   "text": "Ove blåste som fyra och Mona som sexa",
+   "faser": [
+    "c"
+   ],
+   "nodvandig": true,
+   "svarar": [
+    4,
+    1
+   ]
+  },
+  {
+   "id": "motiv",
+   "text": "Marken under Bruksgatan är förgiftad och Mona visste det på söndagsmorgonen",
+   "faser": [
+    "c"
+   ],
+   "nodvandig": true,
+   "svarar": [
+    5
+   ]
+  }
+ ]
 }
