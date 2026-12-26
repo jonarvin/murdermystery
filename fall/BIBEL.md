@@ -16,7 +16,7 @@ Två spelare, var sin telefon, var sin mapp. **Granskare 1 = Spåret** (kuvert A
 2. Polisen ljuger aldrig om fakta, men drar fel slutsatser. Avvikelser redovisas torrt och bortförklaras. Inget framhävs med kursiv, fetstil eller marginalanteckning.
 3. Ingen text före epilogen kommenterar på vilken sida Leif Ankers hytt ligger i förhållande till kapellet, eller att det skaver. Kapellet nämns bara i D02, D04 och E03 (samt ledtrådar, epilog, guide). Aldrig i A, B, mobilen eller C.
 4. Att beställaren är en gammal vän, man, musiker eller medlem av kvartetten får inte stå i mobilen eller C. Arvid skriver "beställaren" eller "personen".
-5. Hunden nämns inte före E. Spår av den finns: gnyende ljud, tallriken med vatten, två portioner köttbullar (Roos betalade), filten i cellofodralet, något med öron i en kamerabild. Att hunden är Ankers får inte gå att ana före E.
+5. Hunden nämns inte före E. Spår av den finns: gnyende ljud, tallriken med vatten, två portioner köttbullar (Roos betalade), något med öron i en kamerabild. Att hunden är Ankers får inte gå att ana före E.
 6. Märkets nummer **118** står bara i C. Veckonumren står bara i C.
 7. Ingen blodighet. Kroppen visas aldrig.
 8. Ton: knapp, konkret, torr humor. Inga klyschor.
@@ -41,7 +41,7 @@ Ingen mobiltäckning km 290–319. Ingen kom till eller lämnade tåget före po
 
 **Registrering (A05):** 01.28 298,0 stopp · 01.38 298,0 avgång · 01.40 299,2 · 01.42 301,5 · 01.44 303,8 · **01.46 306,1** · 01.48 308,2 · **01.50 309,4** · 01.52 310,9 · 01.54 313,1 · 01.56 315,2 · 01.58 317,2 · 02.00 318,2 stopp. Nedsättning 40 km/h km 309,0–309,8 (nämns först i D).
 
-**Landmärken (bara D):** km 303,5 V fjällstugan Rasta, mörk · **km 306,1 H Öde kapell**, normalt mörkt; **upplyst 13–15 februari** på grund av bisättning · **km 309,3 V serviceplan**, snöröjningsfordon S 14 stod där 01.15–02.20 med roterande gult varningsljus · km 312,0 H fors under bro · Svarttunneln.
+**Landmärken (bara D):** km 303,5 V fjällstugan Rasta, mörk · **km 306,1 H kapellet i Öde**, normalt mörkt; **upplyst 13–15 februari** på grund av bisättning · **km 309,3 V serviceplan**, snöröjningsfordon S 14 stod där 01.15–02.20 med roterande gult varningsljus (Falck såg en flicka i ett mörkt fönster när tåget gick förbi) · km 312,0 H fors under bro · Svarttunneln.
 
 ## Vagnen
 Tågets ordning **vid avgång från Hamnsund**: lok – 20 bagage – **21 sovvagn** – 22 bistro – 23 – 24 sittvagnar. Efter Älvkroken framifrån: lok 1129 – 24 – 23 – 22 – 21 – 20.
@@ -81,7 +81,7 @@ Offrets dotter: **Linn Wessling**, 36. Lokförare tåg 94: **Ragnhild Dahl**, 57
 ### Fiolen
 **Bellandi 1741**, värderad till 14 miljoner, ägs av Stjerneska stiftelsen, spelas av Helena Roos. Våren 2017 lät Leif sin vän Arvid bygga en kopia, "reserv för resor, stiftelsen vet, men för försäkringens skull får ingen få veta att den finns". Arvid brände in **W 118** i kopian. I september 2017 bytte Leif ut dem och sålde originalet i Zürich för 9,2 miljoner. Pengarna gick till kvartetten genom den anonyme givaren **"Vännen"** (sedan hösten 2017). Leif tog inget själv. Torsdag 12 februari 2026 hörde Arvid sin egen kopia på konserten i Hamnsund.
 **Ordertider:** originalet lämnat hos Wessling måndag **vecka 10** 2017 (6 mars), hämtat fredag **vecka 13** (31 mars). Kopian hämtad vecka 36.
-**Liggaren (E05), vem som hade fiolen 2017:** Roos t.o.m. 19 feb (axeln) → Stjerne 19 feb–4 mars → **Anker 4 mars–2 april** ("förvaring och översyn") → Levin 2 april–28 maj (vikarierade som förste violin) → Stjerne 28 maj–5 juni (försäkringsfoto) → Roos från 5 juni. Transport Wien 9–12 september: Anker och Levin.
+**Liggaren (D05), vem som hade fiolen 2017** (i dokumentet står bara befattningar; att Anker är kassör sedan starten står i E03)**:** Roos t.o.m. 19 feb (axeln) → Stjerne 19 feb–4 mars → **Anker 4 mars–2 april** ("förvaring och översyn") → Levin 2 april–28 maj (vikarierade som förste violin) → Stjerne 28 maj–5 juni (försäkringsfoto) → Roos från 5 juni. Transport Wien 9–12 september: Anker och Levin.
 
 ### Hemligheter
 - **Helena**: fokal dystoni i vänster hand, ska sluta efter lördagens konsert. Berättade det för Leif i natt. Ljög om att hon sov ensam. Tyckte i flera år att fiolen "blivit främmande" och trodde att det var handen.
@@ -103,7 +103,7 @@ Offrets dotter: **Linn Wessling**, 36. Lokförare tåg 94: **Ragnhild Dahl**, 57
 | Helena | ljög, spelar på den falska fiolen, okänd besökare | "sov" | Emil och hunden 01.42–01.56 | E01, E02 | e |
 | Dario | hytten tom fast han "sov", blöta skor, nedvärderad fiol, hade originalet våren 2017 | "sov" | i loket 01.35–02.10 | D04 | d |
 | Margareta | pengarna, fiolen, brådskan | "läste" | kryckor; ringde 01.40; såg gult ljus över taket | D03 + B06 | d |
-| **Leif** | släkt med inget; mörk hytt stämmer med hans ord | "låg i sängen" | **inget**. Säger att han från sängen såg kapellet, som bara syns från korridoren. Såg inget gult ljus. Hade originalet v. 10–13 | D02, D04 + E03; C01 + E05 | d+e |
+| **Leif** | släkt med inget; mörk hytt stämmer med hans ord | "låg i sängen" | **inget**. Säger att han från sängen såg kapellet, som bara syns från korridoren. Såg inget gult ljus. Hade originalet v. 10–13 | D02, D04 + E03; C01 + D05 + E03 | d+e |
 
 ## Faser och nödvändiga slutsatser
 | Fas | Nödvändig slutsats | Ledtrådar | Ser värst ut nu |
@@ -112,12 +112,12 @@ Offrets dotter: **Linn Wessling**, 36. Lokförare tåg 94: **Ragnhild Dahl**, 57
 | mobil | Fiolen är en kopia som Arvid själv byggt. "Efter mötet" = tågmötet 01.36, inte kvartettens möte | låst anteckning, sms till Linn; A06 | Helena, Margareta |
 | c | Beställaren hade originalet v. 10–13 2017 och var med före 2017 (inte Nadja, inte Emil) | C01, C02, C03 | Helena, Dario |
 | d | Kapellet låg till höger = korridorsidan, tänt just den natten. Gult ljus till vänster 01.50 friar Nadja och Margareta. Dario satt i loket | D02, D03, D04 | Helena, Emil, Leif |
-| e | Helena och Emil var tillsammans. Leif påstår att han såg kapellet från sängen. Leif hade originalet | E01–E05 | Leif |
+| e | Helena och Emil var tillsammans. Leif påstår att han såg kapellet från sängen. Leif hade originalet | E01–E04, D05 | Leif |
 
 ## Gåtkedja
 1. **Mobilens PIN = 1364.** B04: dottern säger att han vid varje resa bytte till loknumret, avskrivet på perrongen innan han steg på. A03: lok 1364 från Hamnsund, 1129 från Älvkroken (rimlig felgissning).
 2. **Låst anteckning = 435.** Ledtext "Gaffeln i västfickan". B04: stämgaffel märkt 435.
-3. **Kofferten (C) = BAGAGE.** Foto i mobilen: sex noter på en papperslapp: ♭H, A, G, A, G, E. Anteckningen säger att bokstavslåset står på lappen "så att bara den som läser noter kommer in". B11: notskola, med "♭ framför H blir B".
+3. **Kofferten (C) = BAGAGE.** Foto i mobilen: sex noter på en papperslapp: ♭H, A, G, A, G, E. Anteckningen säger att bokstavslåset står på lappen "så att bara den som läser noter kommer in". B11: notskola. Regeln "♭ framför H blir B" står i den öppna anteckningen Kofferten i mobilen (inte i B11, då går ordet att gissa för tidigt).
 4. **Kuvert D = 1468118.** "Numren på hytterna där det lyste när godståget gick förbi, i stigande ordning, och sedan märket i fiolen." 1,4,6,8 + 118. Polisens läsning ger 3 5 7 10.
 5. **Kuvert E = 0136810.** "Klockslaget då mötet var över (fyra siffror), numret på hytten där det satt två, och veckan då originalet lämnades in." 0136 + 8 + 10. Skenspår: 2145.
 6. **Åtalet.**
@@ -137,11 +137,18 @@ Arvid: `Caveat`. Polisens anteckningar: `Kalam`. Emil: `Patrick Hand`. Margareta
 ## Dokument
 **A Spåret:** 01 brev · 02 händelserapport · 03 tågorder och tidtabell · 04 linjekarta (A4) · 05 registrering · 06 trafikledningens journal · 07 förhör Dahl · 08 förhör Strömbäck · 09 kamerabilder · 10 fyndplatsen
 **B Vagnen:** 01 brev · 02 vagnsplan (A4) · 03 hytt 4 och rättsläkaren · 04 beslag · 05 Norrby · 06 Stjerne · 07 Anker · 08 Öberg · 09 Levin · 10 Roos · 11 programblad · 12 personakter
-**C Kofferten:** 01 orderkort · 02 brev till Stjerne · 03 jämförelse
-**D Spåret 2:** 01 PM · 02 linjebok · 03 snöröjning S 14 · 04 förhör 2 Dahl
-**E Vagnen 2:** 01 Roos · 02 Norrby med journalblad · 03 Anker · 04 Levin, Öberg och Stjerne, kort · 05 instrumentliggare
+**C Kofferten:** 01 orderkort · 02 brev till stiftelsens styrelse · 03 jämförelse
+**D Spåret 2:** 01 PM · 02 linjebok · 03 snöröjning S 14 · 04 förhör 2 Dahl · 05 instrumentliggare (nämner befattningar, inte namn)
+**E Vagnen 2:** 01 Roos · 02 Norrby med journalblad · 03 Anker · 04 Levin, Öberg och Stjerne, kort
 
 ## Bilder (fall/art)
 Porträtt 600x750: portratt-helena, -dario, -nadja, -leif, -margareta, -emil.
-Kamerarutor 420x360: ruta-1 … ruta-10. Korniga, nattliga, snö i luften, tidkod nere till vänster.
+Kamerarutor 420x360: ruta-1 … ruta-10. Korniga, nattliga, snö i luften, tidkod nere till vänster (01.34.48–01.34.51).
 Övriga: bakgrund-mobil 900x1600, foto-fyndplats 1200x800, foto-hytt4 1200x800, foto-beslag 1200x800, foto-lok 1200x900 (nummer 1364), foto-konsert 1200x900, foto-spegel 1200x900 (inuti fiolen, märket oläsligt), foto-lapp 1200x700 (noterna), foto-verkstad 1200x900, foto-sno 1200x900, foto-journal behövs inte.
+
+
+## Ändrat efter blindtest 2
+- Anker var 40 % (fakta) i fas 1 och 56 % i mobilen. Därför är hunden inte längre kopplad till cellofodralet före E, årtalet 2017 borta ur B11 och B12, och "samma rock" borta ur C03. Att Vännens pengar började komma hösten 2017 står först i E03.
+- A09 nämner bara hyttnummer och A10 bara "höger", så Spåret behöver fråga Vagnen.
+- Liggaren flyttad till D: båda behövs för att hitta beställaren.
+- Hunden: cellon låg i en filt i överbädden medan Puck åkte i fodralet. På morgonen var cellon tillbaka i fodralet.

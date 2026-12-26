@@ -6,7 +6,7 @@
  "arende": "BP-2026-0214-94",
  "ingress": [
   "Klockan två på natten till alla hjärtans dag 2026 körde nattåg 94 fast i en snödriva på fjället. En halvtimme senare hittades fiolbyggaren Arvid Wessling död i hytt 4.",
-  "Ingen kom till tåget och ingen lämnade det. I sovvagnen fanns en stråkkvartett, kvartettens mecenat och en sovvagnsvärd.",
+  "Ingen kom till tåget och ingen lämnade det. I sovvagnen fanns en stråkkvartett, en stiftelseordförande och en sovvagnsvärd.",
   "Polisen har en anhållen och en teori som nästan går ihop. Ni är två granskare. Ni har fått var sin halva av utredningen, och ingen av er kan lösa fallet ensam."
  ],
  "regler": [
@@ -19,13 +19,13 @@
  "kuvert": [
   {"id": "a", "namn": "Spåret", "roll": "Spåret", "text": "Mapp till granskare 1. Tidtabell, spår, signaler, förare och ett mötande godståg."},
   {"id": "b", "namn": "Vagnen", "roll": "Vagnen", "text": "Mapp till granskare 2. Hytter, resenärer, fynd och förhör."},
-  {"id": "c", "namn": "Kofferten", "text": "Arvid Wesslings koffert ur bagagevagnen. Bokstavslås med sex bokstäver.", "textOppen": "Tre papper låg längst ner. Läs dem ihop.", "kod": "BAGAGE"},
+  {"id": "c", "namn": "Kofferten", "text": "Arvid Wesslings koffert. Den har bokstavslås.", "textOppen": "Tre papper låg längst ner. Läs dem ihop.", "kod": "BAGAGE"},
   {"id": "d", "namn": "Spåret, del 2", "efter": "c", "roll": "Spåret", "text": "Skriv två uppgifter i följd, bara siffror: numren på de hytter där det lyste när godståget gick förbi, i stigande ordning, och sedan numret på Wesslings orderkort.", "textOppen": "Kompletterande utredning, 17 februari.", "kod": "1468118"},
   {"id": "e", "namn": "Vagnen, del 2", "efter": "c", "roll": "Vagnen", "text": "Skriv tre uppgifter i följd, bara siffror: klockslaget då mötet var över (fyra siffror), numret på hytten där det fanns två personer, och numret på veckan då originalet lämnades in.", "textOppen": "Kompletterande utredning, 17 februari.", "kod": "0136810"}
  ],
  "mobil": {
   "rubrik": "Arvid Wesslings mobil",
-  "text": "Låg på fönsterbordet i hytt 4. Låst med fyrsiffrig kod. Läs den ihop.",
+  "text": "Låg på fönsterbordet i hytt 4. Låst med fyrsiffrig kod. Meddelanden och missade samtal kom in först när telefonen fick täckning. Läs den ihop.",
   "kod": "1364",
   "datum": "Lördag 14 februari",
   "tapet": "bakgrund-mobil",
@@ -57,7 +57,7 @@
   {"id": "vand", "text": "Vagnen är vänd jämfört med vagnsplanen: Wessling levde 01.35, två satt i hytt 8, och kniven kom från korridorsidan", "faser": ["b"], "nodvandig": true, "svarar": [2]},
   {"id": "motet", "text": "Mötet är tågmötet 01.36, och fiolen är en kopia", "faser": ["mobil"], "nodvandig": true},
   {"id": "bestallaren", "text": "Någon med originalet vecka 10–13 2017 beställde kopian", "faser": ["c"], "nodvandig": true, "svarar": [4]},
-  {"id": "sidan", "text": "Kapellet ligger på korridorsidan, det gula ljuset på hyttsidan. Levin satt i loket", "faser": ["d"], "nodvandig": true, "svarar": [3]},
-  {"id": "vem", "text": "Anker säger att han såg kapellet från sängen och hade originalet; Roos och Norrby var tillsammans", "faser": ["e"], "nodvandig": true, "svarar": [1, 3]}
+  {"id": "sidan", "text": "Kapellet ligger på korridorsidan, det gula ljuset på hyttsidan. Levin satt i loket. Kassören hade originalet vecka 10–13", "faser": ["d"], "nodvandig": true, "svarar": [3]},
+  {"id": "vem", "text": "Anker säger att han såg kapellet från sängen, och han var kassör 2017; Roos och Norrby var tillsammans", "faser": ["e"], "nodvandig": true, "svarar": [1, 3]}
  ]
 }
