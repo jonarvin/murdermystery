@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b0f">
+<meta name="robots" content="noindex">
+<title>VAKEN – studion</title>
+<link rel="stylesheet" href="../lib/fonts.css">
+<link rel="stylesheet" href="vaken.css">
+</head>
+<body class="slackt">
+<header class="topp"><a href="index.html"><svg viewBox="0 0 40 32" aria-hidden="true"><path d="M5 30V15l-3 1L15 5V2h4v2l2-2 17 14-3-1v15z" fill="#3a4252"/><path d="M17 15h7v9h-7z" fill="#f2a650"/></svg><span>vaken</span></a></header>
+<main class="dorr" id="dorr">
+<h1>Studion</h1>
+<p>Här ligger råmaterialet. Bara jag brukar vara här. Om du inte är jag: hej.</p>
+<form id="form" novalidate>
+<p class="falt"><label for="konto">Konto-id</label><input id="konto" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20" aria-describedby="konto-t"><small id="konto-t">Två bokstäver och fyra siffror.</small></p>
+<p class="falt"><label for="losen">Lösenord</label><input id="losen" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="60" aria-describedby="losen-t"><small id="losen-t">Fram. Och tillbaka.</small></p>
+<button class="oppna" id="oppna">Öppna</button>
+<p class="svar" id="svar" role="status"></p>
+</form>
+</main>
+<main class="rum" id="rum" hidden></main>
+<footer class="fot"><p>VAKEN görs av Ebba Norén i Tysttjärn.</p><p>Fiktivt spelmaterial.</p><button class="ut" id="ut" hidden>Logga ut ur studion</button></footer>
+<script src="../lib/lock.js"></script>
+<script src="../data/fall.js"></script>
+<script src="../data/studio.js"></script>
+<script src="ljud.js"></script>
+<script src="studio.js"></script>
+</body>
+</html>
