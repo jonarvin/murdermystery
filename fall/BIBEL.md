@@ -152,3 +152,8 @@ Kamerarutor 420x360: ruta-1 … ruta-10. Korniga, nattliga, snö i luften, tidko
 - A09 nämner bara hyttnummer och A10 bara "höger", så Spåret behöver fråga Vagnen.
 - Liggaren flyttad till D: båda behövs för att hitta beställaren.
 - Hunden: cellon låg i en filt i överbädden medan Puck åkte i fodralet. På morgonen var cellon tillbaka i fodralet.
+
+## Ändrat efter blindtest 3
+- **Skenalibi för Anker:** ljudboken om fyrvaktare gick i hytt 2 från 01.00. Öberg hörde den genom väggen (B08), Anker nämner den själv (B07). I E framgår att den gick även medan han var hos Helena, så den bevisar ingenting.
+- Vännen nämns inte längre av Anker före E. Han gråter inte i B07. Arvid skriver inte längre att han känt "alla utom pojken".
+- Fiolerna byttes på Wienresan 9–12 september 2017 (D05, epilogen).

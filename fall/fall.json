@@ -6,7 +6,7 @@
  "arende": "BP-2026-0214-94",
  "ingress": [
   "Klockan två på natten till alla hjärtans dag 2026 körde nattåg 94 fast i en snödriva på fjället. En halvtimme senare hittades fiolbyggaren Arvid Wessling död i hytt 4.",
-  "Ingen kom till tåget och ingen lämnade det. I sovvagnen fanns en stråkkvartett, en stiftelseordförande och en sovvagnsvärd.",
+  "Ingen främmande kom ombord, och när polisen kom var alla kvar. I sovvagnen fanns en stråkkvartett, en stiftelseordförande och en sovvagnsvärd.",
   "Polisen har en anhållen och en teori som nästan går ihop. Ni är två granskare. Ni har fått var sin halva av utredningen, och ingen av er kan lösa fallet ensam."
  ],
  "regler": [
@@ -30,7 +30,7 @@
   "datum": "Lördag 14 februari",
   "tapet": "bakgrund-mobil",
   "notiser": [
-   ["meddelanden", "Linn", "Är ni framme? Jag ser att tåget står.", "06:52"],
+   ["meddelanden", "Linn", "Pappa?", "07:14"],
    ["samtal", "Samtal", "Missat samtal: Linn (3)", "07:15"],
    ["kalender", "Kalender", "Styrelsemöte, Stjerneska stiftelsen", "13:00"]
   ],
