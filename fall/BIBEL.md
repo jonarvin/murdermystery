@@ -267,7 +267,7 @@ Mona i A: krögare, vän, emot försäljningen (alltså till synes utan motiv n�
 Motvikt i B: Filip och Camilla ljuger bevisligen och har starkast motiv. Stellan gömde en rapport och vill inte säga var han ringde. Nour var ensam, 40 meter bort, och har ljugit om skålen.
 
 ## Ändringar efter första testspelet (gäller framför texten ovan)
-- **Bytet av lappar ska inte gå att se före kuvert C.** B08: Evert säger bara att fyran var Mona och att glaset sedan blev trögt. Hans osäkra syn och "lugna händer" kommer först i C05. B10: Ove säger "Jag har sagt var jag var" och tystnar, han antyder inte att listan är fel. B04 säger bara att namnen kommer ur kölistan. B05: Filip får ingen fråga om vem som satt före honom.
+- **Bytet av lappar ska inte gå att se före kuvert C.** B08: Evert säger bara att fyran var Mona och att glaset sedan blev trögt. Hans osäkra syn och "lugna händer" kommer först i C05. B10: Ove säger "Det har jag inget att säga om" om tio över tio. Han antyder inte att listan är fel. B11: Mona ljuger rakt ut och säger att hon stod vid ugnen. B04 säger bara att namnen kommer ur kölistan. B05: Filip får ingen fråga om vem som satt före honom.
 - **Byabolagets köp av husen** nämns först i C10. Tidningen A18 och webbens historia säger inget om Bruksgatan. Fotot av gungorna har bildtexten "Nymålade gungor. För en gångs skull i rätt grönt."
 - Labbets lösenord: mejlet säger "Titta på din karta", B13 säger att kartan inte är hittad än. Kartan är C08.
 - Ove är **häktad** (lägre misstankegraden) sedan måndag 17 augusti. Fredag 21 augusti kl. 10 prövas häktningen igen.
