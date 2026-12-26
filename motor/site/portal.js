@@ -71,6 +71,7 @@ const FLOW = `html.flow body{background:#fff;font-size:16px}
 const flowing = () => flow && canFlow && $('r-body').clientWidth < 700;
 function show(k, i) {
   const e = env[k]; if (!e || !e.docs[i]) return close();
+  $('r-bild')?.remove();
   if (!cur) last = document.activeElement;
   const docChange = !cur || cur.k !== k || cur.i !== i;
   if (!cur || cur.k !== k) $('r-sel').replaceChildren(...e.docs.map((d, n) => new Option(d.title, n)));
@@ -81,10 +82,19 @@ function show(k, i) {
   const f = $('r-frame'), d = e.docs[i];
   frameH = (d.html.match(/<section[^>]*class="[^"]*\bsheet\b/g) || [1]).length * 1154 + 31;
   f.title = d.title;
-  f.onload = () => { fit(); ruler(f.contentDocument, /<!-- linjal/.test(d.html)); f.contentDocument?.fonts?.ready.then(fit); };
+  f.onload = () => { fit(); bilder(f.contentDocument); ruler(f.contentDocument, /<!-- linjal/.test(d.html)); f.contentDocument?.fonts?.ready.then(fit); };
   f.srcdoc = `<!doctype html><html lang="sv"><meta charset="utf-8"><base target="_blank"><link rel="stylesheet" href="${new URL('lib/fonts.css', location.href).href}"><style>${e.css}body{background:#4a545e;overflow:hidden}</style>${d.html}<style>${FLOW}</style>`;
   canFlow = /class="sheet police/.test(d.html) && !/<!-- visa: a4/.test(d.html);
   $('r-body').scrollTo(0, 0); fit();
+}
+// Tryck på en bild i läsläget så visas den stor. Dra för att flytta, tryck för att stänga.
+function bilder(doc) {
+  if (!flowing()) return;
+  doc.querySelectorAll('.sheet img').forEach(i => { if (i.clientWidth < 240) return; i.style.cursor = 'zoom-in';
+    i.onclick = () => { const d = document.createElement('div'), b = new Image(); d.id = 'r-bild'; d.tabIndex = 0; d.setAttribute('role', 'dialog'); d.setAttribute('aria-label', i.alt || 'Bild');
+      b.src = i.src; b.alt = i.alt; const p = document.createElement('p'); p.textContent = 'Dra för att se hela bilden. Tryck för att stänga.'; d.append(p, b); $('reader').append(d);
+      const bort = () => d.remove(); d.onclick = bort; d.onkeydown = e => { if (e.key === 'Escape') { e.stopPropagation(); bort(); } };
+      b.decode().catch(() => {}).then(() => { d.scrollLeft = (d.scrollWidth - d.clientWidth) / 2; }); d.focus(); }; });
 }
 // Linjal på kartor och ritningar: tryck på två punkter så dras en linje.
 let ruling = false;
