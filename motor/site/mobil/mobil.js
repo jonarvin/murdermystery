@@ -48,7 +48,7 @@
   const icon = id => h('span', { class: 'ic', style: 'background:' + APPS[id][1], html: svg(APPS[id][2]) });
   let toastT;
   function toast(t) { const e = $('#toast'); e.textContent = t; e.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => e.classList.remove('on'), 3200); }
-  const now = () => new Date().toLocaleTimeString('sv-SE', { hour: '2-digit', minute: '2-digit' });
+  const now = () => M.klocka || new Date().toLocaleTimeString('sv-SE', { hour: '2-digit', minute: '2-digit' });
   function tick() { const t = now(); $('#sclock').textContent = t; document.querySelectorAll('.liveclock').forEach(e => e.textContent = t); }
   setInterval(tick, 5000);
   function show(el, dark, anim) {

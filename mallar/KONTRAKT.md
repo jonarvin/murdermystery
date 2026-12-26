@@ -14,8 +14,8 @@
 | `data/<sida>.json` | Blir `<sida>/data.js` (base64 i `window.DATA`). `ledtradar.json` krävs |
 
 ## fall.json
-- `kuvert`: `{id, namn, text, textOppen, kod}`. Id är en bokstav. Utan `kod` är kuvertet öppet. Valfritt antal.
-- `mobil`: `{rubrik, text, kod (4 siffror), datum, tapet, notiser: [[app, rubrik, text, tid]], felkod: [...]}`, eller `null`.
+- `kuvert`: `{id, namn, text, textOppen, kod}`. Id är en bokstav. Utan `kod` är kuvertet öppet. Valfritt antal. Med `efter` (`"mobil"` eller ett kuvert-id) visas `textInnan` tills den delen är öppnad och först därefter `text` och kodrutan. Använd det när frågan avslöjar något.
+- `mobil`: `{rubrik, text, kod (4 siffror), datum, tapet, notiser: [[app, rubrik, text, tid]], felkod: [...], klocka}`. `klocka` (`"HH:MM"`) låser mobilens klocka, annars visar den spelarens tid, eller `null`.
 - `lasta`: `{id: kod}` för övriga lås. `anteckning` är den låsta anteckningen i mobilen.
 - `atal`: `{typ: person|val|tid|text, fraga, alternativ, svar}`. Tid skrivs `HH:MM`. Valfritt antal.
 - `faser`: ordningen materialet öppnas i, till exempel `["a","mobil","b"]`.

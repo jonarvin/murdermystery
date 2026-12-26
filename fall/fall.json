@@ -44,6 +44,8 @@
   {
    "id": "b",
    "namn": "Kuvert B",
+   "efter": "mobil",
+   "textInnan": "Kompletterande utredning, 19 augusti. Lås upp Ingegerds mobil först. Sedan får ni veta vad koden är.",
    "text": "Kompletterande utredning, 19 augusti. Fyra siffror: klockslaget då någon rörde sig i Kristallsalen för sista gången innan skålen gick sönder.",
    "textOppen": "Kompletterande utredning, 19 augusti.",
    "kod": "2211"
@@ -51,8 +53,10 @@
   {
    "id": "c",
    "namn": "Kuvert C",
-   "text": "Teknikerns material, 20 augusti. Sex siffror: inventarienumret på det som saknas i Kristallsalen.",
-   "textOppen": "Teknikerns material, 20 augusti.",
+   "efter": "b",
+   "textInnan": "Teknikernas material, 20 augusti. Öppna kuvert B först. Sedan får ni veta vad koden är.",
+   "text": "Teknikernas material, 20 augusti. Sex siffror: inventarienumret på det som saknas i Kristallsalen.",
+   "textOppen": "Teknikernas material, 20 augusti.",
    "kod": "196147"
   }
  ],
@@ -87,7 +91,8 @@
    "Fel kod. Titta en gång till.",
    "Fortfarande fel. Se det i ett annat ljus.",
    "Fel kod. Hon hade skrattat åt er."
-  ]
+  ],
+  "klocka": "10:15"
  },
  "lasta": {
   "anteckning": "GULD",
