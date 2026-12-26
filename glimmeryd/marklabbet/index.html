@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Marklabbet i Värnhult</title>
+<link rel="stylesheet" href="../lib/fonts.css">
+<link rel="stylesheet" href="marklabbet.css">
+</head>
+<body>
+<header class="topp"><div class="in"><a class="namn" href="index.html"><svg viewBox="0 0 30 40" aria-hidden="true"><path d="M3 0h24v9H3z" fill="#5d7f3a"/><path d="M3 9h24v7H3z" fill="#4a3426"/><path d="M3 16h24v11H3z" fill="#a8703c"/><path d="M3 27h24v13H3z" fill="#d8c39a"/></svg>Marklabbet</a><button id="ut" hidden>Logga ut</button></div></header>
+<main id="start">
+<section class="logg"><div class="in">
+<div><h1>Hämta din rapport</h1><p>Logga in med ordernumret och det lösenord du valde när du beställde.</p></div>
+<form id="form" novalidate>
+<p><label for="order">Ordernummer</label><input id="order" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" maxlength="24" aria-describedby="order-t"><small id="order-t">ML och fyra siffror</small></p>
+<p><label for="losen">Lösenord</label><input id="losen" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="60" aria-describedby="losen-t"><small id="losen-t">Stora och små bokstäver spelar ingen roll</small></p>
+<button id="in">Logga in</button>
+<p class="svar" id="svar" role="status"></p>
+</form></div></section>
+<section class="in info">
+<div><h2>Så provar vi</h2>
+<ol><li>Du ritar en karta och döper punkterna. Namn går lättare att minnas än nummer.</li><li>Vi borrar, eller så gräver du själv enligt anvisning.</li><li>Jorden torkas, siktas och analyseras. Räkna med några veckor, längre på sommaren.</li><li>Du får ett mejl när rapporten ligger här.</li></ol></div>
+<div><h2>Det här mäter vi</h2>
+<table><tbody><tr><td>Mark</td><td>metaller, olja, lösningsmedel</td></tr><tr><td>Brunnsvatten</td><td>metaller, bakterier, radon</td></tr><tr><td>Fyllnadsmassor</td><td>före köp och före schakt</td></tr></tbody></table>
+<h2>Vem får se rapporten?</h2><p>Bara den som har beställt den. Vi lämnar inte ut lösenord, inte ens om någon ber vänligt.</p></div>
+</section>
+</main>
+<main id="rapport" hidden tabindex="-1"></main>
+<footer><div class="in"><p>Marklabbet i Värnhult</p><p>Fiktivt spelmaterial</p><p><a href="../index.html">Till utredningen</a></p></div></footer>
+<script src="../lib/lock.js"></script>
+<script src="../data/fall.js"></script>
+<script src="../data/provsvar.js"></script>
+<script src="marklabbet.js"></script>
+</body>
+</html>
