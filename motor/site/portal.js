@@ -82,7 +82,7 @@ function show(k, i) {
   const f = $('r-frame'), d = e.docs[i];
   frameH = (d.html.match(/<section[^>]*class="[^"]*\bsheet\b/g) || [1]).length * 1154 + 31;
   f.title = d.title;
-  f.onload = () => { fit(); bilder(f.contentDocument); ruler(f.contentDocument, /<!-- linjal/.test(d.html)); f.contentDocument?.fonts?.ready.then(fit); };
+  f.onload = () => { fit(); bilder(f.contentDocument); ruler(f.contentDocument, /<!-- linjal/.test(d.html)); if (!canFlow && $('r-body').clientWidth < 700) { const t = $('r-tip'); t.textContent = 'Tryck på + för att zooma in.'; t.hidden = false; setTimeout(() => { if (t.textContent.startsWith('Tryck på +')) t.hidden = true; }, 5000); } f.contentDocument?.fonts?.ready.then(fit); };
   f.srcdoc = `<!doctype html><html lang="sv"><meta charset="utf-8"><base target="_blank"><link rel="stylesheet" href="${new URL('lib/fonts.css', location.href).href}"><style>${e.css}body{background:#4a545e;overflow:hidden}</style>${d.html}<style>${FLOW}</style>`;
   canFlow = /class="sheet police/.test(d.html) && !/<!-- visa: a4/.test(d.html);
   $('r-body').scrollTo(0, 0); fit();
