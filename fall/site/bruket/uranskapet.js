@@ -27,7 +27,7 @@ const flytta = e => { const s = skap.getBoundingClientRect(); till(e.clientX - s
 scen.addEventListener('pointermove', e => { if (e.pointerId === grepp) flytta(e); });
 for (const t of ['pointerup', 'pointercancel']) scen.addEventListener(t, e => { if (e.pointerId === grepp) grepp = null; });
 lampa.addEventListener('keydown', e => { const d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key]; if (!d) return; e.preventDefault(); if (!tand) ljus(true); till(x + d[0] * W * .07, y + d[1] * H * .125); });
-$('ljus').onclick = () => { mata(); ljus(!tand); if (tand) till(W / 2, H * .3); else rita(); };
+$('ljus').onclick = () => { mata(); ljus(!tand); if (tand) till(W / 2, H * .13); else rita(); };
 addEventListener('resize', () => { mata(); rita(); }); addEventListener('load', () => { mata(); rita(); });
 mata(); rita();
 })();
