@@ -205,7 +205,7 @@ Roland: `Patrick Hand` (facklista, lapp, tjänstedagbok, boken – aldrig någon
 - **02-boet** (P) Boet hos Ebba, `foto-bo`: filt, skorpor, Fjällskogs Tidning fredag 30 oktober, mjölk bäst före 5 november, kvisthål i taket rakt ovanför hennes kudde, ingång via vedbodens gavel, orört damm över alltsammans: inte använt sedan månadsskiftet. Två rena ytor på bjälken ovanför, efter en bok och ett ljus. En lapp: "**22.** 41 brev på elva månader. Ett handskrivet." (`foto-lapp`). Polisens notering: "22 kan vara en adress. Byvägen 22 är Hellmans. Hon har fått larm."
 - **03-bommen** (P) Kameralogg tre nätter: 12–13 sep: Josefs vita bil in **07.12**. 31 okt–1 nov: Josef ut 19.58, in 10.22; stängt 23.05–05.50; inga okända. 21–22 nov: Torbjörns pickup ut 16.44, in 11.08. Didriks kommentar: den sjunde nyckelinnehavaren, Roland, var ensam hemma natt 1–3 men fick aldrig någon rad i A09.
 - **04-tallgarden** (P) Nattjournal 21–22 nov: ronder, rum 6 larm 23.38, kvitterat 01.21 (Malin: "hjälpte rum 3"), bilarna med orörd snö (Malin fick skjuts till passet), läkemedelsinventering 23 nov: oxazepam 10 mg saldo −6.
-- **05-isprotokoll** (T) Torbjörns mätningar åt byaföreningen: 7 nov 3 cm, 14 nov 6 cm, **20 nov 13 cm "bär gående"**. Anslaget byttes aldrig. Didriks notis: "Ingen har tittat på isen. Vi gick på lappen i Bystugan. När vi kom ut den 24:e hade vinden sopat den."
+- **05-isprotokoll** (T) Torbjörns mätningar åt byaföreningen: 10 nov 3 cm, 14 nov 6 cm, **20 nov 13 cm "bär gående"**; han gick då över till Tallgårdens brygga och de tittade i fönstret (så visste Malin att isen bär). Öppet vatten till och med 8 nov (foto p1). Anslaget byttes aldrig. Didriks notis: "Ingen har tittat på isen. Vi gick på lappen i Bystugan. När vi kom ut den 24:e hade vinden sopat den."
 - **06-dagbok** (T) Rolands tjänstedagbok 2025–26, uppslag: fre 12 dec 2025: "Tallgården 06.31. Kommunens vita kom in med ett öga. Hon som körde gick runt bilen två gånger. Hälsade inte." Mån 15 dec: "Vita bilen på verkstad. Älg, säger hon. Inget hår på den." Fre 19 dec 2025: "I januari gör jag om facken. Flest brev överst, så går det fort på morgonen." Fre 30 okt 2026: "Allhelgona i morgon. Flickan Ahl har legat i tio månader. Jag säger det vid graven. Hon får till måndag." Plus vardagliga rader om brev och folk.
 - **07-fordon** (P) Kommunens körjournal 12 dec 2025, vit bil nr 3: signatur **MR**, ut 05.55 från Fjällskog (förarens bostad då), Tallgården 06.31. Verkstad i Granfors 15 dec: vänster strålkastare och skärm. Anmälan om viltolycka saknas. Kommunens svar till polisen 17 dec 2025: "Inga skador på våra fordon", undertecknat "MR", fordonsansvarig.
 - **08-forsamlingsblad** (T) Adventsnumret, `foto-vakgruppen` taget i Bystugan 31 oktober 19.10. Namnen från vänster.
@@ -232,7 +232,7 @@ Alla sex har pratat med Ebba den sista veckan, alla får frågan i förhör 2.
 - **Nora Edin** (B04).
 ### Förhör i C (2 december)
 - **Rut**: 88, vass. Frös i bilen 31 okt, fick låna Malins svarta sjal med frans, lade den i sätet. När Malin kom på larmet hade hon ingen. "Jag frågade. Glömt den i Bystugan, sa hon. Men jag hade ju haft den i knät." 21 nov: "Isen sjöng. Den sjunger när någon går på den, sa far. Halv elva ungefär. Och en gång till framåt ett."
-- **Torbjörn**: erkänner skinnet i Storum. Isen: tretton centimeter den tjugonde. "Lappen glömde jag byta."
+- **Torbjörn**: erkänner skinnet i Storum. Isen: tretton centimeter den tjugonde. "Lappen glömde jag byta." 31 oktober: Kjell satt i hans kök från 21.40 tills det började snöa (avför honom för natt 4).
 
 ## Mobilen (Ebbas), `fall/locked/mobil.html`
 Mobilens datum: söndag 22 november. Samtalsloggen börjar 20 september. Allt som sker efter 22.41 den 21 nov saknas utom missade samtal på söndagen.
@@ -276,4 +276,8 @@ Malin i fas A: sömnmedel, nycklar, vård, inget T4-alibi. Motvikt: anhörig, tr
 Roland i fas A: nyckel, brevbärare och inget mer. Hältan, ryggsäcken, frimärkena, sorteringsordningen och hans alibi för natt 1–3 kommer först i fas C. Motvikt: han är död, och Josefs alibi för natt 3 är svagt redan i A09 och spricker i B01.
 **Falskt alibi:** fredag 16 oktober skriver Roland till Ebba att han åker till Granfors över helgen, och på måndagen att festen var "fin". Den helgen spelar hon in stegen (avsnitt 61). C03 avslöjar lögnen: han är inte med på någon av bommens bilder. Boken: "Jag sa att jag var bortrest, så att hon inte skulle undra."
 **Josef och datumen:** i A11 säger han att han är ledig på söndagar och röda dagar, så datumen passar honom lika bra fram till C.
+**Postens dagar** nämns inte uttryckligen före C (inte i A18, A20 eller mejlet från Lantposten). C06 säger det rakt ut, boken i studion bekräftar. Ljuddagboken säger bara "sedan tyst", men Sofias tråd har kvar "aldrig på vardagar".
+**Boken i den låsta anteckningen** beskrivs utan nummer. Numren kommer först i C02.
+**Torbjörn och Linnea:** han åkte till Norge först 23 december 2025, så han kan misstänkas fram till C07.
+**Mjölet:** Ebbas egna sockavtryck går genom det sedan 14 november (C02).
 **Regel efter blindtesten:** före kuvert C ska fakta ge under hälften på både frågan om Alma och frågan om Roland och Ebba.
