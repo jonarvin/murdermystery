@@ -1,0 +1,298 @@
+{
+ "delar": [
+  {
+   "namn": "Kuvert A",
+   "problem": [
+    {
+     "id": "a-start",
+     "rubrik": "Var börjar vi?",
+     "steg": [
+      "Dela upp de fyra spåren som brevet föreslår (A01). Läs var för sig i tjugo minuter och berätta sedan för varandra.",
+      "Skilj på vad polisen har mätt och vad polisen tror. Skriv upp slutsatserna för sig och pröva dem en i taget.",
+      "Två frågor räcker för kuvert A: Vad betyder klockan 22.47? Och vad är koden till mobilen?"
+     ]
+    },
+    {
+     "id": "a-skal",
+     "rubrik": "Klockan 22.47",
+     "steg": [
+      "Läs hur skärvorna låg i Kristallsalen (A03). Var finns det skärvor, var finns det inga, och vad står kvar på podiet?",
+      "Bottenplattan står kvar mitt på podiet. Det finns skärvor ovanpå Ingegerd men inga under. Vem kom ut ur salen, och var ljuset tänt? Det berättar Filip (A08).",
+      "Se efter när kylugn A öppnades, hur varmt det var i den och när programmet skulle ha varit klart (A05). Läs sedan om avspänning i broschyren (A20) eller på brukets webbplats.",
+      "Lägg till vad Nour säger om skålen (A12). Vad händer med tjockt glas som tas ut för varmt, och hur lång tid kan det dröja?",
+      "Skålen togs ut 21.28. Då var den 312 grader varm och hade över sexton timmar kvar i ugnen. Den var full av spänningar och sprack av sig själv 22.47, i en mörk sal där ingen rörde den. Ingegerd låg redan på golvet. Smällen säger alltså inte när hon dog."
+     ]
+    },
+    {
+     "id": "a-alibi",
+     "rubrik": "Alibitabellen",
+     "steg": [
+      "Vilket klockslag bygger hela tabellen på (A07)?",
+      "Rättsläkaren ger ett mycket längre spann än polisen använder (A04).",
+      "Om 22.47 inte är dödstiden är tabellen inte värd något. Ingen är avförd och ingen är utpekad. Ni behöver ett bättre klockslag, och det finns i mobilen."
+     ]
+    },
+    {
+     "id": "a-pin",
+     "rubrik": "Mobilens kod",
+     "steg": [
+      "Någon i förhören vet hur Ingegerd valde sin kod (A12).",
+      "Hon hade samma kod till Uranskåpet. Det finns på brukets webbplats. Vad låg i hennes koftficka (A06)?",
+      "Tänd UV-lampan på webbplatsen och dra den över en hylla i taget. Räkna glasen som lyser grönt.",
+      "Fyra hyllor ger fyra siffror, uppifrån och ner: 4, 1, 6 och 2. Koden är 4162."
+     ]
+    },
+    {
+     "id": "a-klar",
+     "rubrik": "Vi har läst allt och vet inte vem",
+     "steg": [
+      "Det ska ni inte veta än. Kuvert A räcker inte.",
+      "Flera av de sju glider undan i förhören. Skriv upp vem som undviker vad, men stryk ingen.",
+      "Har ni koden till mobilen och en egen mening om klockan 22.47 är ni klara här. Gå vidare."
+     ]
+    }
+   ]
+  },
+  {
+   "namn": "Mobilen",
+   "problem": [
+    {
+     "id": "m-anteckning",
+     "rubrik": "Den låsta anteckningen",
+     "steg": [
+      "Ledtexten handlar om farfars vas. Det finns ett foto av den i mobilen. Vad har den för färg?",
+      "Farfar hette Karl Hammar och skrev upp sina färger. Ni har ett uppslag ur hans mängbok (A19).",
+      "Selen ger rosa och koppar ger turkost. Leta efter det som ger rubinrött.",
+      "Vasen är färgad med guld. Skriv GULD."
+     ]
+    },
+    {
+     "id": "m-kod",
+     "rubrik": "Koden till kuvert B",
+     "steg": [
+      "Portalen frågar när någon rörde sig i Kristallsalen för sista gången före larmet. En av trådarna i mobilen handlar bara om den salen.",
+      "Ljuset släcktes 22.21 och tändes igen 22.48. Men 22.21 är fel svar. Varför släcks det?",
+      "Elfirman förklarar det i ett mejl den 11 augusti. Hur länge ska det vara stilla i salen innan ljuset slocknar?",
+      "Tio minuter. 22.21 minus tio minuter är 22.11. Skriv 2211."
+     ]
+    },
+    {
+     "id": "m-tid",
+     "rubrik": "Vad tråden om ljuset betyder",
+     "steg": [
+      "Ställ upp lördagskvällen: när är ljuset tänt i Kristallsalen, och när är det släckt?",
+      "Tänt 21.33–21.46, 21.55–22.21 och från 22.48. Vad finns det för rörelser i salen mellan 22.11 och 22.48?",
+      "Inga alls. Efter 22.11 rörde sig ingen där, varken Ingegerd eller någon annan, förrän Filip öppnade dörren. Hon dog senast 22.11, och den som var hos henne hade gått då. Fråga er var alla var strax före 22.11."
+     ]
+    },
+    {
+     "id": "m-affar",
+     "rubrik": "Försäljningen",
+     "steg": [
+      "Läs kalendern för måndagen, trådarna med Filip och Camilla, och den låsta anteckningen.",
+      "I kalendern står ”Signering Rooth (blir det inte)”. Vem visste om det på lördagskvällen?",
+      "Ingegerd tänkte inte sälja. Bruket skulle gå till en stiftelse, och hon skulle berätta det vid midnatt. Enligt kalendern pratade hon med Filip på bryggan 20.50, och det samtalet har han inte berättat om. Filip och Camilla hade skäl att vilja stoppa henne. Det är inget bevis."
+     ]
+    },
+    {
+     "id": "m-kalender",
+     "rubrik": "Kalendern för lördagen",
+     "steg": [
+      "Ingegerd hade planerat tre samtal på kvällen. Två av dem har ett namn eller en bokstav.",
+      "Det tredje är klockan 22.00 i Kristallsalen. ”Den svåraste.” Vem kan inte vara den svåraste, om hon redan hade pratat med dem?",
+      "Mobilen svarar inte på vem hon väntade på. Alla sju hade fått veta att hon ville prata på tu man hand. Men anteckningens sista rader säger att talet saknar ett stycke, och att någon måste få höra det först. Kom ihåg det."
+     ]
+    },
+    {
+     "id": "m-labb",
+     "rubrik": "Mejlet från Marklabbet",
+     "steg": [
+      "Rapporten ligger på labbets webbplats. Ordernumret står i mejlet.",
+      "Lösenordet är namnet på provpunkt 9. Har ni sett något sådant namn?",
+      "Inte än. Ordernumret är ML-2087, men namnet på punkt 9 finns varken i kuvert A, mobilen eller kuvert B. Låt det vänta till kuvert C."
+     ]
+    }
+   ]
+  },
+  {
+   "namn": "Kuvert B",
+   "problem": [
+    {
+     "id": "b-kod",
+     "rubrik": "Koden till kuvert C",
+     "steg": [
+      "Rättsläkaren beskriver nu föremålet (B02). Skriv upp form, storlek och vikt.",
+      "Jämför polisens inventering (B03) med Samlingen på brukets webbplats. Någon läser upp de tjugotvå föremålen, och en annan prickar av korten.",
+      "Två kort blir kvar när ni är klara. Läs hela texten på båda. Ett av föremålen har en bra förklaring till att det inte är där.",
+      "Kulan Tystnad är utlånad till Glasmuseet. Det andra är Droppen, koboltblå och massiv, elva centimeter bred och nästan två kilo tung. Det stämmer med rättsläkarens beskrivning.",
+      "Droppen har inventarienummer 1961-47. Skriv 196147. Den är borta ur Kristallsalen, och det var den som Ingegerd slogs med."
+     ]
+    },
+    {
+     "id": "b-lucka",
+     "rubrik": "B03: hyllorna",
+     "steg": [
+      "Vad skulle ni göra om ni tog något från en hylla och inte ville att det syntes?",
+      "Man behöver bara flytta ihop det som står kvar. Hur lång tid tar det, och vad säger det om den som gjorde det?",
+      "Någon tog med sig Droppen och flyttade ihop resten på hylla C. Personen fick alltså med sig nästan två kilo blått glas ut ur salen senast 22.11. Var det tog vägen går inte att avgöra med kuvert B."
+     ]
+    },
+    {
+     "id": "b-terrass",
+     "rubrik": "B05, B06 och B07",
+     "steg": [
+      "Två personer ger varandra alibi. Läs vad en tredje såg när han gick förbi samma plats.",
+      "Stellan säger att stolarna på terrassen var hopfällda och fastkedjade strax före tio.",
+      "Filip och Camilla var inte på terrassen. De ljuger, och tillsammans. Stellan vill i sin tur inte säga vem han ringde från bilen. Var de tre egentligen var får ni veta i kuvert C."
+     ]
+    },
+    {
+     "id": "b-lista",
+     "rubrik": "Den nya alibitabellen",
+     "steg": [
+      "Gå igenom tabellen rad för rad (B01). Vad är mätt, och vad är bara sagt?",
+      "Tiderna för kylugn B är mätta (B04). Vad bygger namnen bredvid tiderna på?",
+      "Läs Ove (B10) och Evert (B08) bredvid varandra. Vilken fråga får JE aldrig svar på?",
+      "Namnen kommer ur kölistan, och den säger bara hur lapparna drogs. Ove säger rakt ut att polisen har skrivit fel. Evert hänvisar till listan i stället för att säga vem han såg. Ni vet alltså inte säkert vem som stod vid ugnen som nummer fyra. Det räcker för en misstanke, inte för ett åtal."
+     ]
+    },
+    {
+     "id": "b-mark",
+     "rubrik": "B12 och B13",
+     "steg": [
+      "Räkna provpunkterna, både i kommunens rapport och i Ingegerds.",
+      "År 2019 ströks punkterna 9–14 utan förklaring. Hur många sidor har Ingegerds rapport, och hur många har polisen?",
+      "Stellan gömde rapporten från 2019. Ingegerd beställde egna prover på samma punkter, och polisen har bara sida 1 av 2. Det viktiga finns alltså på sida 2. Den går att läsa när ni har kuvert C."
+     ]
+    }
+   ]
+  },
+  {
+   "namn": "Kuvert C",
+   "problem": [
+    {
+     "id": "c-glas",
+     "rubrik": "C02",
+     "steg": [
+      "Lägg de sex skålarna i den ordning polisen anger. Skriv färg och kobolthalt under varje. Vad är det som ser fel ut?",
+      "Alla sex kommer ur samma degel. Om något blått hamnar i den, kan nästa glas då bli alldeles klart igen?",
+      "Nej, och glaset som är kvar i degeln är också blått. De klara glasen måste ha blåsts först och de blå sist. Jämför med det Evert säger om femman och sexan (B08).",
+      "Vad är blått, räcker långt och saknas? Läs om kobolt (A19), och titta på ugnens baksida på kartan (A15).",
+      "Någon lade in Droppen genom luckan till degel 2 när fyra gästglas var klara. Den smälte och färgade de två sista. Glaset med O är klart, så Ove blåste som fyra. Glaset med M är blått, så Mona blåste efter Filip, som sexa. Mordvapnet sitter i gästernas glas."
+     ]
+    },
+    {
+     "id": "c-bilder",
+     "rubrik": "C03",
+     "steg": [
+      "Ansiktena går inte att se. Vad är det enda som skyddsutrustningen inte täcker?",
+      "Det finns en bild där alla sju står i helfigur. Den ligger i Ingegerds mobil och togs 19.05.",
+      "Jämför skorna. Vem har gröna gummistövlar, och vem har vita träskor?",
+      "Klockan 22.10 sitter Ove på bänken, i gröna gummistövlar. Klockan 22.25 är det Mona, i vita träskor. Polisens bildtexter följer listan, och listan stämmer inte."
+     ]
+    },
+    {
+     "id": "c-avfora",
+     "rubrik": "C04",
+     "steg": [
+      "Ta en person i taget. Var var den mellan 22.09 och 22.11, och vad är det som visar det?",
+      "Skannern och telefonsamtalet hör ihop. Det gör också laddstolpen och grinden. Kylugnens panel har nu en kolumn för användare.",
+      "Filip och Camilla satt på kontoret, i telefon med advokaten. Stellan var vid laddstolpen, 450 meter bort. Nour tryckte på kylugnens panel en gång i minuten. Fyra personer är avförda. Tre är kvar: Evert, Ove och Mona. C02 och C03 avgör resten."
+     ]
+    },
+    {
+     "id": "c-evert",
+     "rubrik": "C05 och C06",
+     "steg": [
+      "Evert har intygat vem som var nummer fyra. Hur visste han det?",
+      "Läs brevet från sjukhuset, och sedan vad Nour säger.",
+      "Nour säger också att han aldrig har fel om händer. Fyran hade lugna händer och var duktig (B08). Vem av gästerna har arbetat med glas hela livet?",
+      "Evert har starr på båda ögonen och ser att det står någon där, men inte vem. Han kunde listan utantill. Det han kände igen var händerna, och de passar bättre på en glasslipare än på en krögare. Mona visste om det, för det är hon som kör honom till sjukhuset. Därmed finns det ingen som har sett henne vid ugnen 22.10."
+     ]
+    },
+    {
+     "id": "c-tilde",
+     "rubrik": "C07",
+     "steg": [
+      "Vad hade Mona på sig när hon kom in i köket, och vad hade hon haft tidigare på kvällen?",
+      "Jämför gruppfotot i mobilen med kamerabilden från 22.40 (C03). Läs sedan om de två fynden på ugnsbotten (C02).",
+      "Tilde säger hur banden på det gamla förklädet såg ut.",
+      "Förklädet var blårandigt och hade stålringar i banden. Efter 22.17 bär Mona ett nytt, helvitt. Två stålringar låg på ugnsbotten innanför luckan. Förklädet brändes samtidigt som Droppen smältes. Och ostkakan, som var hennes skäl att gå, tog Tilde ut själv."
+     ]
+    },
+    {
+     "id": "c-labb",
+     "rubrik": "Inloggningen hos Marklabbet",
+     "steg": [
+      "Ordernumret står i mejlet i mobilen och på utskriften i kuvert B (B13).",
+      "Lösenordet är namnet på provpunkt 9. Ingegerd döpte punkterna själv och ritade en karta (C08).",
+      "Ordernumret är ML-2087 och lösenordet är RABARBERLANDET."
+     ]
+    },
+    {
+     "id": "c-varfor",
+     "rubrik": "C08, C09 och C10",
+     "steg": [
+      "Logga in hos Marklabbet och läs sida 2. Var ligger punkterna 9–14?",
+      "Vem köpte husen på Bruksgatan, och med vems pengar (C10)?",
+      "Titta på lappen från lekplatsen (C09). Vilka platser varnar den för? Jämför med namnen på provpunkterna. När sattes den upp?",
+      "Labbets logg visar att bara Ingegerd hade öppnat rapporten. Hur kunde någon annan veta vad den sa redan på söndagsmorgonen?",
+      "Bruksgatan står på förgiftad mark. Byabolaget köpte husen 2023 för 43 grannars besparingar, på Monas inrådan. Mona varnade för sandlådan, gungorna och rabarbern innan någon utom Ingegerd hade läst sida 2. Det var alltså Ingegerd som hade berättat det för henne, på lördagskvällen. Det var Mona som var ”den svåraste”."
+     ]
+    }
+   ]
+  },
+  {
+   "namn": "Åtalet",
+   "problem": [
+    {
+     "id": "t-1",
+     "rubrik": "Fråga 1",
+     "steg": [
+      "Stryk först dem som bevisligen var någon annanstans klockan 22.11. Använd C04.",
+      "Av de tre som är kvar stod två tillsammans vid ugnen 22.10. Kamerabilden visar skorna (C03).",
+      "Den tredje blåste sitt glas sist, bytte förkläde och visste på söndagsmorgonen något som bara Ingegerd kunde ha berättat.",
+      "Mona Fransson."
+     ]
+    },
+    {
+     "id": "t-2",
+     "rubrik": "Fråga 2",
+     "steg": [
+      "Allt ni behöver finns i kuvert A. Börja med temperaturen i kylugnen (A05).",
+      "Ingen var i salen 22.47. Det var mörkt, och ljuset tänds så fort någon rör sig.",
+      "Den var full av spänningar och sprack av sig själv."
+     ]
+    },
+    {
+     "id": "t-3",
+     "rubrik": "Fråga 3",
+     "steg": [
+      "Vapnet är Droppen. Vad är den gjord av, och vad händer med det i 1 400 grader?",
+      "Två av gästernas glas har blå ränder (C02). Bruket har inte smält färgat glas sedan 2019.",
+      "Nedsmält i gästernas glas."
+     ]
+    },
+    {
+     "id": "t-4",
+     "rubrik": "Fråga 4",
+     "steg": [
+      "Ingegerd dog senast 22.11. Det fjärde glaset blåstes 22.06–22.14 (B04).",
+      "Lita på glasen och skorna, inte på listan. Fyra glas är klara. Vilka bokstäver har de?",
+      "Ove Karlsson. Han hade bytt lapp och blåste som fyra."
+     ]
+    },
+    {
+     "id": "t-5",
+     "rubrik": "Fråga 5",
+     "steg": [
+      "Det finns flera skäl att vara arg på Ingegerd. Bara ett av dem passar den ni har pekat ut.",
+      "Vad skulle Mona förlora på det som stod på sida 2 i rapporten? Och hennes grannar?",
+      "Försäljningen till Rooth var hon emot, så det är inte den. Tänk på husen som Byabolaget köpte 2023.",
+      "Hon berättade att hus som bruket sålt står på förgiftad mark."
+     ]
+    }
+   ]
+  }
+ ]
+}
