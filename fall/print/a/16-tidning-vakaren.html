@@ -1,0 +1,85 @@
+<!-- title: A16 Fjällskogs Tidning, 10 oktober 2026 -->
+<style>
+.a16{background:#f4f1e8;color:#1b1a18;font-family:'Source Serif 4',serif;font-size:8.6pt;line-height:1.33;padding:9mm 11mm 14mm!important}
+.a16 .mh{text-align:center;border-bottom:.9mm double #1b1a18;margin-bottom:3mm}
+.a16 .mh b{display:block;font:700 35pt/1 'Playfair Display',serif;letter-spacing:-.01em}
+.a16 .mh div{display:flex;justify-content:space-between;font:400 7.6pt Inter,sans-serif;border-top:.2mm solid #1b1a18;margin-top:1.8mm;padding:1mm 0}
+.a16 h1,.a16 h2{font-family:'Source Serif 4',serif;font-weight:700;letter-spacing:-.015em;margin:0 0 1.6mm;line-height:1.04;color:#1b1a18}
+.a16 h1,.a16 h2{text-wrap:balance}.a16 h1{font-size:33pt}.a16 h2{font-size:14.5pt;line-height:1.08}
+.a16 h3{font:700 8.8pt/1.25 'Source Serif 4',serif;margin:1.6mm 0 .3mm}
+.a16 p{margin:0;text-indent:3mm;text-align:justify;hyphens:auto}.a16 p.f,.a16 h3+p{text-indent:0}
+.a16 .in{font-weight:700;font-size:11pt;line-height:1.32;text-indent:0;text-align:left;hyphens:manual;margin-bottom:2.4mm}
+.a16 .ve{font:700 7.4pt/1.2 Oswald,sans-serif;letter-spacing:.09em;color:#8c2a1c;text-transform:uppercase;display:block;margin-bottom:.6mm}
+.a16 .by{font:700 7.2pt Inter,sans-serif;text-indent:0;text-align:left;margin-top:1.4mm}
+.a16 .g{display:grid;grid-template-columns:repeat(5,1fr);gap:0 5mm}.a16 .s4{grid-column:span 4}.a16 .s3{grid-column:span 3}.a16 .s2{grid-column:span 2}
+.a16 .c4{columns:4;column-gap:4.4mm;column-rule:.15mm solid #9b978b}.a16 .c3{columns:3;column-gap:4.4mm;column-rule:.15mm solid #9b978b}.a16 .c2{columns:2;column-gap:4.4mm;column-rule:.15mm solid #9b978b}
+.a16 .un{border-top:.35mm solid #1b1a18;margin-top:3.2mm;padding-top:2.6mm}
+.a16 .no p{text-align:left;hyphens:manual}.a16 .vl{border-left:.15mm solid #9b978b;padding-left:3.4mm;margin-left:-1.6mm}
+.a16 figure{margin:0 0 2.4mm}.a16 figure img{display:block;width:100%;object-fit:cover}
+.a16 figcaption{font:400 7.4pt/1.3 Inter,sans-serif;margin-top:.9mm;color:#3a3833}
+.a16 .ru{background:#e5e0d0;padding:2.4mm 2.8mm;break-inside:avoid;margin-top:1.6mm}.a16 .ru h3{font:700 8.6pt Inter,sans-serif;margin:0 0 .8mm}.a16 .ru p{text-indent:0;text-align:left;hyphens:manual;margin-bottom:.8mm;font-size:8.2pt}
+.a16 .no+.no{border-top:.15mm solid #9b978b;margin-top:2.2mm;padding-top:2mm}.a16 .no h2{font-size:11.5pt}
+.a16 .an{border:.4mm solid #1b1a18;padding:2.6mm;text-align:center;font:400 8pt/1.35 Inter,sans-serif;display:flex;flex-direction:column;justify-content:center}.a16 .an b{font:700 13pt/1.12 Oswald,sans-serif;display:block;margin-bottom:.8mm}
+.a16 .pfoot{left:11mm;right:11mm;bottom:5.5mm}
+.flow .a16{padding:16px 18px 24px!important;line-height:1.5}
+.flow .a16 .mh b{font-size:33px}.flow .a16 .mh div{font-size:11px;flex-wrap:wrap;gap:0 14px;justify-content:center}
+.flow .a16 :is(.g,.c4,.c3,.c2){display:block;columns:auto}
+.flow .a16 h1{font-size:35px;margin:4px 0 10px}.flow .a16 h2{font-size:23px;margin:2px 0 8px}.flow .a16 h3{font-size:17px;margin:14px 0 2px}
+.flow .a16 p{text-align:left;hyphens:manual;text-indent:0;margin:0 0 10px;font-size:16.5px}.flow .a16 .in{font-size:19px;line-height:1.38;margin-bottom:14px}
+.flow .a16 .ve{font-size:13px;margin-bottom:4px}.flow .a16 .by{font-size:13px}
+.flow .a16 figure{margin:0 0 16px}.flow .a16 figcaption{font-size:13px;margin-top:5px}
+.flow .a16 .vl{border-left:0;padding:0;margin:0}.flow .a16 .un,.flow .a16 .vl,.flow .a16 .un>*+*{border-top:1px solid #1b1a18;margin-top:22px;padding-top:18px}
+.flow .a16 .no+.no{margin-top:18px;padding-top:16px}.flow .a16 .no h2{font-size:21px}
+.flow .a16 .ru{padding:14px 16px;margin:14px 0}.flow .a16 .ru h3{font-size:16px;margin:0 0 6px}.flow .a16 .ru p{font-size:15.5px;margin-bottom:6px}
+.flow .a16 .an{border:2px solid #1b1a18!important;padding:18px!important;font-size:15px}.flow .a16 .an b{font-size:22px}
+.a16 .tre{display:grid;grid-template-columns:repeat(3,1fr);gap:4.4mm;margin-bottom:.6mm}.a16 .tre img{height:51mm;object-position:50% 22%}
+.flow .a16 .tre{gap:8px;margin-bottom:4px}.flow .a16 .tre img{height:auto;aspect-ratio:4/5}.flow .a16 .tre figcaption{font-size:13px}
+</style>
+<section class="sheet police a16">
+<div class="mh"><b>Fjällskogs Tidning</b><div><span>Lördag 10 oktober 2026</span><span>Nr 235</span><span>Pris 32 kr</span></div></div>
+<div class="g">
+<div class="s4"><span class="ve">Tysttjärn</span>
+<h1>Han sitter kvar hos dem</h1>
+<p class="in">Tre ensamma människor har dött i Tysttjärn sedan i januari. Alla tre hittades i sin säng, och i rummet hade någon ställt fram en stol. Fjällskogs Tidning kan i dag berätta hur det såg ut.</p>
+<div class="tre"><figure><img src="{{art:portratt-alma}}" alt="Porträtt av Alma Rönnlund"><figcaption>Alma Rönnlund, 86, dog natten till den 6 januari.</figcaption></figure><figure><img src="{{art:portratt-birger}}" alt="Porträtt av Birger Stenmark"><figcaption>Birger Stenmark, 79, dog natten till den 14 maj.</figcaption></figure><figure><img src="{{art:portratt-siv}}" alt="Porträtt av Siv Åkerlind"><figcaption>Siv Åkerlind, 72, dog natten till den 13 september. Foto: Privat</figcaption></figure></div>
+<div class="c3">
+<p class="f">TYSTTJÄRN. Järnhandeln i Storum har slut på dörrkedjor. Alla sålda kedjor har åkt samma väg, elva mil fram och tillbaka, till en by där ingen låste i våras.</p>
+<p>När Alma Rönnlund, 86, dog på trettonhelgen skrev läkaren hjärtsvikt. Birger Stenmark, 79, dog natten till Kristi himmelsfärdsdag, och ingen fann något konstigt i det. Han var trött, sa man.</p>
+<p>Först när Siv Åkerlind, 72, hittades en söndagsmorgon i september tillkallades tekniker. Den 24 och 25 september öppnades de två andra gravarna.</p>
+<h3>Svart tyg och ett ljus</h3>
+<p>Polisen säger bara att alla tre fallen utreds som mord. Men enligt två personer med insyn i utredningen har offren kvävts i sömnen, och sedan har rummet ställts i ordning. På samma sätt varje gång.</p>
+<p>– Speglarna var täckta med svart tyg, en stol stod vid sängens fotände och ett ljus hade brunnit, säger den ena.</p>
+<p>Fönstret stod öppet. Även i januari.</p>
+<p>Vad stolen har använts till tvekar ingen av dem om.</p>
+<p>– Han går inte när det är över. Han sitter kvar hos dem. I timmar.</p>
+<h3>”Förr väntade man”</h3>
+<p>Det liknar en gammaldags likvaka, då släkten turades om att sitta uppe hos den döde till morgonen.</p>
+<p>– Med den skillnaden att man förr väntade tills någon hade dött, säger källan.</p>
+<p>I byn har han fått ett namn. Vakaren. Ingen vet vem som sa det först, och ingen tycker om att säga det högt.</p>
+<p>Kriminalkommissarie Yvonne Marklund vid Inlandspolisen leder utredningen.</p>
+<p>– Jag kommenterar inte hur det såg ut hos de döda.</p>
+<p>Varför inte?</p>
+<p>– För att det finns en person som läser det här extra noga.</p>
+<p>Har ni någon misstänkt?</p>
+<p>– Nej.</p>
+<p>Vad säger du till den som bor ensam i Tysttjärn?</p>
+<p>– Bjud hem någon. Och lås.</p>
+<h3>Ringer varje morgon</h3>
+<p>Var morgon klockan åtta ringer byns ensamboende varandra, den ena till den andra, tills samtalet har gått runt. I vintras var de sju i ringen. Nu är de fyra.</p>
+<p>– Svarar ingen går man dit, säger en kvinna som är med.</p>
+<p>Hon vill inte ha sitt namn i tidningen.</p>
+<p>– De härifrån som står i tidningen brukar vara döda.</p>
+<p class="by">KERSTIN ÅGREN</p>
+</div></div>
+<div class="vl">
+<div class="no"><span class="ve">Storum</span><h2>Badet öppnar efter 37 läckor</h2><p class="f">På måndag öppnar simhallen i Storum igen. Den stängdes i maj, när vaktmästaren märkte att bassängen blev av med en decimeter vatten varje natt.</p><p>Fogarna har tätats på 37 ställen. Notan blev 1,4 miljoner kronor.</p><p>– Vi trodde det var ett hål. Det var ett durkslag, säger fritidschefen Göran Vestin.</p><p>Vattengympan börjar på tisdag. Kön är 40 personer.</p></div>
+<div class="no"><h2>Bokbussen byter dag</h2><p class="f">Från vecka 43 kommer bokbussen på torsdagar i stället för tisdagar. Den stannar i Norrlia 10.15, i Granfors 12.30 och i Tysttjärn 14.45. Lån från i somras går bra att lämna utan avgift.</p></div>
+<div class="no"><span class="ve">Vädret</span><h2>Mulet i helgen</h2><p class="f">Uppehåll och svag vind. Tre till fem grader på dagen, minus två på natten. Risk för dimma vid vatten.</p></div>
+</div></div>
+<div class="g un">
+<div class="s2"><span class="ve">Älgjakten</span><h2>”Älgarna ligger still och det gör vi med”</h2><div class="c2"><p class="f">214 älgar har fällts i länets norra del sedan jakten började. Det är 60 färre än vid samma tid i fjol.</p><p>– Det har varit för varmt. Älgarna ligger still och det gör vi med, säger Stig Moberg, som jagat i Norrlia i 44 år.</p><p>Jakten är nu i gång igen efter brunstuppehållet. Kvoten är 390 djur, och länsstyrelsen räknar med att två tredjedelar fylls.</p></div></div>
+<div class="s2 vl"><span class="ve">Granfors</span><h2>Plånboken kom hem efter 38 år</h2><div class="c2"><p class="f">När väntsalen i Granfors revs i veckan låg en plånbok bakom panelen. I den fanns 45 kronor, ett busskort från 1988 och en lott.</p><p>Ägaren, Barbro Lidman, 71, fick tillbaka den i torsdags.</p><p>– Jag har misstänkt min bror i 38 år. Nu får jag ringa honom.</p><p>Lotten var en nit.</p></div></div>
+<div class="an"><b>Dörrkedjor slut</b>Nya kommer onsdag.<br>Rörelselampor finns.<br><br>Storums Järn &amp; Färg<br>Torggatan 4</div>
+</div>
+<div class="pfoot"><span>Fjällskogs Tidning, sidan 1</span><span>Fiktivt spelmaterial</span></div>
+</section>

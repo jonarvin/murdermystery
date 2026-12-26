@@ -1,0 +1,205 @@
+<style>
+.rum{padding-top:34px}
+.rum .ingang{font-size:22px;line-height:1.5;color:var(--ljus)}
+.rum .hopp{display:flex;flex-wrap:wrap;gap:8px 26px;margin:22px 0 0;padding:0;list-style:none;font-size:21px}.rum .hopp a{display:inline-block;padding:8px 0}
+.rum h2{font-size:34px;margin:74px 0 14px;scroll-margin-top:16px}
+/* Boken */
+.uppslag{margin:34px -14px 0;padding:0}
+.uppslag figcaption{color:var(--dov);font-size:17.5px;margin:10px 14px 0}
+.bord{padding:16px 10px;border-radius:2px;display:grid;gap:12px;overflow:hidden;background:radial-gradient(90% 70% at 46% 34%,#ffe9c41c,transparent 70%),repeating-linear-gradient(91deg,#0000 0 31px,#0004 31px 32px,#ffffff05 32px 60px,#0003 60px 61px),linear-gradient(97deg,#2c1f15,#3a291b 40%,#251a12)}
+.blad{position:relative;transform:rotate(-.55deg);filter:drop-shadow(0 7px 12px #000a)}.blad.h{transform:rotate(.45deg)}
+.papper{position:relative;padding:36px 20px 40px 34px;min-height:430px;color:#26304d;font:22.5px/34px 'Patrick Hand',cursive;letter-spacing:.005em;
+background:radial-gradient(120% 90% at 40% 25%,#fff6,#fff0 55%,#7a5a2a3d 100%),linear-gradient(90deg,#5a432338,#0000 11%,#0000 92%,#5a43231f),linear-gradient(90deg,#0000 24px,#b8605a55 24px 25px,#0000 25px),repeating-linear-gradient(#0000 0 33px,#6f8bab4d 33px 34px) 0 4px,#e6dabd;
+clip-path:polygon(3px 4px,22% 0,51% 2px,78% 0,calc(100% - 7px) 1px,calc(100% - 2px) 6px,100% 31%,calc(100% - 2px) 58%,100% 88%,calc(100% - 1px) calc(100% - 9px),calc(100% - 8px) calc(100% - 1px),64% calc(100% - 3px),38% 100%,7% calc(100% - 2px),5px calc(100% - 3px),1px calc(100% - 10px),2px 64%,0 37%)}
+.blad.h .papper{padding:36px 24px 40px 26px;background:radial-gradient(120% 90% at 62% 30%,#fff5,#fff0 55%,#7a5a2a45 100%),linear-gradient(270deg,#5a43231f,#0000 8%,#0000 89%,#5a432340),repeating-linear-gradient(#0000 0 33px,#6f8bab4d 33px 34px) 0 4px,#e3d6b7;transform:none}
+.papper::after{content:"";position:absolute;pointer-events:none}
+.u1 .v .papper::after{right:-22px;bottom:30px;width:112px;height:112px;border-radius:50%;border:5px solid #7b4d1e2e;border-left-color:#7b4d1e14;box-shadow:inset 0 0 5px #7b4d1e22}
+.u2 .h .papper::after{right:34px;bottom:22px;width:26px;height:20px;border-radius:50% 46% 52% 48%;background:radial-gradient(circle at 38% 32%,#fffdf2d9,#efe4c6b3 60%,#a88e5c80);box-shadow:26px 9px 0 -7px #f3ead0b3}
+.u3 .v .papper::after{left:0;right:0;top:49%;height:16px;background:linear-gradient(#0000,#5a432326 45%,#fff5 52%,#0000)}
+.u4 .h .papper::after{right:0;bottom:0;width:58px;height:58px;background:linear-gradient(135deg,#0000 49%,#b9a67b 50%,#d9cba6 62%,#cdbc92)}
+.papper p{margin:0;text-indent:0;text-wrap:wrap}.papper p+p{margin-top:0;text-indent:1.1em}
+.papper h3,.papper h4{font:400 30px/34px 'Patrick Hand',cursive;color:inherit;margin:0;letter-spacing:0}.papper h4{font-size:24px;margin-top:34px}.papper h4+p{text-indent:0}
+.papper p:nth-of-type(3n+2){letter-spacing:.012em}.papper p:nth-of-type(3n){letter-spacing:-.004em}
+.papper s{text-decoration-thickness:2px}
+.tom .papper{min-height:300px}
+@media(min-width:900px){.uppslag{margin-inline:-130px}.bord{grid-template-columns:1fr 1fr;gap:0;padding:34px 30px}.papper{height:100%;min-height:600px}.uppslag figcaption{margin-left:130px}.blad.v{transform-origin:right}.blad.h{transform-origin:left}}
+/* Natten */
+.hel{white-space:nowrap}
+.tider{list-style:none;margin:34px 0 0;padding:0}
+.tider li{position:relative;padding:0 0 0 30px;outline:0;scroll-margin-top:18px}
+.tider li::before{content:"";position:absolute;left:4px;top:18px;bottom:-18px;width:1px;background:linear-gradient(#a9743c,#a9743c)}
+.tider li::after{content:"";position:absolute;left:-1px;top:12px;width:11px;height:11px;border-radius:50%;background:var(--lampa);box-shadow:0 0 16px 3px #f2a65055}
+.tider li.sen{--lampa:#8a94a6;--ljus:#dfe3ea}.tider li.sen::before{background:#39414f}.tider li.sen::after{box-shadow:none}.tider li.sen .knapp{box-shadow:none}
+.tider li[data-slack]::before{background:linear-gradient(#a9743c,#39414f 90px)}
+.tider li:last-of-type::before{display:none}
+.tider h3{font-weight:400;font-size:34px;line-height:1.1;margin:0 0 14px;color:var(--ljus);font-variant-numeric:tabular-nums}
+.liten{margin:0 0 18px}.liten .knapp{width:56px;height:56px}.liten .rad canvas{height:58px}.liten .tid span{font-size:22px}
+.tider p{margin:0 0 .6em}.tider b{font-weight:400;color:var(--dov);font-size:.86em;margin-right:.35em}
+.tider .e{color:var(--ljus);font-size:22px;line-height:1.5}.tider .g{color:#b9bfca;font-size:22px;line-height:1.5}
+.tider .r{color:var(--dov);font-size:19px}.tider .visk{color:var(--ljus);font-size:22px;line-height:1.5}
+.glapp{display:flex;align-items:center;padding:18px 0}.glapp span{color:var(--dov);font-size:17.5px}
+.knappar{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;padding:6px 0 0 30px}
+.slackt .mer{background:#c9ced8}
+.liten .sp{gap:10px 16px}
+</style>
+<h1>Studion</h1>
+<p class="ingang">Två mappar. Boken ska med till Storum på måndag. Rumsljuden sköter sig själva.</p>
+<ul class="hopp"><li><a href="#boken">Boken</a></li><li><a href="#natten">Rumsljud 21–22 november</a></li></ul>
+<h2 id="boken">Boken</h2>
+<p>Fotograferad på köksbordet söndag 15 november. Det står inget namn någonstans, bara nummer. Jag har läst den en gång och tänker inte läsa den en gång till.</p>
+<figure class="uppslag u1">
+<div class="bord">
+<div class="blad v"><div class="papper"><h3>19.</h3>
+<p>Elva brev på ett år. Nio räkningar. Hon dukar för två.</p>
+<p>Fyra nätter hos henne. Första natten låg jag bara och hörde på. Hon går upp och dricker vatten och säger ursäkta när hon stöter i stolen.</p>
+<p>Andra natten satt jag i hennes kök när hon hade somnat. I kökssoffan ligger alla julkort hon har fått, i buntar, år för år. Buntarna blir tunnare.</p>
+<p>Tredje natten bytte jag lampan i farstun. Hon kunde ha ramlat. På morgonen sa hon tack, rakt ut i rummet.</p></div></div>
+<div class="blad h"><div class="papper"><p>Trettondagen, ingen utdelning.</p>
+<p>Hon frågade om det var morgon redan. Jag sa att det var långt kvar. Vi drack kaffe och hon visade kragen hon höll på att virka. Hon sa att det var länge sedan någon hade suttit kvar så länge.</p>
+<p>Sedan sov hon.</p>
+<p>Den som brukar komma till henne var bortrest. Det är ingens fel. Men någon ska sitta där.</p>
+<p>Det snöade. Jag skötte ljuset och hon var inte ensam en minut.</p>
+<p>Då var vi två.</p></div></div>
+</div>
+<figcaption>Första uppslaget.</figcaption>
+</figure>
+<figure class="uppslag u2">
+<div class="bord">
+<div class="blad v"><div class="papper"><h3>20.</h3>
+<p>Inga brev sedan i mars. Han går ut till lådan ändå. Han öppnar, tittar, och stänger försiktigt, som om någon sov därinne.</p>
+<p>Radion är på så att någon pratar. Ibland svarar han den.</p>
+<p>Kristi himmelsfärd, ingen utdelning.</p>
+<p>Han frågade om det var jag som hade gått däruppe. Jag sa ja. Då var det ju bra, sa han, det har varit skönt att höra någon.</p>
+<p>Det var ljust nästan hela natten. Det ska vara ett ljus ändå.</p>
+<p>Då var vi två.</p></div></div>
+<div class="blad h"><div class="papper"><h3>18.</h3>
+<p>Hon svarade i telefon åt hela bygden i trettio år. Ingen ringer henne. På morgonen ringer de för att höra om hon lever. Det är inte samma sak.</p>
+<p>Söndag, ingen utdelning. Det är ingen helgdag, men hon ska inte behöva vänta till Allhelgona.</p>
+<p>Hon satte sig upp i mörkret och sa: vem söker ni? Jag sa att det var henne jag sökte. Hon blev så glad.</p>
+<p>Stolen var hård och benet värkte. Det får det göra.</p>
+<p>Då var vi två.</p></div></div>
+</div>
+<figcaption>Andra uppslaget.</figcaption>
+</figure>
+<figure class="uppslag u3">
+<div class="bord">
+<div class="blad v"><div class="papper"><h3>Så ska det vara</h3>
+<p>Kaffe först. De ska inte behöva vara rädda.</p>
+<p>Nattkläder. Täcket upp ordentligt. Händerna knäppta.</p>
+<p>Stolen vid huvudet, höger sida, så att de vet vem som sitter där.</p>
+<p>Vita lakan, deras egna. Alla speglar, de små också.</p>
+<p>Fönstret, en handsbredd.</p>
+<p>Ljuset stöper jag själv. Veken varje timme, annars sotar det. Bitarna på ett vitt fat, då ser man hur länge man har suttit.</p></div></div>
+<div class="blad h"><div class="papper"><p>Fågeln under tungan, så att de kommer fram.</p>
+<p>Släck när det ljusnar. Ställ tillbaka det man har flyttat.</p>
+<p>Man får aldrig göra dem illa.</p>
+<p>Ingen har lärt mig det här. Jag var liten och gjorde som jag trodde, och det blev rätt.</p>
+<p>Fyra dygn satt jag hos mamma. Man får inte somna.</p></div></div>
+</div>
+<figcaption>Tredje uppslaget. Det ligger längst bak i boken, upp och ner. Jag har vänt på bilden.</figcaption>
+</figure>
+<figure class="uppslag u4">
+<div class="bord">
+<div class="blad v"><div class="papper"><h3>22.</h3>
+<p>Fyrtioen brev på elva månader, ett handskrivet.</p>
+<p>Hon sover aldrig. Hon talar om nätterna med folk hon aldrig träffar.</p>
+<p>Hon säger till dem att de inte är ensamma. Jag hör det genom golvet. Det är det finaste man kan säga till någon. Ingen säger det till henne.</p>
+<p>Hon hör mig när jag går. Hon har spelat upp det för folk. Hon lät <s>rädd</s> ensam.</p>
+<h4>30/10</h4>
+<p>I morgon natt. Hon ska få sova.</p></div></div>
+<div class="blad h tom"><div class="papper"></div></div>
+</div>
+<figcaption>Fjärde uppslaget. Sedan är det bara tomma sidor.</figcaption>
+</figure>
+<h2 id="natten">Rumsljud <span class="hel">21–22 november</span></h2>
+<p>Till mig själv, för jag glömmer: Rumsmikrofonerna går igång av sig själva när något låter. Datorn skriver ut det den hör, klipper bort rösterna och lägger upp resten här. Kvar blir huset. Viskningar har ingen ton, så dem missar filtret. Rösterna finns bara i inspelaren på bordet.</p>
+<p>Min röst känner den igen. Alla andra blir [gäst].</p>
+<div data-steg="natten">
+<ol class="tider">
+<li data-del="22.41">
+<h3>22.41</h3>
+<div class="ljud liten" data-ljud='{"l":19,"r":"rum","v":0.35,"f":1,"h":[[0,"luft",{"g":0.5}],[1.2,"is",{"g":0.5,"d":1.7,"f":2100,"b":150,"x":0.4}],[5.6,"is",{"g":0.34,"d":1.2,"f":2600,"b":210,"x":0.2}],[10,"knack",{"g":0.9}],[10.72,"knack",{"g":0.82}],[11.46,"knack",{"g":0.95}],[14.6,"dorr",{"g":0.7}]]}'></div>
+<p class="r">[isen sjunger, långt bort]</p>
+<p class="r">[tre knackningar]</p>
+<p class="e"><b>Ebba</b> Det är öppet. Men … gick du över tjärnen? I mörkret?</p>
+<p class="r">[dörr]</p>
+<p class="g"><b>[gäst]</b> Den bär.</p>
+<p class="e"><b>Ebba</b> Jag hörde den sjunga.</p>
+<div class="glapp" style="min-height:46px"></div></li>
+<li data-del="22.47">
+<h3>22.47</h3>
+<div class="ljud liten" data-ljud='{"l":10,"r":"rum","v":0.35,"f":2,"n":0.6,"h":[[0,"luft",{"g":0.5}],[1.6,"knarr",{"g":0.14,"d":0.5,"a":26,"b":48,"ton":0.9}],[2.2,"tyg",{"g":0.5,"d":0.8,"x":0.2}],[3.3,"knarr",{"g":0.06,"d":0.3,"a":30,"b":44}],[6.6,"tyg",{"g":0.18,"d":0.6}]]}'></div>
+<p class="r">[en stol dras ut]</p>
+<p class="e"><b>Ebba</b> Sätt dig. Jag ville att du skulle få veta det före polisen. Det är du som har mest rätt till det.</p>
+<div class="glapp" style="min-height:63px"></div></li>
+<li data-del="22.58">
+<h3>22.58</h3>
+<div class="ljud liten" data-ljud='{"l":17,"r":"rum","v":0.35,"f":3,"n":0.6,"h":[[0,"luft",{"g":0.45}],[1,"papper",{"g":1,"d":0.5}],[2.1,"papper",{"g":0.8,"d":0.45}],[3,"papper",{"g":0.9,"d":0.6}],[14.4,"papper",{"g":0.35,"d":0.3}]]}'></div>
+<p class="e"><b>Ebba</b> Här. Nummer nitton. Läs inte slutet.</p>
+<p class="r">[blad vänds]</p>
+<p class="r">[lång tystnad]</p>
+<p class="g"><b>[gäst]</b> Han satt i hennes kök.</p>
+<div class="glapp" style="min-height:53px"></div></li>
+<li data-del="23.06">
+<h3>23.06</h3>
+<div class="ljud liten" data-ljud='{"l":8,"r":"rum","v":0.35,"f":4,"n":0.5,"h":[[0,"luft",{"g":0.5}],[2.6,"papper",{"g":0.5,"d":0.3}],[2.86,"gang",{"g":0.5,"x":0.1}],[5.4,"knarr",{"g":0.08,"d":0.5}]]}'></div>
+<p class="r">[ett blad till]</p>
+<p class="g"><b>[gäst]</b> Vem mer har sett den här?</p>
+<p class="e"><b>Ebba</b> Ingen. På måndag.</p>
+<div class="glapp" style="min-height:40px"></div></li>
+<li data-del="23.10">
+<h3>23.10</h3>
+<div class="ljud liten" data-ljud='{"l":15,"r":"rum","v":0.4,"f":5,"n":0.7,"h":[[0,"luft",{"g":0.45}],[1,"gang",{"g":0.8}],[1.7,"gang",{"g":0.7,"x":0.2}],[2.4,"gang",{"g":0.6,"x":0.4}],[4.2,"porslin",{"g":0.8,"x":0.5}],[5.3,"porslin",{"g":0.7,"x":0.4,"ton":0.94}],[7.2,"hall",{"g":0.8,"d":2.6,"x":0.5}],[10.4,"hall",{"g":0.7,"d":2.2,"x":0.4}],[13.2,"porslin",{"g":0.4,"n":1}]]}'></div>
+<p class="g"><b>[gäst]</b> Sitt du. Jag gör kaffet.</p>
+<p class="r">[steg, porslin, vatten]</p>
+<div class="glapp" style="min-height:118px"><span>27 minuter. Samtal, för svagt för utskrift.</span></div></li>
+<li data-del="23.37">
+<h3>23.37</h3>
+<div class="ljud liten" data-ljud='{"l":9,"r":"rum","v":0.35,"f":6,"n":0.55,"h":[[0,"luft",{"g":0.45}],[2.2,"porslin",{"g":0.9,"n":3}],[3.6,"tyg",{"g":0.4,"d":1.4,"f":1100}],[5,"knarr",{"g":0.07,"d":0.6,"a":20,"b":34,"ton":0.8}]]}'></div>
+<p class="r">[en kopp ställs ner]</p>
+<p class="e"><b>Ebba</b> Förlåt. Jag blir så … Jag har inte varit trött på flera år.</p>
+<div class="glapp" style="min-height:77px"><span>15 minuter. Någon andas, jämnt.</span></div></li>
+<li data-del="23.52" class="sen" data-slack>
+<h3>23.52</h3>
+<div class="ljud liten" data-ljud='{"l":17,"r":"rum","v":0.3,"f":7,"n":0.5,"h":[[0,"luft",{"g":0.4,"d":17}],[1.2,"tyg",{"g":0.5,"d":0.9,"f":1000}],[2.3,"tyg",{"g":0.7,"d":1.6,"f":900}],[4.1,"tyg",{"g":0.3,"d":0.7,"f":1000}]]}'></div>
+<p class="r">[tyg]</p>
+<p class="r">[sedan inget]</p>
+<div class="glapp" style="min-height:84px"><span>17 minuter. Ingenting låter.</span></div></li>
+<li data-del="00.09" class="sen">
+<h3>00.09</h3>
+<div class="ljud liten" data-ljud='{"l":15,"r":"rum","v":0.35,"f":8,"n":0.65,"h":[[0,"luft",{"g":0.45}],[1.2,"gang",{"g":0.6,"x":-0.3}],[1.95,"gang",{"g":0.62,"x":-0.1}],[2.7,"gang",{"g":0.6,"x":0.1}],[3.5,"gang",{"g":0.55,"x":0.3}],[5.8,"hasp",{"g":0.9}],[6.9,"vind",{"g":0.16,"in":3,"inne":1}]]}'></div>
+<p class="r">[steg]</p>
+<p class="r">[fönsterhasp]</p>
+<div class="glapp" style="min-height:101px"><span>22 minuter. Någon rör sig i rummet.</span></div></li>
+<li data-del="00.31" class="sen">
+<h3>00.31</h3>
+<div class="ljud liten" data-ljud='{"l":15.5,"r":"rum","v":0.3,"f":9,"h":[[0,"luft",{"g":0.55}],[2,"metall",{"g":1}],[3.42,"metall",{"g":0.92}],[5.1,"metall",{"g":0.97}],[6.38,"metall",{"g":0.9}],[8.05,"metall",{"g":1}],[9.62,"metall",{"g":0.94}],[11.2,"metall",{"g":0.9}],[13,"metall",{"g":0.98}]]}'></div>
+<p class="r">[metall, åtta gånger på elva sekunder]</p>
+<div class="glapp" style="min-height:70px"></div></li>
+<li data-del="00.44" class="sen">
+<h3>00.44</h3>
+<div class="ljud liten" data-ljud='{"l":8,"r":"mark","v":0.4,"f":10,"n":0.5,"h":[[0,"luft",{"g":1.1}],[2.4,"visk",{"s":"..tillbaka till två","g":0.9,"fart":0.9}]]}'></div>
+<p class="r">[viskning, osäker utskrift]</p>
+<p class="visk">… tillbaka till två.</p>
+<div class="glapp" style="min-height:43px"></div></li>
+<li data-del="00.49" class="sen">
+<h3>00.49</h3>
+<div class="ljud liten" data-ljud='{"l":10,"r":"mark","v":0.4,"f":11,"n":0.5,"h":[[0,"luft",{"g":1.1}],[2.2,"visk",{"s":"du är inte ensam..förlåt","g":0.9,"fart":0.82}]]}'></div>
+<p class="r">[viskning]</p>
+<p class="visk">Du är inte ensam. Förlåt.</p>
+<div class="glapp" style="min-height:36px"></div></li>
+<li data-del="00.52" class="sen">
+<h3>00.52</h3>
+<div class="ljud liten" data-ljud='{"l":25,"r":"rum","v":0.35,"f":12,"h":[[0,"luft",{"g":0.4}],[1.2,"dorr",{"g":0.8,"x":-0.5}],[8.4,"is",{"g":0.5,"d":1.8,"f":2000,"b":150,"x":-0.2}],[14.2,"is",{"g":0.32,"d":1.5,"f":2500,"b":185,"x":0.1}],[19,"is",{"g":0.18,"d":1.3,"f":2900,"b":220,"x":0.4,"lang":0}]]}'></div>
+<p class="r">[dörr]</p>
+<p class="r">[isen sjunger]</p>
+<div class="glapp" style="min-height:420px"><span>7 timmar och 13 minuter. Ingenting låter.</span></div></li>
+<li data-del="08.05" class="sen">
+<h3>08.05</h3>
+<div class="ljud liten" data-ljud='{"l":25,"r":"rum","v":0.4,"f":13,"n":0.6,"h":[[0,"luft",{"g":0.5}],[0,"vind",{"g":0.3,"inne":1}],[0,"fors",{"g":0.08}],[2,"signal",{"g":0.8,"n":5}]]}'></div>
+<p class="r">[telefon ringer]</p>
+<p class="r">[ringer]</p>
+</li>
+</ol>
+<div class="knappar"><button type="button" class="mer" data-mer></button><button type="button" class="ut" data-alla>Visa hela utskriften</button></div>
+</div>

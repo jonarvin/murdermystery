@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0f1319">
+<meta name="robots" content="noindex">
+<title>{{fall:titel}}</title>
+<link rel="stylesheet" href="lib/fonts.css">
+<link rel="stylesheet" href="portal.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <span class="crest" aria-hidden="true"><svg viewBox="0 0 40 46"><path d="M20 1 38 7v17c0 11-8 17-18 21C10 41 2 35 2 24V7z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 20q4-4 8 0t8 0 8 0M8 27q4-4 8 0t8 0 8 0" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+    <span class="org">{{fall:myndighet}}<small>Utredningsportal</small></span>
+    <span class="nr">{{fall:arende}}</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro">
+    <div>
+      <h1>{{fall:titel}}</h1>
+      <div id="ingress"></div>
+    </div>
+    <div class="rum" aria-hidden="true">
+      <svg viewBox="0 0 520 440">
+        <defs>
+          <radialGradient id="g-ljus"><stop offset="0" stop-color="#f3b765" stop-opacity=".62"/><stop offset=".22" stop-color="#d98a3e" stop-opacity=".34"/><stop offset=".55" stop-color="#8a4a24" stop-opacity=".13"/><stop offset="1" stop-color="#3a2214" stop-opacity="0"/></radialGradient>
+          <radialGradient id="g-vagg"><stop offset="0" stop-color="#a8683a" stop-opacity=".5"/><stop offset=".45" stop-color="#7d4a28" stop-opacity=".27"/><stop offset="1" stop-color="#3a2214" stop-opacity="0"/></radialGradient>
+          <radialGradient id="g-hal"><stop offset="0" stop-color="#ffe3a6" stop-opacity=".75"/><stop offset="1" stop-color="#f0a648" stop-opacity="0"/></radialGradient>
+          <linearGradient id="g-tra" x1="0" x2="1"><stop offset="0" stop-color="#17110d"/><stop offset=".6" stop-color="#4a3020"/><stop offset="1" stop-color="#9a6638"/></linearGradient>
+          <linearGradient id="g-tra2" gradientUnits="userSpaceOnUse" x1="70" x2="215" y1="0" y2="0"><stop offset="0" stop-color="#1a130e"/><stop offset=".6" stop-color="#48301f"/><stop offset="1" stop-color="#a06a3a"/></linearGradient>
+          <linearGradient id="g-vax" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe2a8"/><stop offset=".25" stop-color="#ecd3a2"/><stop offset="1" stop-color="#a88f66"/></linearGradient>
+          <linearGradient id="g-mass" x1="0" x2="1"><stop offset="0" stop-color="#6b4a1e"/><stop offset=".45" stop-color="#e0b25c"/><stop offset="1" stop-color="#5b3d18"/></linearGradient>
+          <linearGradient id="g-laga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f08a2c"/><stop offset=".45" stop-color="#ffcf6b"/><stop offset=".85" stop-color="#fff3cf"/><stop offset="1" stop-color="#7fa3d8"/></linearGradient>
+          <g id="stolform" stroke-linecap="round">
+            <path d="M106 312 98 412M176 312 184 412" stroke-width="7"/><path d="M96 366H186" stroke-width="5"/>
+            <path d="M93 302 85 168M189 302 197 168" stroke-width="7"/>
+            <path d="M109 300 104 162M125 299 122 157M141 299V155M157 299 160 157M173 300 178 162" stroke-width="3.6"/>
+            <path d="M88 314 72 430M194 314 210 430" stroke-width="9"/>
+            <path d="M76 178Q141 150 206 178L203 158Q141 131 79 158ZM74 299Q141 289 208 299L212 314Q141 324 70 314Z" stroke-width="1"/>
+          </g>
+        </defs>
+        <g class="sken"><ellipse cx="215" cy="165" rx="290" ry="235" fill="url(#g-vagg)"/><circle cx="345" cy="150" r="270" fill="url(#g-ljus)"/></g>
+        <g class="skugga"><use href="#stolform" transform="translate(-52 -108) scale(1.22)"/><path class="nagon" d="M120 84c-14 0-23-12-23-28s10-29 23-29 23 13 23 29-9 28-23 28zM60 246c-4-72 2-122 30-138 12-6 19-9 21-24h18c2 15 9 18 21 24 28 16 34 66 30 138z"/></g>
+        <path class="golv" d="M20 430H500"/>
+        <use class="stol" href="#stolform"/>
+        <path d="M282 344 270 430M408 344 420 430" stroke="#2c1d13" stroke-width="9" stroke-linecap="round"/><path d="M262 330H428L424 346H266Z" fill="url(#g-tra)"/><path d="M262 330H428" stroke="#d99a55" stroke-width="1.6" opacity=".7"/>
+        <path d="M318 330Q320 320 337 316V300H329V288H361V300H353V316Q370 320 372 330Z" fill="url(#g-mass)"/>
+        <g class="ljus"><rect class="vax" x="334" y="138" width="22" height="152" fill="url(#g-vax)"/>
+          <g class="topp"><path d="M334 139Q345 132 356 139V146Q351 150 351 160T347 166 344 152Q340 146 334 148Z" fill="#f7dfae"/><path d="M345 138Q344 130 346 124" stroke="#2a1a10" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+            <circle class="halo" cx="345" cy="110" r="58" fill="url(#g-hal)"/>
+            <path class="laga" d="M345 74C349 90 358 101 358 114 358 125 352 132 345 132S332 125 332 114C332 101 341 90 345 74Z" fill="url(#g-laga)"/>
+            <path class="rok" d="M346 122C340 106 354 96 346 78S340 48 350 28" fill="none" stroke="#c9d3da" stroke-width="2" stroke-linecap="round"/></g></g>
+      </svg>
+    </div>
+    <ol class="rules" id="regler"></ol>
+  </section>
+
+  <section aria-labelledby="h-bevis">
+    <h2 id="h-bevis">Beslag och handlingar</h2>
+    <div class="items" id="items"></div>
+  </section>
+
+  <section aria-labelledby="h-not">
+    <h2 id="h-not">Era anteckningar</h2>
+    <p class="sub">Sparas bara i den här webbläsaren.</p>
+    <div class="notes" id="notes"></div>
+  </section>
+
+  <section class="exit">
+    <a href="ledtradar/"><b>Har ni kört fast?</b><span>Ledtrådar i små steg. Ni väljer själva hur mycket ni vill veta.</span></a>
+    <a href="atal/" class="charge"><b>Redo att väcka åtal?</b><span>Öppna först när ni har enats om ett svar.</span></a>
+  </section>
+</main>
+
+<footer class="wrap foot"><span>Fiktivt spelmaterial. Personer, platser och myndigheter är påhittade.</span><button id="reset">Börja om från början</button></footer>
+
+<div class="reader" id="reader" role="dialog" aria-modal="true" aria-label="Handlingar" hidden>
+  <div class="rbar">
+    <button class="rb" id="r-close" aria-label="Stäng">✕</button>
+    <select id="r-sel" aria-label="Välj handling"></select>
+    <button class="rb" id="r-mode" hidden>A4</button>
+    <button class="rb tx" id="r-rule" aria-pressed="false" hidden>Linjal</button><button class="rb tx" id="r-undo" hidden>Ångra</button><p id="r-tip" role="status" hidden></p>
+    <span class="grp"><button class="rb" id="r-out" aria-label="Zooma ut">−</button><button class="rb" id="r-in" aria-label="Zooma in">+</button></span>
+    <span class="grp"><button class="rb" id="r-prev" aria-label="Föregående handling">‹</button><button class="rb" id="r-next" aria-label="Nästa handling">›</button></span>
+  </div>
+  <div class="rbody" id="r-body"><div class="rfit" id="r-fit"><iframe id="r-frame" title="Handling"></iframe></div></div>
+</div>
+<script src="lib/lock.js"></script>
+<script src="data/fall.js"></script>
+<script src="portal.js"></script>
+<script src="ljus.js"></script>
+</body>
+</html>

@@ -1,0 +1,328 @@
+{
+ "delar": [
+  {
+   "namn": "Kuvert A",
+   "problem": [
+    {
+     "id": "a-pin",
+     "rubrik": "Mobilens kod",
+     "steg": [
+      "Ebbas syster har berättat för polisen hur Ebba valde sina koder. Läs den meningen en gång till (A03).",
+      "Det är inget datum. Det är något hon hörde sin första natt i huset, eller snarare slutade höra. Tidningen intervjuade henne i augusti (A17).",
+      "Forsen tystnar när luckan i Tjärnfors stängs. Tiderna sitter på Bystugans anslagstavla (A20).",
+      "Luckan har två stängningstider, en för sommarhalvåret och en för vintern. I vilken månad låg Ebba och lyssnade?",
+      "Hon flyttade in i november. Då stängs luckan 21.40. Koden är 2140."
+     ]
+    },
+    {
+     "id": "a-sno",
+     "rubrik": "Snön vid Kvarnbacken",
+     "steg": [
+      "Skriv upp när det började snöa och när det slutade. Läs sedan vad som står om marken under snön (A05).",
+      "Polisen måste gömma någon i huset till långt fram på förmiddagen för att få ihop det. Finns det en enklare förklaring till att snön var orörd?",
+      "Titta på ljuset. I Kantorsgården har någon skött om det. Hur såg det ut hos Roland, och vad säger det om vem som satt där?",
+      "Ingen lämnade huset efter klockan 22.40, och ljuset har brunnit ut utan att någon rörde det. Den som dödade Roland hade redan gått när det började snöa. Ett alibi för resten av natten är alltså inte värt något. Fråga i stället var de sex var mellan klockan 21 och 22.40."
+     ]
+    },
+    {
+     "id": "a-alibi",
+     "rubrik": "Alibitabellen",
+     "steg": [
+      "Läs polisens regel innan ni läser tabellen (A09). Vad räcker för att bli avförd?",
+      "Regeln förutsätter att han sitter kvar till gryningen. Har ni skäl att tro det om alla fem nätterna?",
+      "Dela tabellen i två. För de tre första nätterna är regeln rimlig. Skriv upp vilka som är avförda där, och spara listan till kuvert C.",
+      "Alla sex är avförda för minst en av de tre första nätterna, och där håller det. För natt 4 säger tabellen ingenting, eftersom alla alibin gäller tid efter att det började snöa. Börja om med natt 4 från början."
+     ]
+    },
+    {
+     "id": "a-klar",
+     "rubrik": "Vi har läst allt och vet inte vem",
+     "steg": [
+      "Det ska ni inte veta än. Det går inte att avgöra med kuvert A.",
+      "Har ni koden till mobilen och en egen mening om snön är ni klara här. Webbplatserna i brevet är också värda en kvart.",
+      "Öppna mobilen. Behåll alla sex på listan, och skriv inte av någon på känsla."
+     ]
+    }
+   ]
+  },
+  {
+   "namn": "Mobilen",
+   "problem": [
+    {
+     "id": "m-natter",
+     "rubrik": "Nätterna i oktober",
+     "steg": [
+      "Lägg kalendern, anteckningarna och sömnen bredvid varandra. Gör en lista över varje natt Ebba hör något.",
+      "Vilka veckodagar är det? Ebba skämtar om det själv.",
+      "Vilken natt är den sista på listan? Vad hände i byn samma dygn?",
+      "Det var alltid natten till en lördag eller en söndag, före dagar då folk är lediga. Sista gången var natten till lördagen den 31 oktober. Samma kväll dog Roland, och sedan var det tyst. Larmet sattes upp först den 5 november, så det var inte det som skrämde bort någon."
+     ]
+    },
+    {
+     "id": "m-samtal",
+     "rubrik": "Samtalsloggen",
+     "steg": [
+      "Ni vet på ett ungefär när Roland dog. Vem pratade Ebba med då?",
+      "Titta noga på namnet i loggen. Vilken telefon ringde han från?",
+      "Räkna: när lämnade han Bystugan, när började samtalet, när slutade det och när började det snöa? Mät avståndet mellan husen på kartan (A21).",
+      "Pontus ringde från hemtelefonen klockan 21.52 och pratade i 41 minuter, till 22.33. Han hade gått från Bystugan kvart i tio. Sju minuter efter samtalet började snön. Pontus kan inte ha dödat Roland, vad han än säger om bråket."
+     ]
+    },
+    {
+     "id": "m-luckan",
+     "rubrik": "Lösenordet till kuvert B",
+     "steg": [
+      "Portalen säger var lösenordet är skrivet. Leta bland bilderna i mobilen.",
+      "Bilden visar början. Resten är skymt. Orden är inte Ebbas egna, hon har lånat dem ur något ni har i kuvert A.",
+      "I Gunvors häfte (A19) står vad man skrev för att hålla den döde borta. Men Ebba ändrade slutet, och det berättar hon för sin syster.",
+      "Häftet säger ”Kom igen i fjol”. Till Sofia skriver Ebba att hon bytte slutet mot ”aldrig”. Lösenordet är KOM IGEN ALDRIG."
+     ]
+    },
+    {
+     "id": "m-november",
+     "rubrik": "Ebbas sista vecka",
+     "steg": [
+      "Läs tråden med Sofia från och med den 14 november. Något har ändrats i tonen.",
+      "Vad ångrar Ebba den 15 november, och vart ringer hon den 16? Mejlen och samtalsloggen hjälper er.",
+      "Lördagen den 14 november satt hon med avsnitt 61 i hörlurarna, och sedan svarade hon inte på flera timmar. Dagen efter avbeställde hon blommorna till Rolands begravning. På måndagen ringde hon polisens tipslinje. Hon är inte rädd längre, för hon är säker på att det är över. Fråga er vad hon måste ha hittat för att vara så säker."
+     ]
+    }
+   ]
+  },
+  {
+   "namn": "Kuvert B",
+   "problem": [
+    {
+     "id": "b-anteckning",
+     "rubrik": "Den låsta anteckningen i mobilen",
+     "steg": [
+      "Texten vid låset handlar om en fågel. En av handlingarna i kuvert B gör det också (B02).",
+      "Där finns ett nummer men inget namn. Serien har ni sett förut, bland föremålen från Kvarnbacken (A08).",
+      "Det är nummer 3 i Skogens fåglar. Skriv LAVSKRIKA."
+     ]
+    },
+    {
+     "id": "b-platser",
+     "rubrik": "De fem platserna",
+     "steg": [
+      "Gör en tabell. En kolumn för varje plats, och en rad var för stolen, speglarna, ljuset, fatet, det hemliga fyndet och läkemedlet. A04, A05, B02, B03 och B04 fyller den.",
+      "En kolumn skiljer sig på nästan varje rad. Polisen säger att han blev störd. Förklarar det vilken ände av sängen stolen stod vid?",
+      "Ni har läst en beskrivning som stämmer med den kolumnen. Den trycktes i oktober (A16). Läs sedan varför Gunvor ringde redaktionen (B05).",
+      "Det är plats 4, Kvarnbacken. Svart tyg, stol vid fotändan, inget fat, inget frimärke, inget sömnmedel. Så stod det i tidningen, med tidningens två fel, och det tidningen inte visste saknas. Den som dukade där hade aldrig sett en riktig plats. Någon annan än Vakaren dödade Roland."
+     ]
+    },
+    {
+     "id": "b-polisen",
+     "rubrik": "Polisens huvudspår",
+     "steg": [
+      "Dela upp skälen i B01 i två högar: det som är bevisat, och det som bara inte har motbevisats än.",
+      "Läs vad den misstänkte själv säger om hur det skulle ha sett ut om han hade gjort det (B06). Jämför med tabellen över platserna.",
+      "Josef tog frimärket ur Almas mun den 9 januari och teg om det. Han ljög om festen därför att han låg berusad i bilen utanför bommen när hans moster dog. Men han hade sett hur en riktig plats ser ut, och han hade inte gjort de fel som gjordes hos Roland. Om han var i byn den kvällen kan bara bommen svara på, och svaret ligger i kuvert C."
+     ]
+    },
+    {
+     "id": "b-tips",
+     "rubrik": "Tipslistan",
+     "steg": [
+      "De flesta tipsen är vad de ser ut att vara. Ett av dem går att spåra med något ni redan har öppnat.",
+      "Jämför klockslagen i B12 med samtalsloggen i mobilen. Mejlen hjälper också.",
+      "Nummer 212 kom måndag 16 november klockan 10.12. Det är Ebba som ringer. Hon säger att han inte kommer att göra det igen. Fundera på vad som måste vara sant för att någon ska kunna lova det."
+     ]
+    },
+    {
+     "id": "b-kod",
+     "rubrik": "Lösenordet till kuvert C",
+     "steg": [
+      "Portalen säger precis vad ni ska räkna och i vilken ordning. Alla fem svaren finns i det ni redan har öppnat.",
+      "Alma och Siv: B03, med bilder. Birger: ambulanssjuksköterskan i B04. Roland: A05. Ebba: A04, med bild.",
+      "På en av platserna fanns inget fat. Det är också ett antal.",
+      "Alma 7, Birger 8, Siv 7, Roland 0, Ebba 8. Skriv 78708."
+     ]
+    }
+   ]
+  },
+  {
+   "namn": "Kuvert C",
+   "problem": [
+    {
+     "id": "c-siffra",
+     "rubrik": "C02: siffran på lappen",
+     "steg": [
+      "Polisen läser den som en adress (C02). Men lappen låg rakt ovanför någon annans säng.",
+      "Någon i byn har en numrerad lista över folk, och den listan är inte ordnad efter gatunummer. Ni har haft den sedan kuvert A.",
+      "Slå upp numret i fackindelningen (A08), och jämför handstilen.",
+      "22 är Norén. Den som skrev lappen räknade Ebbas brev, eftersom det var han som sorterade dem. Lappen är Roland Lundmarks. Byvägen 22, där Gunvor bor, har inget med saken att göra."
+     ]
+    },
+    {
+     "id": "c-bommen",
+     "rubrik": "C03: loggen",
+     "steg": [
+      "Loggen (C03) täcker tre nätter. Ta en i taget och jämför med vad folk har sagt i förhören.",
+      "Vem var på fel sida om bommen när Roland dog? Och när Ebba dog?",
+      "Josef åkte ut 19.58 den 31 oktober och kom in 10.22 nästa dag. Han kan inte ha dödat Roland. Torbjörn åkte ut 16.44 den 21 november och kom in 11.08. Han kan inte ha dödat Ebba. Och den 13 september kom Josef in först 07.12, så han var inte hos Siv."
+     ]
+    },
+    {
+     "id": "c-journal",
+     "rubrik": "C04: klockslagen",
+     "steg": [
+      "Läs C04 som en tidslinje. Var är det längst mellan två säkra uppgifter?",
+      "När larmade rum 6, och när kom det någon?",
+      "Bilarna på gården hade orörd snö på sig, så ingen har kört. Men det behövdes ingen bil. Hur lång tid tar det fram och tillbaka på det andra sättet?",
+      "Efter 22.18 har ingen sett Malin Rönnlund förrän 01.21. Rum 6 larmade 23.38 och fick vänta i en timme och 43 minuter. På den tiden hinner man gå över isen, vara hos Ebba i två timmar och gå tillbaka. Sex tabletter oxazepam saknas också, och det var oxazepam Ebba hade i kroppen (C01)."
+     ]
+    },
+    {
+     "id": "c-isen",
+     "rubrik": "C05: protokollet",
+     "steg": [
+      "Polisen säger att vägen är enda vägen. Vad bygger de det på?",
+      "Ett papper i Bystugan från den 14 november. Vad hände med vädret efter det, och vad säger protokollet (C05)?",
+      "Den 20 november var isen 13 centimeter och bar gående. Lägg linjalen på kartan (A21) från Kantorsgårdens brygga. Vad ligger rakt över?",
+      "Tallgården. Dit är det 7,2 km på vägen men bara 1,0 km över isen, ungefär en kvart till fots. Den som kom till Ebba gick över tjärnen. Rut hörde det två gånger, vid halv elva och framåt ett (C09)."
+     ]
+    },
+    {
+     "id": "c-lucia",
+     "rubrik": "C06 och C07: samma datum",
+     "steg": [
+      "Bläddra i tjänstedagboken (C06) till det datum som tidningen skriver om i A18.",
+      "Han ser en bil komma in ”med ett öga”. Slå upp samma morgon i kommunens papper (C07).",
+      "Vem hade kvitterat ut bilen? Och vem skrev under när kommunen svarade polisen fem dagar senare?",
+      "Malin Rönnlund körde på Linnea Ahl den 12 december 2025 och lämnade henne. Bilens strålkastare var krossad när hon kom till Tallgården 06.31, och det såg Roland. Till polisen skrev hon själv att inga fordon hade skador. Den 30 oktober 2026 bestämde han sig för att säga det till henne vid graven. Hon skulle få till måndag."
+     ]
+    },
+    {
+     "id": "c-tyget",
+     "rubrik": "C08 och C09: jämför",
+     "steg": [
+      "Titta noga på bilden i A05. Vad skiljer det tyget från andra svarta tyger?",
+      "Samma kväll togs en gruppbild i Bystugan (C08). Leta efter fransen och randen.",
+      "Vad fick Rut låna i bilen, och vad fick hon för svar när hon frågade efter det senare (C09)?",
+      "Sjalen är Malins. Hon bär den på bilden klockan 19.10. Rut lade den i bilsätet när hon blev hemkörd. När Malin kom på larmet 23.25 var den borta, och hon sa att den låg kvar i Bystugan. Då hängde den över spegeln hos Roland."
+     ]
+    },
+    {
+     "id": "c-klipp",
+     "rubrik": "C11: klippet",
+     "steg": [
+      "Namnet står inte där, och Gunvor skriver inte heller ut det (C11). Men en ålder står där.",
+      "Vem i utredningen var nio år vintern 1971? Födelseåren finns i personakterna (A22).",
+      "Roland Lundmark, född i januari 1962. Han satt ensam hos sin döda mor i fyra dygn, med lakan för speglarna, ett fönster på glänt och ljus som han höll vid liv. Det är därifrån allt kommer."
+     ]
+    },
+    {
+     "id": "c-natter",
+     "rubrik": "De tre första nätterna",
+     "steg": [
+      "Ta fram listan från A09 igen. Sex personer är avförda. Hur många nycklar fanns det?",
+      "Läs noten under tabellen en gång till, och Hanna Qvists genomgång av vad som låg i ryggsäcken och hemma på Kvarnbacken (C01).",
+      "Vad har alla fem nätterna gemensamt i almanackan? Tänk inte på kyrkan. Tänk på vem som börjar 05.30 på vardagar, och när han får sova ut.",
+      "Roland Lundmark var ensam hemma alla tre nätterna. Ryggsäcken var hans egen: bara hans avtryck, sömnmedel i kaffet, samma ljus som på plats 1–3. Av frimärke nummer 3 fattas fyra. Nätterna ligger alltid före dagar utan post. Roland var Vakaren, och kvällen han dog var han på väg till Ebba."
+     ]
+    }
+   ]
+  },
+  {
+   "namn": "Studion",
+   "problem": [
+    {
+     "id": "s-in",
+     "rubrik": "Inloggningen",
+     "steg": [
+      "Ni behöver ett konto-id och ett lösenord. Id:t står i kuvert C. Lösenordet beskriver Ebba i den låsta anteckningen.",
+      "Id:t är VK-0317 (C12). Lösenordet hörs i ett av avsnitten på VAKEN, det från den 18 oktober.",
+      "Avsnitt 61. Räkna stegen före pausen och efter pausen. Vill ni inte lyssna går de att räkna i vågformen.",
+      "Elva steg fram och sex tillbaka. Skriv 11 och 6."
+     ]
+    },
+    {
+     "id": "s-ett",
+     "rubrik": "Det första materialet",
+     "steg": [
+      "Det finns inget namn i den. Vad finns det i stället?",
+      "Numren går inte att läsa som adresser. På Byvägen 19 bor Josef och på Byvägen 22 bor Gunvor, och ingen av dem har räknat sina brev. Vem räknar andras brev?",
+      "Lägg fackindelningen (A08) bredvid. Den går från den som får flest brev till dem som nästan inte får några.",
+      "18 är Siv, 19 är Alma, 20 är Birger och 22 är Ebba. Boken är Rolands. Han valde dem som ingen skrev till, och den sista anteckningen är från kvällen innan han skulle till Ebba."
+     ]
+    },
+    {
+     "id": "s-tva",
+     "rubrik": "Det andra materialet",
+     "steg": [
+      "Ta fasta på det första Ebba säger när hon öppnar. Hon frågar om vägen dit.",
+      "Hon säger att gästen har mest rätt att få veta. Sedan slår hon upp en särskild sida. Vems?",
+      "Klockan 00.44 viskar gästen något om en tid. Vem i byn måste vara på plats just då?",
+      "Och lyssna på metallen klockan 00.31. Åtta klipp på elva sekunder, i stället för ett i timmen. Så gör den som har läst hur det ska se ut men inte tänker stanna.",
+      "Gästen kom gående över isen, från norra stranden. Nummer nitton är Alma, och gästen är hennes sondotter. Klockan två är det rond på Tallgården. Gästen är Malin Rönnlund. Det var först den här natten hon fick veta vem Roland var."
+     ]
+    }
+   ]
+  },
+  {
+   "namn": "Helheten",
+   "problem": [
+    {
+     "id": "h-start",
+     "rubrik": "Vi har allt men får inte ihop det",
+     "steg": [
+      "Glöm profilen. Ta varje natt för sig och skriv upp tre saker: vem som kunde, vem som visste hur det skulle se ut och vem som hade ett skäl.",
+      "Vissa saker slutar hända efter den 31 oktober. Stegen, boet, tidningen på vinden. Vem försvann då?",
+      "Det går inte ihop så länge ni letar efter en enda person.",
+      "Den som gjorde de tre första är inte den som gjorde de två sista. Den fjärde döde var den som polisen letade efter."
+     ]
+    },
+    {
+     "id": "h-ett",
+     "rubrik": "Åtalets första fråga",
+     "steg": [
+      "Sju hade nyckel. Vilka av dem saknar alibi för alla de tre första nätterna?",
+      "Räkna även den som inte lever längre.",
+      "Fackindelningen, handstilen, ryggsäcken, receptet, frimärkskartan och hältan i dammet pekar åt samma håll.",
+      "Roland Lundmark."
+     ]
+    },
+    {
+     "id": "h-tva",
+     "rubrik": "Åtalets andra fråga",
+     "steg": [
+      "Det gäller 21.10 till 22.40 den 31 oktober. Stryk alla som bevisligen var någon annanstans just då.",
+      "Pontus satt i telefon. Josef var utanför bommen. Gunvor och Katarina räknade pengar tillsammans till 22.45 (B13). Två är kvar.",
+      "Vems tyg hängde över spegeln?",
+      "Malin Rönnlund. Larmet hos Rut kom 23.12. Då var Roland redan död."
+     ]
+    },
+    {
+     "id": "h-tre",
+     "rubrik": "Åtalets tredje fråga",
+     "steg": [
+      "Den som dukade hos Ebba gjorde nästan allt rätt. Var kunde man lära sig det, och vem fick läsa det den kvällen?",
+      "Katarina satt i chatten och Torbjörn var i Storum. Stryk dem. Vem av de andra måste vara tillbaka någonstans klockan två?",
+      "Nummer nitton är Alma. Vem är hennes närmaste?",
+      "Malin Rönnlund. Ebba hade läst boken och skulle till polisen på måndagen. Om det kom fram att Roland var Vakaren skulle alla fråga vem som då hade dödat Roland."
+     ]
+    },
+    {
+     "id": "h-fyra",
+     "rubrik": "Åtalets fjärde fråga",
+     "steg": [
+      "Börja med vad Ebba säger 22.41.",
+      "Bilarna stod under orörd snö. Vägen är 7,2 kilometer. Tiden räcker bara till ett av alternativen.",
+      "Till fots över isen."
+     ]
+    },
+    {
+     "id": "h-fem",
+     "rubrik": "Åtalets femte fråga",
+     "steg": [
+      "Ett av svaren känns självklart när man vet vem Roland var. Visste den som dödade honom det?",
+      "Den som dukade på Kvarnbacken följde tidningen, och den som läste i boken hos Ebba blev överraskad. Skälet måste alltså vara ett annat.",
+      "Vad hade Roland bestämt sig för att säga vid graven den kvällen (C06), och vems grav var det?",
+      "Han visste vem som körde på Linnea Ahl. Han hade sett bilen, och han hade gett Malin till måndag."
+     ]
+    }
+   ]
+  }
+ ]
+}

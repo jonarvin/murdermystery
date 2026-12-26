@@ -1,0 +1,87 @@
+:root{--natt:#090b0f;--yta:#11151d;--linje:#262c38;--text:#cdcac3;--ljus:#f4eadb;--dov:#9ba1ad;--lampa:#f2a650;--vag:#717a8b;color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{background:var(--natt);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--natt);color:var(--text);font:20px/1.62 'Source Serif 4',Georgia,serif;overflow-wrap:break-word}
+main{max-width:660px;margin:0 auto;padding:0 22px 40px}
+h1,h2{font-weight:400;color:var(--ljus);line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(38px,11vw,60px);margin:0 0 14px;letter-spacing:-.012em}
+h2{font-size:27px;margin:64px 0 14px}
+p{margin:0 0 1em;text-wrap:pretty}
+a{color:var(--ljus);text-underline-offset:.2em;text-decoration-color:#6b7280}
+a:hover{text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--ljus);outline-offset:4px;border-radius:2px}
+.dov{color:var(--dov);font-size:18px}
+
+/* Förstasidan */
+.hall{position:relative;height:min(620px,82svh);min-height:460px;overflow:hidden;background:linear-gradient(#090b0f,#0d1119 55%,#10151f 72%,#090b0f)}
+.natt{position:absolute;inset:auto 0 0;width:100%;height:78%;display:block}
+.hall::after{content:"";position:absolute;inset:auto 0 0;height:90px;background:linear-gradient(transparent,var(--natt))}
+.ord{position:relative;max-width:660px;margin:0 auto;padding:clamp(34px,8svh,72px) 22px 0}
+.ord h1{font-size:clamp(76px,25vw,148px);line-height:.86;letter-spacing:-.035em;margin:0 0 18px -.04em;color:#e2ddd2}
+.ord p{font-size:22px;margin:0 0 4px;color:var(--ljus)}
+.ord .klocka{color:var(--dov);font-size:19px;font-variant-numeric:tabular-nums}
+.om{font-size:22px;line-height:1.55;padding-top:10px}
+.lapp{margin:40px 0 0;padding:20px 0 6px;border-block:1px solid var(--linje)}
+.lapp h2{margin:0 0 8px;font-size:22px}
+.lista{list-style:none;margin:0 0 20px;padding:0}
+.lista li{border-top:1px solid var(--linje)}
+.lista a,.lista .kort{display:grid;grid-template-columns:2.1em 1fr;padding:15px 0;line-height:1.35;text-decoration:none}
+.lista i{font-style:normal;color:var(--dov);font-variant-numeric:tabular-nums;grid-row:1/3}
+.lista b{font-weight:400;font-size:23px;color:var(--ljus)}
+.lista span{color:var(--dov);font-size:17.5px;margin-top:3px}
+.lista a b{text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:#6b7280;text-underline-offset:.22em}
+.lista a:hover b{text-decoration-color:var(--ljus)}
+.lista .kort b{font-size:20px;color:var(--text)}
+
+/* Avsnitt */
+.topp{max-width:660px;margin:0 auto;padding:16px 22px 0}
+.topp a{display:inline-flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;font-size:24px;letter-spacing:-.02em}
+.topp svg{width:34px;height:27px;filter:drop-shadow(0 0 7px #f2a65077)}
+.avsnitt{padding-top:34px}
+.meta{color:var(--dov);font-size:17.5px;margin:0 0 10px;display:flex;flex-wrap:wrap;gap:0 18px}
+.gast{color:var(--dov);margin:0 0 18px}
+.ingress{font-size:22px;line-height:1.5;color:var(--ljus)}
+.utskrift p{margin:0 0 .72em}
+.utskrift b{font-weight:400;color:var(--dov);font-size:.86em;margin-right:.35em}
+.utskrift .e{color:var(--ljus)}
+.utskrift .g{color:#b9bfca;padding-left:1.1em}
+.utskrift .r{color:var(--dov);font-size:18px;margin:1.1em 0 1.3em}
+.efter{margin-top:34px;padding-top:18px;border-top:1px solid var(--linje);color:var(--dov);font-size:18.5px}
+.vidare{margin-top:48px;border-top:1px solid var(--linje)}
+.vidare a{display:block;padding:14px 0;border-bottom:1px solid var(--linje);text-decoration:none;font-size:22px;line-height:1.3}
+.vidare small{display:block;color:var(--dov);font-size:16px}
+.vidare a:hover{text-decoration:underline}
+.fot{max-width:660px;margin:30px auto 0;padding:18px 22px 34px;border-top:1px solid var(--linje);color:var(--dov);font-size:16.5px}
+.fot p{margin:0 0 2px}
+
+/* Spelaren */
+.ljud{margin:34px 0 0;padding:0}
+.ljud figcaption{color:var(--dov);font-size:17.5px;line-height:1.45;margin-top:12px}
+.sp{display:grid;grid-template-columns:auto 1fr;gap:14px 18px;align-items:center}
+.knapp{width:68px;height:68px;border:0;border-radius:50%;background:var(--lampa);color:#1a0f02;cursor:pointer;display:grid;place-items:center;box-shadow:0 0 44px 4px #f2a65038;transition:box-shadow .4s}
+.knapp:hover{box-shadow:0 0 54px 10px #f2a65055}.knapp:disabled{opacity:.4;box-shadow:none}
+.knapp svg{width:34px;height:34px;fill:currentColor}
+.knapp .st,.pa .knapp .ga{display:none}.pa .knapp .st{display:block}
+.pa .knapp{box-shadow:0 0 70px 16px #f2a65066}
+.tid{margin:0;color:var(--dov);font-size:18px;font-variant-numeric:tabular-nums}.tid span{color:var(--ljus);font-size:26px;margin-right:.15em}
+.vag{grid-column:1/-1;display:grid;gap:12px;touch-action:manipulation}
+.rad canvas{display:block;width:100%;height:92px;cursor:pointer}
+.rad small{display:block;color:var(--dov);font-size:15px;line-height:1.2;font-variant-numeric:tabular-nums}
+.info{grid-column:1/-1;margin:0;color:var(--dov);font-size:17px}
+
+/* Inloggning */
+.dorr{max-width:460px;padding-top:9svh}
+.dorr .topp{padding:0}
+.falt{margin:0 0 20px}
+.falt label{display:block;font-size:19px;color:var(--ljus);margin-bottom:6px}
+.falt input{width:100%;height:56px;padding:0 14px;font:22px 'Source Serif 4',Georgia,serif;color:var(--ljus);background:var(--yta);border:1px solid #6b7280;border-radius:4px}
+.falt input:focus{outline:2px solid var(--lampa);outline-offset:0;border-color:transparent}
+.falt small{display:block;margin-top:7px;color:var(--dov);font-size:18px}
+.oppna,.mer{min-height:56px;padding:10px 26px;border:0;border-radius:28px;background:var(--lampa);color:#1a0f02;font:20px/1.2 'Source Serif 4',Georgia,serif;cursor:pointer}
+.oppna:disabled{opacity:.55;cursor:progress}
+.svar{min-height:3.3em;margin:16px 0 0;color:var(--ljus);font-size:19px}
+.ut{background:none;border:0;color:var(--dov);font:17.5px 'Source Serif 4',Georgia,serif;text-decoration:underline;text-underline-offset:.2em;padding:12px 0;cursor:pointer}
+.slackt .topp svg path:last-child{fill:#39404d}.slackt .topp svg{filter:none}
+@media(min-width:640px){.rad canvas{height:120px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
