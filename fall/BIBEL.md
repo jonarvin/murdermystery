@@ -59,7 +59,7 @@ Dörren mellan 22 och 23 låst av Norrby 23.30. Bistron stängde 23.30, personal
 | 5 | obokad | mörkt |
 | 6 | Dario Levin | tänt, tom; väska på sängen |
 | 7 | obokad | mörkt |
-| 8 | Helena Roos | tänt, två personer: en sitter, en står; på bordet något lågt med två spetsar (tax) |
+| 8 | Helena Roos | tänt, två personer: en sitter, en står; på bordet något lågt med två spetsar (spets) |
 | 9 | obokad | mörkt |
 | 10 | linneförråd | mörkt |
 
@@ -75,7 +75,7 @@ Dörren mellan 22 och 23 låst av Norrby 23.30. Bistron stängde 23.30, personal
 | leif | **Leif Anker** | 1958-05-08 | 67 | cellist, grundade kvartetten 1994 | 2 | mjuk, självironisk, omtyckt | vitt yvigt hår, vitt skägg, manchesterkavaj, snälla påsiga ögon |
 | margareta | **Margareta Stjerne** | 1953-09-12 | 72 | ordförande i Stjerneska stiftelsen, äger fiolen | 1 | vass, rolig, van att bli lydd | silvergrå page, stora glasögon, halsduk i vinrött |
 | emil | **Emil Norrby** | 1999-08-02 | 26 | sovvagnsvärd | tjänstekupé | artig, stressad, dålig på att ljuga | rufsigt brunt hår, uniformsväst, sned slips |
-Offrets dotter: **Linn Wessling**, 36. Lokförare tåg 94: **Ragnhild Dahl**, 57. Lokförare 7413: **Pelle Strömbäck**, 44. Trafikledare: **Ann-Mari Kvist**. Snöröjare: **Gunnar Falck**. Taxen heter **Puck**.
+Offrets dotter: **Linn Wessling**, 36. Lokförare tåg 94: **Ragnhild Dahl**, 57. Lokförare 7413: **Pelle Strömbäck**, 44. Trafikledare: **Ann-Mari Kvist**. Snöröjare: **Gunnar Falck**. Hunden, en liten spets, heter **Puck**.
 **Kvartetten:** Ankerkvartetten (Helena Roos sedan 2009, Dario Levin sedan 2015, Nadja Öberg sedan 2023, Leif Anker sedan starten 1994). På väg till **Fjällfesten i Kaltvattnet**, konsert lördag 14 februari kl. 18. Styrelsemöte med värdering av fiolen lördag kl. 13.
 
 ### Fiolen
@@ -87,7 +87,7 @@ Offrets dotter: **Linn Wessling**, 36. Lokförare tåg 94: **Ragnhild Dahl**, 57
 - **Helena**: fokal dystoni i vänster hand, ska sluta efter lördagens konsert. Berättade det för Leif i natt. Ljög om att hon sov ensam. Tyckte i flera år att fiolen "blivit främmande" och trodde att det var handen.
 - **Dario**: tågnörd. Åkte i **lokets förarhytt** från Vindskaret till drivan. Gick längs tåget utvändigt 01.31, i loket 01.35. Tillbaka 02.10. Säger att han sov. Hans egen fiol, köpt för lån 1,2 miljoner på Wesslings intyg, nedvärderades i höstas till 90 000.
 - **Nadja**: hennes fars altfiol dömdes ut av Wessling 2011; fadern gick i konkurs. Hon hade inte berättat det för de andra. Växte upp i Kaltvattnet, samma gata som Emil.
-- **Leif**: smugglade med taxen Puck i cellofodralet (djur är förbjudna i sovvagnen). Den stora hemligheten: allt ovan.
+- **Leif**: smugglade med hunden Puck i cellofodralet (djur är förbjudna i sovvagnen). Den stora hemligheten: allt ovan.
 - **Margareta**: stiftelsen är nästan pank och tänker sälja fiolen. Höftopererad 22 januari, går på två kryckor.
 - **Emil**: tog 500 kronor för att tiga om hunden och satt i hytt 8 med den i stället för i tjänstekupén 01.42–01.56.
 
@@ -159,7 +159,7 @@ Kamerarutor 420x360: ruta-1 … ruta-10. Korniga, nattliga, snö i luften, tidko
 - Fiolerna byttes på Wienresan 9–12 september 2017 (D05, epilogen).
 
 ## Ändrat efter blindtest 4
-- Kvällen den 13:e: 23.00 Margareta går till toaletten utan kryckor (Emil ser det). 23.30 Emil ser Arvid läsa. 23.35 Arvid och Helena talas vid utanför hytt 8: hon ska inte oroa sig för värderingen. 23.40 Arvid och Leif. 23.45 Arvid ger Dario tidtabellen. 23.52 anteckningen.
+- Kvällen den 13:e: 22.30 Margareta går till toaletten utan kryckor (Emil ser det). 23.30 Emil ser Arvid läsa. 23.35 Arvid och Helena talas vid utanför hytt 8: hon ska inte oroa sig för värderingen. 23.40 Arvid och Leif. 23.45 Arvid ger Dario tidtabellen. 23.52 anteckningen.
 - Nadja hör någon gå förbi igen en stund efter toaletten: det är Emil 01.56. Ser ut att peka på någon längre bort (Helena, Dario).
 - Falck såg Helena och Emil i hytt 8 01.50 (med hunden i knät). Därmed har alla utom Leif oberoende alibi för knivkastet.
 - "Räven": Emil rastade Puck efter stoppet. Köttbullarna: Leif bad Helena köpa en portion till Puck.
