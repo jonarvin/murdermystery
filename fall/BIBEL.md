@@ -37,6 +37,7 @@ Bruksort i Småland, 380 invånare, bruket grundat **1876**, 150 år. Bäcken **
 - **Kristallsalen**: gamla packhuset, utställning, **40 m** över gården från hyttan. En enda dörr, mot gården. Fyra hyllor (A–D) med sex föremål var, **Uranskåpet** (litet låst vitrinskåp) och en podium mitt på golvet. Belysningen är automatisk.
 - **Kontoret**: övervåningen i flygeln, **90 m** norr om hyttan.
 - **Värdshuset Skärvan**: **120 m** väster om hyttan. Kök, matsal.
+- **Terrassen**: värdshusets östra gavel, ca 90 m från hyttan, vid gångvägen mellan hyttan och grinden.
 - **Bryggan** vid Glimmesjön: **200 m** söder om hyttan.
 - **Kyrkparkeringen** med laddstolpar: **450 m** från hyttan, utanför grinden, 5–6 minuters gång.
 - **Bruksgatan 2–24**: tolv arbetarbostäder från 1948 på andra sidan bäcken, 250 m österut. Lekplats med gungor och sandlåda. Ägs av Byabolaget sedan 2023. Mona bor i nr 4, Evert i nr 10 (husen har bara jämna nummer). Nour hyr ett rum hos Evert.
@@ -69,7 +70,7 @@ Alla som arbetat på bruket eller vuxit upp i byn vet hur inläggningsluckan fun
 ## Sann tidslinje lördag 15 augusti 2026
 | Tid | Händelse |
 |---|---|
-| 18.00 | Hyttkameran (webbkamera för jubileet) startas, en bild var femtonde minut |
+| 18.10 | Hyttkameran (webbkamera för jubileet) startas, en bild var femtonde minut |
 | 19.05 | Ingegerd tar gruppfoto utanför hyttan: alla sju i helfigur med skor, Mona i **blårandigt förkläde** |
 | 19.15 | Hyttsill vid långbordet i hyttan |
 | 20.50 | Bryggan: Ingegerd säger till Filip att försäljningen inte blir av |
@@ -117,7 +118,7 @@ Alla som arbetat på bruket eller vuxit upp i byn vet hur inläggningsluckan fun
 | Stellan | i hyttan | "I bilen. Jag ringde några samtal." Vill inte säga varför han satt där | vid laddstolpen, 450 m bort | laddlogg 22.08 och 22.17, grinden ut 21.59, in 22.24 |
 | Evert | i hyttan, blåste | vid ugnen med nummer fyra, "Mona" | vid ugnen med Ove | Hyttkameran 22.10 |
 | Nour | i hyttan | "I kylrummet. Ensam." | sant | panelens logg, en tryckning varje minut 22.07–22.13, användare NH |
-| Ove | på bryggan, ensam | "Jag har sagt när jag blåste. Ni har skrivit upp något annat." | vid ugnen med Evert | Hyttkameran 22.10 (gröna stövlar), klart gästglas, lappen med siffran 4 |
+| Ove | på bryggan, ensam | "Jag har sagt när jag blåste. Ni har skrivit upp något annat." | vid ugnen med Evert | Hyttkameran 22.10 (gröna stövlar), klart gästglas |
 | **Mona** | i hyttan, serverade ostkaka | "Enligt listan stod du vid ugnen då." – "Ja, det gjorde jag väl. Jag tittade inte på klockan." | **i Kristallsalen** | blått gästglas, Hyttkameran 22.25 (vita träskor), Tilde |
 
 ## Faser och nödvändiga slutsatser (speglas i fall.json)
