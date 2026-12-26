@@ -13,15 +13,24 @@ $('regler').innerHTML = F.regler.map(([b, t]) => `<li><b>${esc(b)}</b> ${esc(t)}
 // Kuvert och beslag. Öppna kuvert läses direkt, låsta öppnas med kod.
 const TEL = '<svg class="phone" viewBox="0 0 90 60" aria-hidden="true"><rect x="28" y="2" width="33" height="58" rx="5" fill="#14181d"/><rect x="31" y="7" width="27" height="46" fill="#2c3d4c"/><path d="M39 14h11M41 19h7" stroke="#cfdbe4" stroke-width="2"/><g fill="#cfdbe4"><circle cx="38" cy="32" r="1.6"/><circle cx="44.5" cy="32" r="1.6"/><circle cx="51" cy="32" r="1.6"/><circle cx="38" cy="39" r="1.6"/><circle cx="44.5" cy="39" r="1.6"/><circle cx="51" cy="39" r="1.6"/></g></svg>';
 const kuvertHtml = k => `<article class="env${k.last ? ' locked' : ''}" id="env-${k.id}"><div class="flap" aria-hidden="true"></div><h3>${esc(k.namn)}</h3>
+  ${k.last && k.efter ? `<div id="innan-${k.id}" hidden><p>${esc(k.textInnan || 'Öppnas senare.')}</p><div class="act"><button class="btn alt" data-visa="${k.id}">Vi har redan kommit dit</button></div></div>` : ''}
   ${k.last ? `<div id="last-${k.id}"><p>${esc(k.text)}</p><form class="code"><label for="kod-${k.id}">Kod</label><input id="kod-${k.id}" ${k.siffror ? 'inputmode="numeric"' : 'autocapitalize="characters"'} autocomplete="off" maxlength="40"><button class="btn">Bryt förseglingen</button></form><p class="msg" id="msg-${k.id}" role="status"></p></div>` : ''}
   <div id="oppen-${k.id}"${k.last ? ' hidden' : ''}><p>${esc(k.last ? k.textOppen || '' : k.text)}</p><p class="count" id="count-${k.id}">${k.last ? '' : 'Hämtar handlingarna …'}</p>
   <div class="act"><button class="btn" data-open="${k.id}"${k.last ? '' : ' disabled'}>Läs handlingarna</button>${k.last ? '' : `<a class="btn alt" href="pdf/${k.id}.pdf" download>Ladda ner PDF</a>`}</div></div></article>`;
 const mobilHtml = F.mobil ? `<article class="bag"><div class="zip" aria-hidden="true"></div><h3>${esc(F.mobil.rubrik)}</h3><p>${esc(F.mobil.text)}</p>${TEL}<div class="act"><a class="btn" href="mobil/index.html">Ta fram mobilen</a></div></article>` : '';
 $('items').innerHTML = F.kuvert.map((k, i) => kuvertHtml(k) + (i ? '' : mobilHtml)).join('');
 
+// Ett kuvert med "efter" visar sin fråga först när det föregående är öppnat, så att frågan inte avslöjar något i förväg.
+function innan() {
+  for (const k of F.kuvert) { if (!k.last || !k.efter || env[k.id]) continue;
+    const klar = get('visa-' + k.id) || get(k.efter === 'mobil' ? 'mobil' : 'kuvert-' + k.efter); $('innan-' + k.id).hidden = !!klar; $('last-' + k.id).hidden = !klar; }
+}
+document.querySelectorAll('[data-visa]').forEach(b => b.onclick = () => { set('visa-' + b.dataset.visa, '1'); innan(); $('kod-' + b.dataset.visa).focus(); });
+innan(); addEventListener('pageshow', innan); addEventListener('storage', innan);
+
 async function oppna(k, code) {
   await load(`data/kuvert-${k.id}.js`).catch(() => { throw new Error('Kuvertet kunde inte hämtas. Kontrollera uppkopplingen och försök igen.'); });
-  if (k.last) { const s = await unlock('kuvert-' + k.id, code); if (!s) return false; env[k.id] = JSON.parse(s); $('last-' + k.id).hidden = true; $('oppen-' + k.id).hidden = false; $('env-' + k.id).classList.remove('locked'); }
+  if (k.last) { const s = await unlock('kuvert-' + k.id, code); if (!s) return false; env[k.id] = JSON.parse(s); if (k.efter) $('innan-' + k.id).hidden = true; $('last-' + k.id).hidden = true; $('oppen-' + k.id).hidden = false; $('env-' + k.id).classList.remove('locked'); }
   else { env[k.id] = window.KUVERT[k.id]; document.querySelector(`[data-open=${k.id}]`).disabled = false; }
   $('count-' + k.id).textContent = count(env[k.id].docs.length); return true;
 }
@@ -32,7 +41,7 @@ for (const k of F.kuvert) {
     e.preventDefault(); const f = $('kod-' + k.id), m = $('msg-' + k.id), c = normCode(f.value);
     if (!c) { m.textContent = 'Skriv in koden först.'; return; }
     m.textContent = 'Provar koden …';
-    try { if (await oppna(k, c)) { set(nyckel, c); m.textContent = ''; document.querySelector(`[data-open=${k.id}]`).focus(); } else { m.textContent = 'Fel kod. Förseglingen håller.'; f.select(); } }
+    try { if (await oppna(k, c)) { set(nyckel, c); innan(); m.textContent = ''; document.querySelector(`[data-open=${k.id}]`).focus(); } else { m.textContent = 'Fel kod. Förseglingen håller.'; f.select(); } }
     catch (err) { m.textContent = err.message; }
   };
   if (get(nyckel)) oppna(k, get(nyckel)).then(() => fromHash(), () => {});
