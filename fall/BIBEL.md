@@ -16,7 +16,7 @@ Två spelare, var sin telefon, var sin mapp. **Granskare 1 = Spåret** (kuvert A
 2. Polisen ljuger aldrig om fakta, men drar fel slutsatser. Avvikelser redovisas torrt och bortförklaras. Inget framhävs med kursiv, fetstil eller marginalanteckning.
 3. Ingen text före epilogen kommenterar på vilken sida Leif Ankers hytt ligger i förhållande till kapellet, eller att det skaver. Kapellet nämns bara i D02, D04 och E03 (samt ledtrådar, epilog, guide). Aldrig i A, B, mobilen eller C.
 4. Att beställaren är en gammal vän, man, musiker eller medlem av kvartetten får inte stå i mobilen eller C. Arvid skriver "beställaren" eller "personen".
-5. Hunden nämns inte före E. Spår av den finns: gnyende ljud, korta strån på en filt, "Puck är hos grannen", två portioner köttbullar, något med öron i en kamerabild.
+5. Hunden nämns inte före E. Spår av den finns: gnyende ljud, tallriken med vatten, två portioner köttbullar (Roos betalade), filten i cellofodralet, något med öron i en kamerabild. Att hunden är Ankers får inte gå att ana före E.
 6. Märkets nummer **118** står bara i C. Veckonumren står bara i C.
 7. Ingen blodighet. Kroppen visas aldrig.
 8. Ton: knapp, konkret, torr humor. Inga klyschor.
@@ -39,7 +39,7 @@ Nordbanan (fiktiv). Kilometer räknas från **Hamnsund**. Tåg 94 går i stigand
 I Vindskaret ligger **spår 1 till vänster** (genomfart), **spår 2 till höger** (tåg 94 stod där). Godståg **7413** kom från Kaltvattnet kl. **01.34**, gick på spår 1 i 30 km/h, hade passerat **01.36**. Alltså såg det tåg 94:s **vänstra** sida.
 Ingen mobiltäckning km 290–319. Ingen kom till eller lämnade tåget före polisen 07.40.
 
-**Registrering (A05):** 01.28 298,0 stopp · 01.38 298,0 avgång · 01.40 299,2 · 01.42 301,5 · 01.44 303,8 · **01.46 306,1** · 01.48 308,2 · **01.50 309,4** · 01.52 310,9 · 01.54 313,1 · 01.56 315,2 · 01.58 317,2 · 02.00 318,2 stopp. Nedsättning 40 km/h km 309,0–309,8 (i A sägs bara "tillfällig nedsättning").
+**Registrering (A05):** 01.28 298,0 stopp · 01.38 298,0 avgång · 01.40 299,2 · 01.42 301,5 · 01.44 303,8 · **01.46 306,1** · 01.48 308,2 · **01.50 309,4** · 01.52 310,9 · 01.54 313,1 · 01.56 315,2 · 01.58 317,2 · 02.00 318,2 stopp. Nedsättning 40 km/h km 309,0–309,8 (nämns först i D).
 
 **Landmärken (bara D):** km 303,5 V fjällstugan Rasta, mörk · **km 306,1 H Öde kapell**, normalt mörkt; **upplyst 13–15 februari** på grund av bisättning · **km 309,3 V serviceplan**, snöröjningsfordon S 14 stod där 01.15–02.20 med roterande gult varningsljus · km 312,0 H fors under bro · Svarttunneln.
 
@@ -108,7 +108,7 @@ Offrets dotter: **Linn Wessling**, 36. Lokförare tåg 94: **Ragnhild Dahl**, 57
 ## Faser och nödvändiga slutsatser
 | Fas | Nödvändig slutsats | Ledtrådar | Ser värst ut nu |
 |---|---|---|---|
-| a + b | Vagnen är vänd. Rutorna är 10→1: Arvid levde 01.35, två satt hos Helena, Dario var borta. Kniven kom från korridoren. Nadjas steg stämmer | A03 lokbyte, A04 säckstation, A08 vagnarnas ordning, A09 ljus i obokade hytter och rund lampa / B02 ordning vid avgång, B04 förstoringslampan, B06 baklänges + läslampa, B08 stegen | Helena, Dario |
+| a + b | Vagnen är vänd. Rutorna är 10→1: Arvid levde 01.35, två satt hos Helena, Dario var borta. Kniven kom från korridoren. Nadjas steg stämmer | A03 lokbyte, A04 säckstation, A08 vagnarnas ordning, A09 ljus i obokade hytter och rund lampa / B02 ordning vid avgång, B04 förstoringslampan, B06 åksjuk efter Älvkroken + läslampa, B08 stegen | Helena, Dario |
 | mobil | Fiolen är en kopia som Arvid själv byggt. "Efter mötet" = tågmötet 01.36, inte kvartettens möte | låst anteckning, sms till Linn; A06 | Helena, Margareta |
 | c | Beställaren hade originalet v. 10–13 2017 och var med före 2017 (inte Nadja, inte Emil) | C01, C02, C03 | Helena, Dario |
 | d | Kapellet låg till höger = korridorsidan, tänt just den natten. Gult ljus till vänster 01.50 friar Nadja och Margareta. Dario satt i loket | D02, D03, D04 | Helena, Emil, Leif |
@@ -123,7 +123,7 @@ Offrets dotter: **Linn Wessling**, 36. Lokförare tåg 94: **Ragnhild Dahl**, 57
 6. **Åtalet.**
 
 ## Tidiga läckor
-Leif i fas a–b: vänskap med Arvid, cellofodralet, varm röst, mörk hytt. Balans: alla fyra andra har starkare motiv och två av dem är avslöjade med lögner. Stegen gick mot ände A, men där ligger också toaletten med blodspår, så vem som helst kan ha gått dit. I mobilen har alla fem en tråd där Arvid vill prata. Kopian beställdes 2017, då fanns fyra av dem med.
+Leif i fas a–b: vänskap med Arvid, cellofodralet, varm röst, mörk hytt. (Efter blindtest 1: hunden kopplades bort från honom, stegen går till toaletten.) Balans: alla fyra andra har starkare motiv och två av dem är avslöjade med lögner. Stegen gick mot ände A, men där ligger också toaletten med blodspår, så vem som helst kan ha gått dit. I mobilen har alla fem en tråd där Arvid vill prata. Kopian beställdes 2017, då fanns fyra av dem med.
 
 ## Åtalet
 1. (person) Vem dödade Arvid Wessling? **Leif Anker**
