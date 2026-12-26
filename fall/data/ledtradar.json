@@ -31,7 +31,7 @@
       "Läs polisens regel innan ni läser tabellen (A09). Vad räcker för att bli avförd?",
       "Regeln förutsätter att han sitter kvar till gryningen. Har ni skäl att tro det om alla fem nätterna?",
       "Dela tabellen i två. För de tre första nätterna är regeln rimlig. Skriv upp vilka som är avförda där, och spara listan till kuvert C.",
-      "Alla sex är avförda för minst en av de tre första nätterna, och där håller det. För natt 4 säger tabellen ingenting, eftersom alla alibin gäller tid efter att det började snöa. Börja om med natt 4 från början."
+      "Alla sex är avförda för minst en av de tre första nätterna, om uppgifterna håller. Två av dem ska höras om. För natt 4 säger tabellen ingenting, eftersom alla alibin gäller tid efter att det började snöa. Börja om med natt 4 från början."
      ]
     },
     {
@@ -83,8 +83,8 @@
      "rubrik": "Ebbas sista vecka",
      "steg": [
       "Läs tråden med Sofia från och med den 14 november. Något har ändrats i tonen.",
-      "Vad ångrar Ebba den 15 november, och vart ringer hon den 16? Mejlen och samtalsloggen hjälper er.",
-      "Lördagen den 14 november satt hon med avsnitt 61 i hörlurarna, och sedan svarade hon inte på flera timmar. Dagen efter avbeställde hon blommorna till Rolands begravning. På måndagen ringde hon polisens tipslinje. Hon är inte rädd längre, för hon är säker på att det är över. Fråga er vad hon måste ha hittat för att vara så säker."
+      "Vad skriver Ebba till sin syster den 15 november, och vart ringer hon den 16? Mejlen och samtalsloggen hjälper er.",
+      "Lördagen den 14 november satt hon med avsnitt 61 i hörlurarna, och sedan svarade hon inte på flera timmar. På måndagen ringde hon polisens tipslinje. Hon är inte rädd längre, för hon är säker på att det är över. Fråga er vad hon måste ha hittat för att vara så säker."
      ]
     }
    ]
@@ -97,7 +97,7 @@
      "rubrik": "Den låsta anteckningen i mobilen",
      "steg": [
       "Texten vid låset handlar om en fågel. En av handlingarna i kuvert B gör det också (B02).",
-      "Där finns ett nummer men inget namn. Serien har ni sett förut, bland föremålen från Kvarnbacken (A08).",
+      "Där finns ett nummer men inget namn. Namnen på fåglarna står på ett annat blad i samma kuvert (B14).",
       "Det är nummer 3 i Skogens fåglar. Skriv LAVSKRIKA."
      ]
     },
@@ -126,7 +126,7 @@
      "steg": [
       "De flesta tipsen är vad de ser ut att vara. Ett av dem går att spåra med något ni redan har öppnat.",
       "Jämför klockslagen i B12 med samtalsloggen i mobilen. Mejlen hjälper också.",
-      "Nummer 212 kom måndag 16 november klockan 10.12. Det är Ebba som ringer. Hon säger att han inte kommer att göra det igen. Fundera på vad som måste vara sant för att någon ska kunna lova det."
+      "Nummer 212 kom måndag 16 november klockan 10.12. Det är Ebba som ringer. Hon säger att polisen kan sluta leta och inte behöver skynda sig. Fundera på vad som måste vara sant för att någon ska kunna säga så om en seriemördare."
      ]
     },
     {
@@ -217,7 +217,7 @@
      "rubrik": "De tre första nätterna",
      "steg": [
       "Ta fram listan från A09 igen. Sex personer är avförda. Hur många nycklar fanns det?",
-      "Läs noten under tabellen en gång till, och Hanna Qvists genomgång av vad som låg i ryggsäcken och hemma på Kvarnbacken (C01).",
+      "Den sjunde fick aldrig någon rad i tabellen. Läs Didriks kommentar i C03, och Hanna Qvists genomgång av vad som låg i ryggsäcken och hemma på Kvarnbacken (C01).",
       "Vad har alla fem nätterna gemensamt i almanackan? Tänk inte på kyrkan. Tänk på vem som börjar 05.30 på vardagar, och när han får sova ut.",
       "Roland Lundmark var ensam hemma alla tre nätterna. Ryggsäcken var hans egen: bara hans avtryck, sömnmedel i kaffet, samma ljus som på plats 1–3. Av frimärke nummer 3 fattas fyra. Nätterna ligger alltid före dagar utan post. Roland var Vakaren, och kvällen han dog var han på väg till Ebba."
      ]
@@ -243,7 +243,7 @@
      "steg": [
       "Det finns inget namn i den. Vad finns det i stället?",
       "Numren går inte att läsa som adresser. På Byvägen 19 bor Josef och på Byvägen 22 bor Gunvor, och ingen av dem har räknat sina brev. Vem räknar andras brev?",
-      "Lägg fackindelningen (A08) bredvid. Den går från den som får flest brev till dem som nästan inte får några.",
+      "Lägg fackindelningen (A08) bredvid. Tjänstedagboken (C06) säger hur den är ordnad: flest brev överst.",
       "18 är Siv, 19 är Alma, 20 är Birger och 22 är Ebba. Boken är Rolands. Han valde dem som ingen skrev till, och den sista anteckningen är från kvällen innan han skulle till Ebba."
      ]
     },
@@ -279,7 +279,7 @@
      "steg": [
       "Sju hade nyckel. Vilka av dem saknar alibi för alla de tre första nätterna?",
       "Räkna även den som inte lever längre.",
-      "Fackindelningen, handstilen, ryggsäcken, receptet, frimärkskartan och hältan i dammet pekar åt samma håll.",
+      "Fackindelningen, handstilen, ryggsäcken, receptet, frimärkskartan och stegen i dammet pekar åt samma håll.",
       "Roland Lundmark."
      ]
     },

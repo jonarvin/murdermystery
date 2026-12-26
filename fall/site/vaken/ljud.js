@@ -137,9 +137,9 @@ function verkstad(c, p) {
       const v2 = vandring(Math.ceil(d / 1.7)); s = kast('vit'); fi = filter('bandpass', 620, 22); e = gain(0); linje(fi.frequency, t, d, y => 430 + 390 * v2(y), 256); linje(e.gain, t, d, y => g * .3 * kant(y) * Math.pow(v2(y), 3), 256); kedja(s, fi, e, u); s.start(t, R() * 5); s.stop(t + d);
       s = kast('brun'); e = gain(0); linje(e.gain, t, d, y => g * .16 * kant(y) * (.4 + v1(y)), 256); kedja(s, filter('lowpass', 150), e, u); s.start(t, R() * 5); s.stop(t + d);
     },
-    // Vatten som faller. s: när det stängs av, m: hur lång tid det tar
-    fors(t, { g = 1, d = p.l - t, s = 0, m = 3 }) {
-      const slut = y => { const q = y * d; let k = Math.min(1, q / 1.2, (d - q) / .8); if (s) k *= q < s ? 1 : q < s + m ? Math.pow(1 - (q - s) / m, 2.2) : 0; return Math.max(0, k); };
+    // Vatten som faller. s: när det stängs av, m: hur lång tid det tar, in: hur länge det växer fram
+    fors(t, { g = 1, d = p.l - t, s = 0, m = 3, in: fram = 1.2 }) {
+      const slut = y => { const q = y * d; let k = Math.min(1, q / fram, (d - q) / .8); if (s) k *= q < s ? 1 : q < s + m ? Math.pow(1 - (q - s) / m, 2.2) : 0; return Math.max(0, k); };
       for (const [k, f, q, v, fart] of [['brun', 210, .5, .42, 1.2], ['rosa', 520, .7, .5, 5], ['rosa', 1150, .9, .4, 8], ['vit', 2300, .8, .07, 11], ['vit', 4300, .7, .028, 13]]) { const n = kast(k), e = gain(0), w = vandring(Math.ceil(d * fart)), fi = filter('bandpass', f, q); linje(e.gain, t, d, y => g * v * slut(y) * (.55 + .45 * w(y)), Math.ceil(d * fart * 5)); kedja(n, fi, e, plats(mellan(-.4, .4), ut)); n.start(t, R() * 5); n.stop(t + d); }
       if (s) for (let q = s + m * .7, i = 0; q < d - .6; q += mellan(.35, .7) + i++ * .13) { const f = mellan(620, 1300); slag(t + q, [[f, .5, .07], [f * 1.9, .15, .04]], g * .1 * Math.max(.25, 1 - i * .09), plats(mellan(-.3, .3)), -.3); }
     },
