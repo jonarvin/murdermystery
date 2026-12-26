@@ -1,0 +1,24 @@
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:#3b1418;color:#1c1718;font:18px/1.6 'Source Serif 4',serif;min-height:100vh}
+main,#slut{max-width:760px;margin:0 auto;background:#fdfcf9;padding:52px 60px 56px;border-top:10px solid #b08a3e}
+#slut{max-width:860px;outline:0}
+.hem{max-width:760px;margin:0 auto;padding:16px 0}.hem a,.hem button{color:#f0dcae;background:none;border:0;font:inherit;text-decoration:underline;cursor:pointer;padding:8px 0}
+.mal{font:15px 'Courier Prime',monospace;margin:0 0 6px;color:#5e5254}
+h1{font:700 clamp(36px,7vw,54px)/1.08 'Source Serif 4',serif;letter-spacing:-.02em;margin:0 0 24px;color:#5a151c;text-wrap:balance}
+main p{max-width:34em}
+fieldset{border:0;padding:0;margin:0 0 34px;min-width:0}legend,.fr label{font-weight:700;font-size:21px;line-height:1.35;padding:0;margin-bottom:12px;display:block}
+legend span,.fr label span{color:#8c1f29;margin-right:4px}
+.val{display:grid;grid-template-columns:1fr 1fr;border:1px solid #1c1718}
+.val label{position:relative;cursor:pointer;border:1px solid #1c171833;margin:-.5px}
+.val input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.val span{display:block;padding:14px 16px}.val label:hover span{background:#f3ead6}.val input:checked+span{background:#5a151c;color:#fff;font-weight:700}
+.val input:focus-visible+span{outline:3px solid #b08a3e;outline-offset:-3px}
+.fr{margin-bottom:34px}
+.fr input{font:24px 'Courier Prime',monospace;border:0;border-bottom:2px solid #1c1718;background:#f6f1e4;padding:10px 12px;width:100%;max-width:360px;border-radius:0}
+main button{font:700 18px 'Source Serif 4',serif;background:#5a151c;color:#fff;border:0;min-height:52px;padding:0 30px;cursor:pointer}main button:hover{background:#7b2029}main button:disabled{opacity:.6}
+:focus-visible{outline:3px solid #b08a3e;outline-offset:3px}
+.res{font-size:22px;line-height:1.35;font-weight:700;color:#8c1f29;min-height:1.4em;margin:22px 0 0}.antal{font-size:15px;color:#5e5254;margin:6px 0 0}
+.fin{text-align:center;color:#cbb7a6;font-size:14px;padding:12px 0 24px;margin:0}
+@media(max-width:800px){.hem{padding:10px 20px}}
+@media(max-width:640px){main,#slut{padding:32px 20px 40px}}
+@media(max-width:420px){.val{grid-template-columns:1fr}}
