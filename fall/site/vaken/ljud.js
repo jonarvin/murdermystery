@@ -107,7 +107,7 @@ function verkstad(c, p) {
       knarr(t + .22, .75, g * .09, u, { a: 22, b: 46, ton: .8 });
       if (stang) { const s = t + 1.75; yta(s - .4, .4, g * .1, 'lowpass', 420, .6, u, 14, y => y * y);
         slag(s, [[52, .9, .3], [77, .9, .24], [118, .8, .17], [189, .7, .12], [305, .5, .08], [470, .45, .06], [720, .25, .04]], g * .34, u, .1); skur(s, .09, g * .9, 'bandpass', 420, .6, u);
-        slag(s + .045, [[1180, .5, .04], [2140, .4, .035], [3350, .2, .025]], g * .2, u); skur(s + .045, .01, g * .3, 'highpass', 2500, .7, u); }
+        slag(s + .045, [[1180, .5, .04], [2155, .4, .035], [3350, .2, .025]], g * .2, u); skur(s + .045, .01, g * .3, 'highpass', 2500, .7, u); }
     },
     hasp(t, { g = 1, x = .4 }) { const u = plats(x); for (const [d, v] of [[0, 1], [.16, .5]]) { slag(t + d, [[1240, .6, .07], [2310, .5, .06], [3480, .35, .05], [5120, .2, .035]], g * v * .22, u); skur(t + d, .01, g * v * .2, 'bandpass', 3200, 1, u); } knarr(t + .42, .55, g * .1, u, { a: 46, b: 92, ton: 1.35 }); skur(t + 1.02, .06, g * .16, 'bandpass', 340, .8, u); },
     // Glaserat gods mot gods
@@ -196,8 +196,9 @@ function spelare(el) {
     const b = k.clientWidth, h = k.clientHeight; if (!b) return; const s = Math.min(3, window.devicePixelRatio || 1);
     if (k.width !== Math.round(b * s)) { k.width = Math.round(b * s); k.height = Math.round(h * s); }
     const g = k.getContext('2d'), st = getComputedStyle(el), n = Math.floor(b / 3), rl = L / rader; g.setTransform(s, 0, 0, s, 0, 0); g.clearRect(0, 0, b, h);
-    for (let i = 0; i < n; i++) { const t0 = (r + i / n) * rl, t1 = (r + (i + 1) / n) * rl; let v = 0;
-      if (toppar) for (let j = Math.floor(t0 * 200); j < t1 * 200 && j < toppar.length; j++) v = Math.max(v, toppar[j]);
+    const stapel = Array.from({ length: n }, (_, i) => { let v = 0; if (toppar) for (let j = Math.floor((r + i / n) * rl * 200); j < (r + (i + 1) / n) * rl * 200 && j < toppar.length; j++) v = Math.max(v, toppar[j]); return v; });
+    for (let i = 0; i < n; i++) { const t1 = (r + (i + 1) / n) * rl; let v = stapel[i];
+      if (rader > 1 && (stapel[i - 1] >= v || stapel[i + 1] > v)) v *= .55; // stora vågformer: en topp, en stapel
       const y = Math.max(1.5, Math.pow(v, .9) * (h - 6)); g.fillStyle = st.getPropertyValue(t1 <= pos ? '--lampa' : '--vag').trim(); g.fillRect(i * 3, (h - y) / 2, 2, y); }
     const x = (pos / rl - r) * b; if (pos > 0 && x >= 0 && x < b) { g.fillStyle = st.getPropertyValue('--ljus').trim(); g.fillRect(x, 0, 2, h); }
   });
