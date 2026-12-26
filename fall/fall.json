@@ -7,7 +7,7 @@
  "ingress": [
   "Lördagen den 15 augusti 2026 firade Glimmeryds glasbruk hundrafemtio år med hyttsill vid ugnen. Klockan 22.47 hördes en krasch tvärs över gården.",
   "Bland skärvorna av jubileumsskålen låg ägaren Ingegerd Hammar, 71 år. Grinden var låst. Sju personer hade suttit till bords med henne.",
-  "En av dem är anhållen, och på fredag klockan tio är det häktningsförhandling. Utredaren är inte säker på sin sak. Därför har hon ringt er."
+  "En av dem är häktad, och på fredag klockan tio avgör rätten om han ska sitta kvar. Utredaren är inte säker på sin sak. Därför har hon ringt er."
  ],
  "regler": [
   [
@@ -55,7 +55,7 @@
    "namn": "Kuvert C",
    "efter": "b",
    "textInnan": "Teknikernas material, 20 augusti. Öppna kuvert B först. Sedan får ni veta vad koden är.",
-   "text": "Teknikernas material, 20 augusti. Sex siffror: inventarienumret på det som saknas i Kristallsalen.",
+   "text": "Teknikernas material, 20 augusti. Sex siffror: inventarienumret på det som borde stå i Kristallsalen men är borta.",
    "textOppen": "Teknikernas material, 20 augusti.",
    "kod": "196147"
   }
@@ -159,11 +159,11 @@
    "alternativ": [
     "I Glimmesjön",
     "Bland skärvorna i Kristallsalen",
-    "Nedsmält i gästernas glas",
+    "Nedsmält i hyttans glas",
     "I värdshusets kök",
     "Det har aldrig lämnat Kristallsalen"
    ],
-   "svar": "Nedsmält i gästernas glas"
+   "svar": "Nedsmält i hyttans glas"
   },
   {
    "typ": "person",

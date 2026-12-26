@@ -8,7 +8,7 @@ for (const rad of D) { const p = document.createElement('div'); p.className = 'p
   skap.insertBefore(p, stral); }
 let W, H, R, x, y, tand = false, matt = null; // x, y är strålens mitt i skåpets koordinater
 const klam = (v, a, b) => Math.max(a, Math.min(b, v));
-const mata = () => { const s = skap.getBoundingClientRect(), f = W ? [x / W, y / H] : null; W = s.width; H = s.height; R = W * .3; matt = glas.map(({ e }) => { const r = e.getBoundingClientRect(); return [r.left - s.left + r.width / 2, r.top - s.top + r.height * .62]; });
+const mata = () => { const s = skap.getBoundingClientRect(), f = W ? [x / W, y / H] : null; W = s.width; H = s.height; R = W * .2; matt = glas.map(({ e }) => { const r = e.getBoundingClientRect(); return [r.left - s.left + r.width / 2, r.top - s.top + r.height * .62]; });
   [x, y] = f ? [f[0] * W, f[1] * H] : [W / 2, H]; };
 const rita = () => {
   const av = R * .86, kx = skap.clientLeft, ky = skap.clientTop;

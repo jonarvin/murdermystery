@@ -265,3 +265,13 @@ Mona berättar allt när Rebecka lägger de sex skålarna på bordet. Hon hade v
 ## Tidiga läckor och motvikt
 Mona i A: krögare, vän, emot försäljningen (alltså till synes utan motiv när försäljningen stoppas). I B har hon alibi, men det har Filip+Camilla (varandra), Evert och Nour (hennes egen uppgift) och Stellan också. Oves replik i B antyder att listan är fel. Evert undviker frågan om syn. Glaset är trögt. Det ska räcka till en föraning, inte till ett åtal.
 Motvikt i B: Filip och Camilla ljuger bevisligen och har starkast motiv. Stellan gömde en rapport och vill inte säga var han ringde. Nour var ensam, 40 meter bort, och har ljugit om skålen.
+
+## Ändringar efter första testspelet (gäller framför texten ovan)
+- **Bytet av lappar ska inte gå att se före kuvert C.** B08: Evert säger bara att fyran var Mona och att glaset sedan blev trögt. Hans osäkra syn och "lugna händer" kommer först i C05. B10: Ove säger "Jag har sagt var jag var" och tystnar, han antyder inte att listan är fel. B04 säger bara att namnen kommer ur kölistan. B05: Filip får ingen fråga om vem som satt före honom.
+- **Byabolagets köp av husen** nämns först i C10. Tidningen A18 och webbens historia säger inget om Bruksgatan. Fotot av gungorna har bildtexten "Nymålade gungor. För en gångs skull i rätt grönt."
+- Labbets lösenord: mejlet säger "Titta på din karta", B13 säger att kartan inte är hittad än. Kartan är C08.
+- Ove är **häktad** (lägre misstankegraden) sedan måndag 17 augusti. Fredag 21 augusti kl. 10 prövas häktningen igen.
+- Hantverkssidan säger inte längre att ett varmt glas spricker av sig självt efter en stund, det gör bara A20. Där står också att varmt glas alltid ser orange ut.
+- Mobilens klocka är låst till 10:15. Kuvert B och C visar sina frågor först när föregående del är öppnad.
+- Åtalsfråga 3: "Nedsmält i hyttans glas". Epilogen: Samlingen säljs och betalar husen, Ove besöker Mona om torsdagarna.
+- Mängbokens misstag är från 1934, 1936 och 1937.

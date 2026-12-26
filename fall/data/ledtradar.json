@@ -152,8 +152,8 @@
      "steg": [
       "Gå igenom tabellen rad för rad (B01). Vad är mätt, och vad är bara sagt?",
       "Tiderna för kylugn B är mätta (B04). Vad bygger namnen bredvid tiderna på?",
-      "Läs Ove (B10) och Evert (B08) bredvid varandra. Vilken fråga får JE aldrig svar på?",
-      "Namnen kommer ur kölistan, och den säger bara hur lapparna drogs. Ove säger rakt ut att polisen har skrivit fel. Evert hänvisar till listan i stället för att säga vem han såg. Ni vet alltså inte säkert vem som stod vid ugnen som nummer fyra. Det räcker för en misstanke, inte för ett åtal."
+      "Läs vad Ove svarar när han får frågan var han var (B10). Han säger att han redan har svarat. Vad är det han inte vill säga?",
+      "Panelen vet när luckan öppnades men inte av vem. Namnen kommer ur kölistan, och den säger bara hur lapparna drogs. Ingen av de sju har ett alibi som är kontrollerat. Kuvert B räcker till misstankar, inte till ett åtal."
      ]
     },
     {
@@ -206,7 +206,7 @@
      "steg": [
       "Evert har intygat vem som var nummer fyra. Hur visste han det?",
       "Läs brevet från sjukhuset, och sedan vad Nour säger.",
-      "Nour säger också att han aldrig har fel om händer. Fyran hade lugna händer och var duktig (B08). Vem av gästerna har arbetat med glas hela livet?",
+      "Nour säger också att han aldrig har fel om händer. Fyran hade lugna händer och var duktig (C05). Vem av gästerna har arbetat med glas hela livet?",
       "Evert har starr på båda ögonen och ser att det står någon där, men inte vem. Han kunde listan utantill. Det han kände igen var händerna, och de passar bättre på en glasslipare än på en krögare. Mona visste om det, för det är hon som kör honom till sjukhuset. Därmed finns det ingen som har sett henne vid ugnen 22.10."
      ]
     },
@@ -270,7 +270,7 @@
      "steg": [
       "Vapnet är Droppen. Vad är den gjord av, och vad händer med det i 1 400 grader?",
       "Två av gästernas glas har blå ränder (C02). Bruket har inte smält färgat glas sedan 2019.",
-      "Nedsmält i gästernas glas."
+      "Nedsmält i hyttans glas."
      ]
     },
     {
