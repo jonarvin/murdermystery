@@ -1,130 +1,234 @@
 {
-  "titel": "Exempelfallet",
-  "slug": "exempel",
-  "kort": "Ett litet övningsfall som visar hur mallen fungerar.",
-  "myndighet": "Exempelpolisen",
-  "arende": "EX-2025-001",
-  "ingress": [
-    "Direktör Berg hittades död i biblioteket klockan nio på kvällen.",
-    "Tre personer fanns i huset. Alla säger att de var någon annanstans."
+ "titel": "Fallet Mirando",
+ "slug": "mirando",
+ "kort": "En gammal trollkarl ger sin sista föreställning för sex vänner. Undersök teatern själva och håll förhören. Medelsvår, 4–8 spelare.",
+ "myndighet": "Östkustpolisen",
+ "arende": "ÖP-2027-0105-02",
+ "ingress": [
+  "Tisdagen den 5 januari 2027 gav trollkarlen Folke Mirander, 76 år, sin sista föreställning på Lilla Fenix. Sex vänner var inbjudna. Porten var låst och snön yrde.",
+  "Klockan 21.04 dog han i svärdsskåpet, mitt framför ögonen på dem alla.",
+  "Rekvisitören är anhållen. På lördag klockan elva avgör rätten om han ska häktas. Utredaren vill att ni går igenom teatern en gång till, och att ni håller förhören."
+ ],
+ "regler": [
+  [
+   "Dela upp er.",
+   "Brevet i kuvert A föreslår fyra spår. Någon tar scenen, någon foajén, någon logen och någon handlingarna."
   ],
-  "regler": [
-    [
-      "Läs kuvert A.",
-      "Där finns koden till mobilen."
-    ],
-    [
-      "Öppna mobilen.",
-      "Koden går att räkna ut."
-    ],
-    [
-      "Väck åtal",
-      "när alla är eniga."
-    ]
+  [
+   "Undersök brottsplatsen.",
+   "Dra för att se er om. Tryck på det som ser intressant ut."
   ],
-  "kuvert": [
-    {
-      "id": "a",
-      "namn": "Kuvert A",
-      "text": "Rapport och beslag."
-    },
-    {
-      "id": "b",
-      "namn": "Kuvert B",
-      "efter": "mobil",
-      "textInnan": "Lås upp mobilen först.",
-      "text": "Öppnas med lösenordet ni hittar i mobilen.",
-      "textOppen": "Kompletterande handling.",
-      "kod": "KORPEN"
-    }
+  [
+   "Säg numret högt.",
+   "Varje beslag har ett nummer. Den som hittar något läser upp det, och de andra för in det i sin telefon."
   ],
-  "mobil": {
-    "rubrik": "Direktör Bergs mobil",
-    "text": "Låg i jackfickan. Låst med fyrsiffrig kod.",
-    "kod": "1874",
-    "datum": "Måndag 3 mars",
-    "tapet": "bakgrund-mobil",
-    "notiser": [
-      [
-        "meddelanden",
-        "Meddelanden",
-        "Nytt meddelande",
-        "20:41"
-      ]
-    ]
-  },
-  "lasta": {
-    "anteckning": "UGGLA"
-  },
-  "personer": [
-    {
-      "id": "alva",
-      "namn": "Alva Ek",
-      "roll": "41 år, bibliotekarie"
-    },
-    {
-      "id": "bo",
-      "namn": "Bo Lind",
-      "roll": "58 år, trädgårdsmästare"
-    },
-    {
-      "id": "cleo",
-      "namn": "Cleo Ask",
-      "roll": "33 år, sekreterare"
-    }
+  [
+   "Håll förhören tillsammans.",
+   "Lägg en telefon på bordet. En ställer frågorna och en läser svaren. Lägg fram bevis när någon ljuger."
   ],
-  "atal": [
-    {
-      "typ": "person",
-      "fraga": "Vem dödade direktör Berg?",
-      "svar": "Cleo Ask"
-    },
-    {
-      "typ": "val",
-      "fraga": "Vilket föremål användes?",
-      "alternativ": [
-        "Ljusstaken",
-        "Brevpressen",
-        "Eldgaffeln"
-      ],
-      "svar": "Ljusstaken"
-    }
+  [
+   "Bryt kuvert B och C.",
+   "De öppnar nya handlingar, nya rum och nya förhör."
   ],
-  "faser": [
-    "a",
-    "mobil",
-    "b"
-  ],
-  "slutsatser": [
-    {
-      "id": "foremal",
-      "text": "Ljusstaken saknar damm och har fått ny plats",
-      "faser": [
-        "a"
-      ],
-      "nodvandig": true,
-      "svarar": [
-        2
-      ]
-    },
-    {
-      "id": "mote",
-      "text": "Mördaren hade lånat biblioteksnyckeln",
-      "faser": [
-        "mobil"
-      ],
-      "nodvandig": true
-    },
-    {
-      "id": "vem",
-      "text": "Nyckelkvittensen visar vem som hade nyckeln",
-      "faser": [
-        "b"
-      ],
-      "nodvandig": true,
-      "svarar": [
-        1
-      ]
-    }
+  [
+   "Väck åtal",
+   "när alla är eniga. Räkna med två och en halv till tre timmar."
   ]
+ ],
+ "platsen": {
+  "rubrik": "Brottsplatsen",
+  "text": "Teatern Lilla Fenix, som polisen lämnade den. Se er om och samla beslag."
+ },
+ "forhoren": {
+  "rubrik": "Förhörsrummet",
+  "text": "Sex personer väntar. Ställ frågor, lyssna noga och lägg fram det ni har hittat."
+ },
+ "kuvert": [
+  {
+   "id": "a",
+   "namn": "Kuvert A",
+   "text": "Grundutredningen, 7 januari. Börja med brevet."
+  },
+  {
+   "id": "b",
+   "namn": "Kuvert B",
+   "efter": "beslag:306",
+   "textInnan": "Kompletterande utredning, 8 januari. Undersök teatern och håll de första förhören. Sedan får ni veta vad koden är.",
+   "text": "Kompletterande utredning, 8 januari. Ett namn: vem ringde till foajén klockan 21.12?",
+   "textOppen": "Kompletterande utredning, 8 januari. Ett nytt rum är öppnat, och alla kan förhöras igen.",
+   "kod": [
+    "FOLKE",
+    "MIRANDO",
+    "MIRANDER",
+    "FOLKE MIRANDER",
+    "FOLKEMIRANDO",
+    "DEN DÖDE",
+    "OFFRET"
+   ]
+  },
+  {
+   "id": "c",
+   "namn": "Kuvert C",
+   "efter": "b",
+   "textInnan": "Sent på kvällen, 8 januari. Öppna kuvert B först.",
+   "text": "Sent på kvällen, 8 januari. Ett lösenord. Det står på en vägg som polisen inte har sett.",
+   "textOppen": "Sent på kvällen, 8 januari. Ännu ett rum är öppnat, och en sista förhörsomgång väntar.",
+   "kod": [
+    "SIMSALABIM"
+   ]
+  }
+ ],
+ "lasta": {
+  "ladan": "ÄGG FÅGEL ELD ASKA",
+  "kortlaset": "SPADER HJÄRTER RUTER HJÄRTER"
+ },
+ "personer": [
+  {
+   "id": "bodil",
+   "namn": "Bodil Ahlin",
+   "roll": "64 år, kassör och föreståndare"
+  },
+  {
+   "id": "goran",
+   "namn": "Göran Palm",
+   "roll": "67 år, kapellmästare"
+  },
+  {
+   "id": "harriet",
+   "namn": "Harriet Ekwall",
+   "roll": "69 år, pensionerad läkare"
+  },
+  {
+   "id": "leo",
+   "namn": "Leo Vidal",
+   "roll": "36 år, tv-trollkarl"
+  },
+  {
+   "id": "sixten",
+   "namn": "Sixten Rask",
+   "roll": "71 år, rekvisitör"
+  },
+  {
+   "id": "vendela",
+   "namn": "Vendela Mirander",
+   "roll": "45 år, arkitekt och offrets dotter"
+  }
+ ],
+ "atal": [
+  {
+   "typ": "person",
+   "fraga": "Vem dödade Folke Mirander?",
+   "svar": "Göran Palm"
+  },
+  {
+   "typ": "val",
+   "fraga": "Vad såg vännerna klockan 21.04?",
+   "alternativ": [
+    "Ett mord med ett utbytt svärd",
+    "En olycka i ett trollerinummer",
+    "Ett mord med en dold mekanism i skåpet",
+    "Ett dödsfall som Folke Mirander hade iscensatt själv",
+    "Ett självmord"
+   ],
+   "svar": "Ett dödsfall som Folke Mirander hade iscensatt själv"
+  },
+  {
+   "typ": "val",
+   "fraga": "Var dog han?",
+   "alternativ": [
+    "På scenen, i skåpet",
+    "I logen",
+    "I verkstaden under scenen",
+    "I Spegelsalongen",
+    "På lastkajen"
+   ],
+   "svar": "I verkstaden under scenen"
+  },
+  {
+   "typ": "val",
+   "fraga": "Varför höll mördarens alibi så länge?",
+   "alternativ": [
+    "Ett vittne ljög för mördarens skull",
+    "Klockan i logen gick fel",
+    "Mördaren hade bytt plats med någon",
+    "Musiken spelades av ett självspelande piano",
+    "Mördaren hade en kopia av nyckeln"
+   ],
+   "svar": "Musiken spelades av ett självspelande piano"
+  },
+  {
+   "typ": "val",
+   "fraga": "Varför dog han?",
+   "alternativ": [
+    "Han tänkte lägga ner teatern",
+    "Han vägrade lämna ifrån sig sina trick",
+    "Han hade sagt upp sin rekvisitör",
+    "Han kände till en storvinst som någon hade tigit om",
+    "Han hade skrivit om sitt testamente",
+    "Han tänkte stoppa försäljningen till Nordhotell"
+   ],
+   "svar": "Han kände till en storvinst som någon hade tigit om"
+  }
+ ],
+ "faser": [
+  "a",
+  "b",
+  "c"
+ ],
+ "slutsatser": [
+  {
+   "id": "levde",
+   "text": "Folke levde efter 21.04 och iscensatte sin död",
+   "faser": [
+    "a"
+   ],
+   "nodvandig": true,
+   "svarar": [
+    2
+   ]
+  },
+  {
+   "id": "verkstaden",
+   "text": "Han dog i verkstaden och hissades upp",
+   "faser": [
+    "b"
+   ],
+   "nodvandig": true,
+   "svarar": [
+    3
+   ]
+  },
+  {
+   "id": "gangen",
+   "text": "Verkstaden har en hemlig gång",
+   "faser": [
+    "b"
+   ],
+   "nodvandig": true
+  },
+  {
+   "id": "alibit",
+   "text": "Pianot spelar själv och gången slutar i samma rum",
+   "faser": [
+    "c"
+   ],
+   "nodvandig": true,
+   "svarar": [
+    4,
+    1
+   ]
+  },
+  {
+   "id": "vinsten",
+   "text": "Göran lämnade in vecka 43 och teg om vinsten",
+   "faser": [
+    "c"
+   ],
+   "nodvandig": true,
+   "svarar": [
+    5,
+    1
+   ]
+  }
+ ]
 }
