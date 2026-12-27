@@ -1,7 +1,7 @@
 // Bygger fall/ + motor/ till ut/. Användning: node motor/bygg.mjs [--bara=bild|print|webb]
 import fs from 'node:fs'; import path from 'node:path'; import { webcrypto as wc } from 'node:crypto';
 import QR from 'qrcode';
-import { fall, BASE, url, walk, lista, webblasare, koder, norm } from './gemensamt.mjs';
+import { fall, BASE, url, walk, lista, webblasare, koder, norm, huvud, varianter, varld } from './gemensamt.mjs';
 const bara = (process.argv.find(a => a.startsWith('--bara=')) || '').slice(7), vill = s => !bara || bara === s;
 const w = (f, s) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, s); };
 if (!bara) fs.rmSync('ut', { recursive: true, force: true });
@@ -33,12 +33,16 @@ const subst = async s => {
   for (const m of new Set(s.match(/\{\{qr:[^}]*\}\}/g) || [])) s = s.replaceAll(m, 'data:image/svg+xml,' + encodeURIComponent(await QR.toString(BASE + m.slice(5, -2), { type: 'svg', margin: 1 })));
   return s;
 };
-const las = async (id, text) => {
+const kryptera = async (kod, text) => {
   const s = wc.getRandomValues(new Uint8Array(16)), i = wc.getRandomValues(new Uint8Array(12));
-  const k0 = await wc.subtle.importKey('raw', new TextEncoder().encode(norm(koder[id])), 'PBKDF2', false, ['deriveKey']);
+  const k0 = await wc.subtle.importKey('raw', new TextEncoder().encode(norm(kod)), 'PBKDF2', false, ['deriveKey']);
   const k = await wc.subtle.deriveKey({ name: 'PBKDF2', salt: s, iterations: 120000, hash: 'SHA-256' }, k0, { name: 'AES-GCM', length: 256 }, false, ['encrypt']);
   const c = await wc.subtle.encrypt({ name: 'AES-GCM', iv: i }, k, new TextEncoder().encode(text)), e = x => Buffer.from(x).toString('base64');
-  w(`ut/data/${id}.js`, `(window.LOCKED=window.LOCKED||{})[${JSON.stringify(id)}]=${JSON.stringify({ s: e(s), i: e(i), c: e(c) })};`);
+  return { s: e(s), i: e(i), c: e(c) };
+};
+const las = async (id, text, kod = koder[id]) => { // varianter av koden låser upp huvudkoden, som låser upp innehållet
+  const d = await kryptera(kod, text), v = varianter[id.replace('varld-', 'kuvert-')] || []; if (v.length) d.v = await Promise.all(v.map(k => kryptera(k, norm(kod))));
+  w(`ut/data/${id}.js`, `(window.LOCKED=window.LOCKED||{})[${JSON.stringify(id)}]=${JSON.stringify(d)};`);
 };
 let varningar = 0; const varna = t => { varningar++; console.warn('VARNING: ' + t); };
 
@@ -64,12 +68,16 @@ if (vill('print')) {
 }
 if (vill('webb')) {
   const { kod: _k, ...mob } = fall.mobil || {}; // bara det spelaren får se: inga koder, svar eller slutsatser
-  const pub = { titel: fall.titel, slug: fall.slug, ingress: fall.ingress, regler: fall.regler, mobil: fall.mobil ? mob : null, personer: fall.personer.map(({ id, namn, roll }) => ({ id, namn, roll })),
-    kuvert: fall.kuvert.map(({ kod, ...k }) => ({ ...k, last: !!kod, siffror: /^\d+$/.test(kod || '') })), atal: fall.atal.map(({ svar, ...q }) => q) };
+  const pub = { titel: fall.titel, slug: fall.slug, ingress: fall.ingress, regler: fall.regler, mobil: fall.mobil ? mob : null, platsen: fall.platsen || null, forhoren: fall.forhoren || null, varld: fall.kuvert.map(k => k.id).filter(varld), personer: fall.personer.map(({ id, namn, roll }) => ({ id, namn, roll })),
+    kuvert: fall.kuvert.map(({ kod, ...k }) => ({ ...k, last: !!kod, siffror: /^\d+$/.test(huvud(kod) || '') })), atal: fall.atal.map(({ svar, ...q }) => q) };
   w('ut/data/fall.js', `window.FALL=${JSON.stringify(pub)};window.PORTRATT=${JSON.stringify(Object.fromEntries(fall.personer.map(p => [p.id, bild(p.bild || 'portratt-' + p.id)])))};`);
   w('ut/om.json', JSON.stringify({ titel: fall.titel, slug: fall.slug, kort: fall.kort || fall.ingress[0] }));
-  for (const rot of ['motor/site', 'fall/site']) for (const f of walk(rot)) { const r = path.relative(rot, f); if (!fall.mobil && r.startsWith('mobil')) continue;
+  for (const rot of ['motor/site', 'fall/site']) for (const f of walk(rot)) { const r = path.relative(rot, f); if (!fall.mobil && r.startsWith('mobil') || !fall.platsen && r.startsWith('plats' + path.sep) || !fall.forhoren && r.startsWith('forhor' + path.sep)) continue;
     f.endsWith('.html') ? w('ut/' + r, await subst(await subst(fs.readFileSync(f, 'utf8')))) : w('ut/' + r, fs.readFileSync(f)); }
+  // fall/varld/<kuvert>/*.json: rum, beslag och förhör. Öppna delar läggs i base64, låsta krypteras med kuvertets kod
+  for (const k of fall.kuvert) { const v = varld(k.id); if (!v) continue; const t = JSON.stringify(v);
+    if (k.kod) await las('varld-' + k.id, t, huvud(k.kod)); else w(`ut/data/varld-${k.id}.js`, `(window.VARLD=window.VARLD||{})[${JSON.stringify(k.id)}]=${JSON.stringify(Buffer.from(t).toString('base64'))};`); }
+  if (fall.forhoren) for (const f of lista('build/bild', '.jpg').filter(f => f.startsWith('min-'))) w('ut/forhor/bild/' + f, fs.readFileSync('build/bild/' + f));
   // fall/data/<sida>.json blir <sida>/data.js, base64-kodad så att den inte läses av misstag
   for (const f of lista('fall/data', '.json')) w(`ut/${f.slice(0, -5)}/data.js`, `window.DATA=${JSON.stringify(Buffer.from(JSON.stringify(JSON.parse(fs.readFileSync('fall/data/' + f, 'utf8')))).toString('base64'))};`);
   for (const id of Object.keys(koder)) { if (id.startsWith('kuvert-')) continue; const f = `fall/locked/${id === 'lasta-atal' ? 'epilog' : id}.html`; if (!fs.existsSync(f)) { varna('saknar ' + f); continue; } await las(id, await subst(fs.readFileSync(f, 'utf8'))); }

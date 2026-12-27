@@ -126,5 +126,13 @@
         1
       ]
     }
-  ]
+  ],
+  "platsen": {
+    "rubrik": "Brottsplatsen",
+    "text": "Biblioteket, som polisen lämnade det."
+  },
+  "forhoren": {
+    "rubrik": "Förhörsrummet",
+    "text": "En person väntar."
+  }
 }

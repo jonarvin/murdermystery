@@ -1,0 +1,115 @@
+{
+ "rum": [
+  {
+   "id": "biblioteket",
+   "namn": "Biblioteket",
+   "pano": "biblioteket.webp",
+   "start": [
+    30,
+    -10
+   ],
+   "punkter": [
+    {
+     "id": "bordet",
+     "namn": "Bordet",
+     "yaw": 31,
+     "pitch": -22,
+     "lagen": {
+      "start": {
+       "bild": "bord-1",
+       "text": "Ett skrivbord med en låda.",
+       "val": [
+        {
+         "text": "Dra ut lådan",
+         "till": "lada"
+        }
+       ]
+      },
+      "lada": {
+       "bild": "bord-2",
+       "text": "Ett kvitto på en taxiresa.",
+       "beslag": 214
+      }
+     }
+    },
+    {
+     "id": "fonstret",
+     "namn": "Fönstret",
+     "yaw": -60,
+     "pitch": 5,
+     "lagen": {
+      "start": {
+       "text": "Stängt. Regnet slår mot rutan."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "beslag": [
+  {
+   "nr": 214,
+   "namn": "Taxikvittot",
+   "bild": "bord-2",
+   "text": "En resa klockan 20.10, från Storgatan till direktörens hus."
+  },
+  {
+   "nr": 151,
+   "namn": "Alva kom tidigare",
+   "bild": "min-alva-bruten",
+   "text": "Alva Ek medger att hon kom redan kvart över åtta."
+  }
+ ],
+ "forhor": [
+  {
+   "person": "alva",
+   "rubrik": "Första förhöret",
+   "min": "lugn",
+   "inled": [
+    "(Hon sätter sig utan att ta av kappan.)"
+   ],
+   "amnen": [
+    {
+     "id": "ankomst",
+     "fraga": "När kom du till huset?",
+     "svar": [
+      "Klockan nio. Inte en minut tidigare."
+     ],
+     "pastaende": {
+      "id": "nio",
+      "text": "Jag kom klockan nio."
+     }
+    },
+    {
+     "id": "berg",
+     "fraga": "Hur var direktör Berg?",
+     "svar": [
+      "Som en bok utan register."
+     ]
+    }
+   ],
+   "brott": [
+    {
+     "id": "alva-nio",
+     "pastaende": "nio",
+     "bevis": [
+      214
+     ],
+     "min": "bruten",
+     "replik": [
+      "(Hon läser kvittot två gånger.)",
+      "Kvart över åtta, då. Jag satt i bilen och tvekade."
+     ],
+     "ger": 151
+    }
+   ],
+   "fel": [
+    "Vad har det med mig att göra?",
+    "Den har jag aldrig sett.",
+    "Fråga någon annan om den.",
+    "Jag är bibliotekarie, inte spåkvinna."
+   ],
+   "avbrott": "Nu vill jag ha ett glas vatten."
+  }
+ ]
+}
