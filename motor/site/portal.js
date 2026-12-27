@@ -18,12 +18,16 @@ const kuvertHtml = k => `<article class="env${k.last ? ' locked' : ''}" id="env-
   <div id="oppen-${k.id}"${k.last ? ' hidden' : ''}><p>${esc(k.last ? k.textOppen || '' : k.text)}</p><p class="count" id="count-${k.id}">${k.last ? '' : 'Hämtar handlingarna …'}</p>
   <div class="act"><button class="btn" data-open="${k.id}"${k.last ? '' : ' disabled'}>Läs handlingarna</button>${k.last ? '' : `<a class="btn alt" href="pdf/${k.id}.pdf" download>Ladda ner PDF</a>`}</div></div></article>`;
 const mobilHtml = F.mobil ? `<article class="bag"><div class="zip" aria-hidden="true"></div><h3>${esc(F.mobil.rubrik)}</h3><p>${esc(F.mobil.text)}</p>${TEL}<div class="act"><a class="btn" href="mobil/index.html">Ta fram mobilen</a></div></article>` : '';
-$('items').innerHTML = F.kuvert.map((k, i) => kuvertHtml(k) + (i ? '' : mobilHtml)).join('');
+const PLATS = '<svg class="ikon" viewBox="0 0 90 60" aria-hidden="true"><path d="M8 52V14l37-8 37 8v38" fill="#24384f"/><path d="M8 52h74L62 36H28z" fill="#3c5674"/><path d="M28 36V20h34v16" fill="#e2b13c"/><path d="M40 36V25h10v11" fill="#24384f"/><path d="M0 47l90-9" stroke="#e2b13c" stroke-width="5"/><path d="M0 47l90-9" stroke="#14181d" stroke-width="5" stroke-dasharray="6 7"/></svg>';
+const SAMTAL = '<svg class="ikon" viewBox="0 0 90 60" aria-hidden="true"><path d="M45 0v9" stroke="#24384f" stroke-width="2"/><path d="M34 16a11 8 0 0 1 22 0z" fill="#24384f"/><path d="M34 17 12 46h66L56 17z" fill="#e2b13c" opacity=".45"/><path d="M10 46h70v4H10z" fill="#24384f"/><path d="M16 50v10M74 50v10" stroke="#24384f" stroke-width="3"/></svg>';
+const delHtml = (d, bild, lank, knapp, k) => d ? `<article class="bag akt" id="akt-${k}"><div class="zip" aria-hidden="true"></div><h3>${esc(d.rubrik)}</h3><p>${esc(d.text)}</p>${bild}<div class="act"><a class="btn" href="${lank}">${knapp}</a></div></article>` : '';
+const extra = delHtml(F.platsen, PLATS, 'plats/index.html', 'Gå in', 'plats') + delHtml(F.forhoren, SAMTAL, 'forhor/index.html', 'Till förhören', 'forhor');
+$('items').innerHTML = F.kuvert.map((k, i) => kuvertHtml(k) + (i ? '' : mobilHtml + extra)).join('');
 
 // Ett kuvert med "efter" visar sin fråga först när det föregående är öppnat, så att frågan inte avslöjar något i förväg.
 function innan() {
   for (const k of F.kuvert) { if (!k.last || !k.efter || env[k.id]) continue;
-    const klar = get('visa-' + k.id) || get(k.efter === 'mobil' ? 'mobil' : 'kuvert-' + k.efter); $('innan-' + k.id).hidden = !!klar; $('last-' + k.id).hidden = !klar; }
+    const klar = get('visa-' + k.id) || (k.efter.startsWith('beslag:') ? JSON.parse(get('beslag') || '[]').includes(+k.efter.slice(7)) : get(k.efter === 'mobil' ? 'mobil' : 'kuvert-' + k.efter)); $('innan-' + k.id).hidden = !!klar; $('last-' + k.id).hidden = !klar; }
 }
 document.querySelectorAll('[data-visa]').forEach(b => b.onclick = () => { set('visa-' + b.dataset.visa, '1'); innan(); $('kod-' + b.dataset.visa).focus(); });
 innan(); addEventListener('pageshow', innan); addEventListener('storage', innan);

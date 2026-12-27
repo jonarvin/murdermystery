@@ -21,6 +21,9 @@ Säger användaren "bara kör": fristående miljö, 6 spelare, 2–3 timmar, med
 `git fetch origin main && git switch -c fall/<slug> origin/main`. Slug: a–z, 0–9, bindestreck, utan spoiler. Ändra bara i `fall/`. Behöver motorn förbättras görs det på `main` och slås sedan ihop in i fallet.
 Titta på tidigare fall (`git branch -r --list 'origin/fall/*'`, `git show origin/<gren>:fall/BIBEL.md`) så att varken miljö, huvudtrick, mördarens roll eller gåttyper upprepas.
 
+### Vad ska vara interaktivt?
+Variera. Offrets mobil har använts i flera fall. Motorn har också en **brottsplats** i 360 grader (`platsen`) och ett **förhörsrum** (`forhoren`), se `mallar/KONTRAKT.md`. `git log` och `kort`-raderna på startsidan visar vad som använts sist. Ju mer spelarna får göra själva, desto kortare handlingar.
+
 ## 3. Bibeln (gör den själv, delegera inte)
 Kopiera `mallar/BIBEL.md` till `fall/BIBEL.md` och fyll i allt innan någon annan skriver en rad. Fyll sedan i `fall/fall.json`. Krav på konstruktionen:
 1. **Varje fas behövs.** Faserna är kuvert och mobil i den ordning de öppnas. Minst en slutsats som krävs för åtalet får bara gå att dra i varje fas. Den sista fasen måste krävas för att kunna svara på minst en åtalsfråga, helst *vem*.
