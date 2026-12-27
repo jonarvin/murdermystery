@@ -1,0 +1,1563 @@
+{
+ "beslag": [
+  {
+   "nr": 151,
+   "namn": "Han levde",
+   "bild": "min-harriet-bruten",
+   "text": "Harriet Ekwall uppger att Folke Mirander levde när hon låste salongsdörrarna, och att hon hade lovat honom att säga att han var död. Två signaler i telefonen skulle betyda att han var på plats, och efter det säger hon att hon inte såg honom mer."
+  },
+  {
+   "nr": 152,
+   "namn": "Efter i kväll",
+   "bild": "min-vendela-bruten",
+   "text": "Vendela Mirander skrev på förköpsavtalet med Nordhotell den 3 december, och hennes pappa rev sönder det. Samma kväll som han dog sa han till henne: ”Efter i kväll vill du inte sälja.”"
+  },
+  {
+   "nr": 153,
+   "namn": "Det klickade",
+   "bild": "min-vendela-lugn",
+   "text": "Vendela Mirander uppger att svärd nummer fyra gick in i skåpet som det skulle, och att det klickade till."
+  },
+  {
+   "nr": 154,
+   "namn": "Ofarligt svärd",
+   "bild": "min-sixten-lugn",
+   "text": "Klingan på Sixten Rasks trollerisvärd glider in i fästet med ett klick när den möter motstånd. Klickade det var det alltså hans ofarliga svärd som gick in i skåpet."
+  },
+  {
+   "nr": 155,
+   "namn": "Vännen av teatern",
+   "bild": "min-bodil-bruten",
+   "text": "Teatern är pank, och Bodil Ahlin har betalat räkningar med egna pengar. År 2013 kom 400 000 kronor till ett nytt tak från en givare som ingen känner till namnet på."
+  }
+ ],
+ "forhor": [
+  {
+   "person": "harriet",
+   "rubrik": "Första förhöret",
+   "inled": "(Harriet Ekwall sätter sig utan att ta av sig kappan. Hon tittar på väggklockan och sedan på er.)",
+   "min": "lugn",
+   "amnen": [
+    {
+     "id": "kvallen",
+     "fraga": "Var satt du när det hände, och vad gjorde du?",
+     "svar": [
+      "På första raden, bredvid Bodil. Det kom rött under skåpdörrarna och Vendela skrek.",
+      "Jag gick upp på scenen. De andra stod där de stod. Folk gör det.",
+      "Jag kände på halsen. Han var död.",
+      "(Hon håller upp två fingrar.)",
+      "Så gör man. Det tar tio sekunder."
+     ],
+     "min": "lugn",
+     "pastaende": {
+      "id": "hals",
+      "text": "Jag kände på halsen. Han var död."
+     }
+    },
+    {
+     "id": "nycklarna",
+     "fraga": "Varför låg båda nycklarna i din handväska?",
+     "svar": [
+      "För att jag lade dem där.",
+      "Jag körde ut alla och låste. Sedan bad jag Sixten om nyckeln till verkstaden. Han grymtade och gav mig den.",
+      "Ska man hålla folk borta från en död man låser man alla dörrar. Inte hälften."
+     ],
+     "min": "spand",
+     "pastaende": {
+      "id": "nycklar",
+      "text": "Ingen annan har rört nycklarna sedan jag låste."
+     }
+    },
+    {
+     "id": "telefonen",
+     "fraga": "Telefonen i foajén ringde 21.12. Du svarade. Vem var det?",
+     "svar": [
+      "Två signaler. Sedan lyfte jag luren, för ingen annan kom sig för.",
+      "Alla sex var där och tittade på apparaten som om den kunde bitas.",
+      "Det var fel nummer."
+     ],
+     "min": "spand",
+     "pastaende": {
+      "id": "felnummer",
+      "text": "Det var fel nummer."
+     }
+    },
+    {
+     "id": "talet",
+     "fraga": "Vad sa Folke före sista numret?",
+     "svar": [
+      "Han höll tal. Han höll tal när han köpte mjölk.",
+      "Någonting om en gammal vecka. Jag lyssnade inte så noga.",
+      "(Hon putsar glasögonen.)",
+      "Jag var trött. Det var en lång föreställning."
+     ],
+     "min": "lugn"
+    },
+    {
+     "id": "folke",
+     "fraga": "Hur lärde du känna Folke?",
+     "svar": [
+      "1992. Han kom till mottagningen med en näsduk i halsen. Han hade svalt fel ände.",
+      "Jag drog. Först kom det en röd, sedan en gul, sedan en blå. Jag höll på i fem minuter.",
+      "När jag var klar bugade han. Sedan dess har vi ätit middag på torsdagar.",
+      "(Hon tittar på klockan igen.)",
+      "Det är torsdag i dag."
+     ],
+     "min": "lugn"
+    },
+    {
+     "id": "jobbet",
+     "fraga": "Du slutade arbeta 2012. Du var bara femtiofem.",
+     "svar": [
+      "Bara? Ni har inte tittat i så många öron som jag.",
+      "Nu har jag en pension, ett radhus och en bil som startar ibland. Mer finns det inte att hitta."
+     ],
+     "min": "lugn",
+     "pastaende": {
+      "id": "pension",
+      "text": "Jag lever på min pension och inget annat."
+     }
+    },
+    {
+     "id": "ringaren",
+     "fraga": "Verkstaden var låst. Vem kan ha ringt därifrån?",
+     "svar": [
+      "Bra fråga. Nyckeln låg i min väska.",
+      "(Hon knäpper översta knappen i kappan.)",
+      "Jag är läkare. Jag är inte växeltelefonist."
+     ],
+     "min": "sluten",
+     "efter": "harriet-a-tablan"
+    },
+    {
+     "id": "fiska",
+     "fraga": "Fiska efter vad?",
+     "svar": [
+      "Det frågade jag också. ”Det vet jag när det nappar”, sa han.",
+      "Jag frågade vem det gällde. Två gånger. Han svarade inte, och Folke svarade alltid.",
+      "(Hon tar av sig glasögonen och glömmer dem i handen.)",
+      "Jag sa ja för att det lät roligt. Skriv inte det."
+     ],
+     "min": "bruten",
+     "efter": "harriet-a-lappen"
+    }
+   ],
+   "brott": [
+    {
+     "id": "harriet-a-lappen",
+     "pastaende": "hals",
+     "bevis": [
+      117
+     ],
+     "replik": [
+      "(Hon läser sin egen lapp från början till slut.)",
+      "Den är min. Ingen annan skriver så illa.",
+      "Han levde när jag låste dörren. Han blinkade åt mig.",
+      "Jag skulle säga att han var död, tömma salen och ta nycklarna. Två signaler betydde att han var på plats. Det ringde två signaler.",
+      "Varför vet jag inte. Han sa att han skulle fiska.",
+      "Jag såg honom inte mer. Det är allt ni får."
+     ],
+     "min": "bruten",
+     "ger": 151
+    },
+    {
+     "id": "harriet-a-tablan",
+     "pastaende": "felnummer",
+     "bevis": [
+      306
+     ],
+     "replik": [
+      "(Hon tittar på tablån. Hon tar god tid på sig.)",
+      "Verkstaden. Jaha.",
+      "Då får ni väl fråga den som ringde."
+     ],
+     "min": "sluten"
+    }
+   ],
+   "nastan": [
+    {
+     "pastaende": "hals",
+     "bevis": [
+      214
+     ],
+     "replik": [
+      "En trasig gummiblåsa i ett trollskåp. Ring mig när ni hittar något som inte hör hemma där."
+     ]
+    },
+    {
+     "pastaende": "hals",
+     "bevis": [
+      231
+     ],
+     "replik": [
+      "Jag tittade inte på golvet. Jag hade fingrarna på en hals.",
+      "Vad säger labbet? Inget än? Då väntar vi på labbet."
+     ]
+    },
+    {
+     "pastaende": "hals",
+     "bevis": [
+      128
+     ],
+     "replik": [
+      "Sju glas. Han var aldrig snål med champagne.",
+      "(Hon säger det till bilden och inte till er.)"
+     ]
+    },
+    {
+     "pastaende": "hals",
+     "bevis": [
+      153
+     ],
+     "replik": [
+      "Det klickade i ett svärd. Fråga Sixten. Jag kan bara höfter som klickar."
+     ]
+    },
+    {
+     "pastaende": "hals",
+     "bevis": [
+      306
+     ],
+     "replik": [
+      "Det där är telefonen. Då får ni fråga mig om telefonen."
+     ]
+    },
+    {
+     "pastaende": "felnummer",
+     "bevis": [
+      117
+     ],
+     "replik": [
+      "(Hon lägger handen över lappen.)",
+      "Den handlar inte om telefonen. Den börjar med något helt annat."
+     ]
+    },
+    {
+     "pastaende": "nycklar",
+     "bevis": [
+      117
+     ],
+     "replik": [
+      "Där står att jag tar nycklarna. Det har jag redan sagt att jag gjorde. Läs meningen före."
+     ]
+    },
+    {
+     "pastaende": "nycklar",
+     "bevis": [
+      306
+     ],
+     "replik": [
+      "Verkstaden. Och nyckeln dit låg hos mig.",
+      "(Hon tänker säga något mer men gör det inte.)",
+      "Den där bilden hör till en annan fråga."
+     ]
+    },
+    {
+     "pastaende": "pension",
+     "bevis": [
+      109
+     ],
+     "replik": [
+      "Trettioen miljoner. Då hade bilen startat."
+     ]
+    },
+    {
+     "pastaende": "pension",
+     "bevis": [
+      325
+     ],
+     "replik": [
+      "De är ställda till teatern. Mina egna ligger på hallbordet, och de är betalda."
+     ]
+    }
+   ],
+   "fel": [
+    "Och vad är det jag ska se?",
+    "Nej. Nästa.",
+    "Har någon av er sovit i natt? Det syns att ni inte har det.",
+    "Jag har glasögon. Jag ser vad det är. Jag ser inte vad ni vill.",
+    "Om en patient kom in med det där skulle jag skicka hem patienten.",
+    "Det där kostade er en minut.",
+    "Är det ni som frågar, eller vill ni att jag ska gissa frågan också?"
+   ],
+   "avbrott": "Nu räcker det. Jag går ut och tar luft, och när jag kommer tillbaka har ni tänkt efter."
+  },
+  {
+   "person": "vendela",
+   "rubrik": "Första förhöret",
+   "inled": "(Vendela Mirander har en grå kofta över paljettklänningen. Hennes väska står kvar innanför avspärrningen. Hon sätter sig försiktigt, för hon rasslar.)",
+   "min": "lugn",
+   "amnen": [
+    {
+     "id": "svarden",
+     "fraga": "Du satte in svärden. Hur gick det till?",
+     "svar": [
+      "Ett till sju, i ordning. Pappa lärde mig när jag var nio. Andra barn fick en cykel.",
+      "Man siktar på springan och tänker på något annat.",
+      "Fyran gick in som den skulle. Det klickade till.",
+      "Sedan femman, sexan och sjuan. Och sedan började det rinna."
+     ],
+     "min": "lugn",
+     "ger": 153,
+     "pastaende": {
+      "id": "ordning",
+      "text": "Jag satte in svärden i ordning, ett till sju."
+     }
+    },
+    {
+     "id": "skapet",
+     "fraga": "Vad gjorde du när det började rinna?",
+     "svar": [
+      "Jag drog ut fyran, öppnade dörrarna och tappade svärdet på skåpets golv.",
+      "Det lät som ett grillspett.",
+      "Sedan skrek någon. Det var jag."
+     ],
+     "min": "spand",
+     "pastaende": {
+      "id": "tappade",
+      "text": "Jag tappade svärdet i skåpet och tog aldrig i det igen."
+     }
+    },
+    {
+     "id": "telefonen",
+     "fraga": "Vad minns du från foajén?",
+     "svar": [
+      "Harriet hade kört ut oss som får. Där stod vi. Sex personer och sju bakelser.",
+      "Telefonen på väggen ringde två signaler. Harriet svarade. Fel nummer.",
+      "Jag tänkte att det var fint att någon hade en vanlig kväll."
+     ],
+     "min": "lugn"
+    },
+    {
+     "id": "pappa",
+     "fraga": "Hur hade du och din pappa det?",
+     "svar": [
+      "Han ringde på söndagar. Elva minuter. Sju om honom, tre om duvan och en om mig.",
+      "Vi hade inget otalt.",
+      "(Hon drar ner koftärmarna över händerna.)"
+     ],
+     "min": "lugn",
+     "pastaende": {
+      "id": "otalt",
+      "text": "Vi hade inget otalt."
+     }
+    },
+    {
+     "id": "talet",
+     "fraga": "Vad sa han före sista numret?",
+     "svar": [
+      "Jag stod i kulissen och bytte skor, så jag hörde inte allt. Något om en vecka för länge sedan.",
+      "Han gjorde en paus. Man hade hunnit bygga till under pappas pauser.",
+      "Ingen skrattade. Jag trodde att han höll på att tappa dem."
+     ],
+     "min": "lugn"
+    },
+    {
+     "id": "arvet",
+     "fraga": "Vem får teatern nu?",
+     "svar": [
+      "Jag. Hundrafyrtio stolar, ett tak och en duva.",
+      "Jag är arkitekt. Jag vet precis vad som är fel på huset.",
+      "Någon nyckel har jag aldrig fått. Jag bad om en när jag var tolv. ”När du blir stor”, sa han."
+     ],
+     "min": "lugn",
+     "pastaende": {
+      "id": "nyckel",
+      "text": "Jag har aldrig haft en nyckel till teatern."
+     }
+    },
+    {
+     "id": "efterat",
+     "fraga": "Varför skulle du inte vilja sälja efter i kväll?",
+     "svar": [
+      "Det ville han inte säga. Han bad mig bara stanna kvar efteråt. Jag brukar åka direkt.",
+      "Så jag stannade.",
+      "(Hon skrattar till, kort.)",
+      "Jag tror att det var första gången jag gjorde som han sa."
+     ],
+     "min": "bruten",
+     "efter": "vendela-a-avtalet"
+    }
+   ],
+   "brott": [
+    {
+     "id": "vendela-a-avtalet",
+     "pastaende": "otalt",
+     "bevis": [
+      133
+     ],
+     "replik": [
+      "(Hon skjuter ihop två av bitarna så att hennes eget namn blir helt.)",
+      "Jag skrev på den tredje december. Jag lade en kopia i hans loge. Han skulle få veta det av mig och inte av tidningen.",
+      "Han rev den. Sedan bjöd han på kaffe och frågade hur det hade gått med tåget.",
+      "Och i tisdags sa han: ”Efter i kväll vill du inte sälja.”",
+      "Det var inget hot. Han såg ut som när man har gömt en present."
+     ],
+     "min": "bruten",
+     "ger": 152
+    }
+   ],
+   "nastan": [
+    {
+     "pastaende": "otalt",
+     "bevis": [
+      325
+     ],
+     "replik": [
+      "Tre stycken, och alla är röda.",
+      "(Hon läser avsändarna.)",
+      "Det här har ingen sagt till mig. Men det är inte pappa och jag. Det är någon annan som är tyst."
+     ]
+    },
+    {
+     "pastaende": "otalt",
+     "bevis": [
+      109
+     ],
+     "replik": [
+      "Han klippte ur tidningar jämt. Jag fick recept med posten. Den här fick jag inte."
+     ]
+    },
+    {
+     "pastaende": "otalt",
+     "bevis": [
+      128
+     ],
+     "replik": [
+      "Sju glas.",
+      "(Hon räknar en gång till.)",
+      "Kan vi ta något annat en stund?"
+     ]
+    },
+    {
+     "pastaende": "ordning",
+     "bevis": [
+      227
+     ],
+     "replik": [
+      "Två sexor. Jag läste på springorna, inte på fästena. Man gör så när man har klackar."
+     ]
+    },
+    {
+     "pastaende": "tappade",
+     "bevis": [
+      227
+     ],
+     "replik": [
+      "Jag drog ut det svärd som satt i springa fyra. Vad som stod på fästet frågade jag inte."
+     ]
+    },
+    {
+     "pastaende": "ordning",
+     "bevis": [
+      238
+     ],
+     "replik": [
+      "Sixtens bockar. Han har gjort en för varje svärd. Jag gjorde ett svärd för varje bock. Längre än så tänkte ingen av oss."
+     ]
+    },
+    {
+     "pastaende": "nyckel",
+     "bevis": [
+      133
+     ],
+     "replik": [
+      "Man kan sälja ett hus man inte har nyckel till. Det var i alla fall vad de sa på Nordhotell.",
+      "(Hon tittar bort från bitarna.)"
+     ]
+    },
+    {
+     "pastaende": "ordning",
+     "bevis": [
+      117
+     ],
+     "replik": [
+      "(Hon läser lappen. Hon läser den en gång till.)",
+      "Det är Harriets handstil. Då är det Harriet som ska svara."
+     ]
+    },
+    {
+     "pastaende": "tappade",
+     "bevis": [
+      117
+     ],
+     "replik": [
+      "(Hon läser lappen. Hon läser den en gång till.)",
+      "Det är Harriets handstil. Då är det Harriet som ska svara."
+     ]
+    },
+    {
+     "pastaende": "otalt",
+     "bevis": [
+      117
+     ],
+     "replik": [
+      "(Hon läser lappen. Hon läser den en gång till.)",
+      "Det är Harriets handstil. Då är det Harriet som ska svara."
+     ]
+    },
+    {
+     "pastaende": "nyckel",
+     "bevis": [
+      117
+     ],
+     "replik": [
+      "(Hon läser lappen. Hon läser den en gång till.)",
+      "Det är Harriets handstil. Då är det Harriet som ska svara."
+     ]
+    },
+    {
+     "pastaende": "ordning",
+     "bevis": [
+      151
+     ],
+     "replik": [
+      "Har Harriet sagt det?",
+      "(Hon sitter tyst en stund.)",
+      "Han brukade blinka åt någon i publiken före ett nummer. Bara åt en. Jag undrar vem som fick den i tisdags."
+     ]
+    },
+    {
+     "pastaende": "tappade",
+     "bevis": [
+      151
+     ],
+     "replik": [
+      "Har Harriet sagt det?",
+      "(Hon sitter tyst en stund.)",
+      "Han brukade blinka åt någon i publiken före ett nummer. Bara åt en. Jag undrar vem som fick den i tisdags."
+     ]
+    },
+    {
+     "pastaende": "otalt",
+     "bevis": [
+      151
+     ],
+     "replik": [
+      "Har Harriet sagt det?",
+      "(Hon sitter tyst en stund.)",
+      "Han brukade blinka åt någon i publiken före ett nummer. Bara åt en. Jag undrar vem som fick den i tisdags."
+     ]
+    },
+    {
+     "pastaende": "nyckel",
+     "bevis": [
+      151
+     ],
+     "replik": [
+      "Har Harriet sagt det?",
+      "(Hon sitter tyst en stund.)",
+      "Han brukade blinka åt någon i publiken före ett nummer. Bara åt en. Jag undrar vem som fick den i tisdags."
+     ]
+    }
+   ],
+   "fel": [
+    "Ska jag tycka något om den?",
+    "Jag kan mäta den åt er. Mer kan jag inte hjälpa till med.",
+    "Ni lägger fram den så försiktigt. Var det meningen att jag skulle bli rädd?",
+    "Sådant låg det överallt när jag växte upp.",
+    "Nej. Men det var fint läst.",
+    "Fel ritning.",
+    "Jag har suttit på byggmöten med bättre underlag."
+   ],
+   "avbrott": "Jag går och köper något ur automaten. Ni kan titta på varandra så länge."
+  },
+  {
+   "person": "sixten",
+   "rubrik": "Första förhöret",
+   "inled": "(Sixten Rask kommer direkt från cellen. Han vickar på stolen, tar en servett ur fickan, viker den två gånger och lägger den under ena stolsbenet. Sedan sätter han sig.)",
+   "min": "spand",
+   "amnen": [
+    {
+     "id": "svarden",
+     "fraga": "Du lade fram svärden i tisdags. Berätta.",
+     "svar": [
+      "Halv åtta. Sju svärd på sammetskudden. Jag bockade av dem.",
+      "Så har jag gjort sedan 1983. Det har blivit rätt varje gång.",
+      "(Han tittar på sina händer.)",
+      "Nu säger ni att ett var vasst. Då måste jag väl ha tagit fel på svärden."
+     ],
+     "min": "spand",
+     "pastaende": {
+      "id": "tagitfel",
+      "text": "Då måste jag väl ha tagit fel på svärden."
+     }
+    },
+    {
+     "id": "skillnad",
+     "fraga": "Hur skiljer man dina svärd från de äkta?",
+     "svar": [
+      "Man tar i dem. Skär man sig är det ett äkta.",
+      "Mina är slöa. De äkta är från 1911 och hänger i min verkstad. Samma fästen, samma siffror. Det ska inte synas skillnad. Det var det som var jobbet.",
+      "Till verkstaden finns det en nyckel, och den har jag i byxfickan.",
+      "(Han känner efter.)",
+      "Hade."
+     ],
+     "min": "lugn",
+     "pastaende": {
+      "id": "ennyckel",
+      "text": "Det finns bara en nyckel till verkstaden."
+     }
+    },
+    {
+     "id": "kvallen",
+     "fraga": "Var var du 21.04, och vad hände sedan?",
+     "svar": [
+      "Vid pulten. Jag stod. Där finns ingen stol.",
+      "Vendela skrek och jag tände i salongen. Det ska man göra när någon skriker.",
+      "Sedan var vi i foajén, alla sex. Telefonen ringde två signaler. Harriet tog den. Fel nummer, sa hon."
+     ],
+     "min": "lugn"
+    },
+    {
+     "id": "sparken",
+     "fraga": "Du var uppsagd. Utan pension.",
+     "svar": [
+      "Från första februari. Han sa det i trappan. Med hatten på.",
+      "Fyrtiosju år. Jag frågade vad jag fick med mig hem. ”Minnena”, sa han.",
+      "Jag lagade klart gångjärnet jag höll på med. Sedan blev jag arg. Det sa jag åt honom."
+     ],
+     "min": "spand",
+     "pastaende": {
+      "id": "arg",
+      "text": "Jag sa åt honom att jag var arg."
+     }
+    },
+    {
+     "id": "hissen",
+     "fraga": "Golvet i skåpet är en gammal scenhiss. Fungerar den?",
+     "svar": [
+      "Ur bruk.",
+      "Det är det jag säger. Skriv det så.",
+      "(Han böjer sig ner och rättar till servetten.)"
+     ],
+     "min": "sluten"
+    },
+    {
+     "id": "talet",
+     "fraga": "Vad sa Folke före sista numret?",
+     "svar": [
+      "Han sa vecka fyrtiotre.",
+      "Vecka fyrtiotre är jag i skogen. Varje år. Det kan ni fråga älgen om.",
+      "Vad han skulle med den till vet jag inte. Jag hade sju svärd att hålla reda på."
+     ],
+     "min": "lugn",
+     "pastaende": {
+      "id": "skogen",
+      "text": "Vecka fyrtiotre är jag i skogen. Varje år."
+     }
+    },
+    {
+     "id": "folke",
+     "fraga": "Hur var Folke att arbeta åt?",
+     "svar": [
+      "”Kan man inte bara”, sa han. Om allting. Kan man inte bara såga av det. Kan man inte bara få det att sväva.",
+      "Han bar aldrig något själv. Inte en stol på fyrtiosju år.",
+      "Men han kom ner och sa tack. Varje kväll.",
+      "(Han snörvlar till och tittar upp i ventilationen.)",
+      "Det är torrt här inne."
+     ],
+     "min": "lugn"
+    },
+    {
+     "id": "andra",
+     "fraga": "Vem kan ha rört svärden, om det inte var du?",
+     "svar": [
+      "Nyckeln låg i byxfickan hela kvällen. Sedan ville Harriet ha den, och man säger inte nej till Harriet. Hon har gett mig stelkrampssprutor.",
+      "Resten får ni ta reda på. Jag är anhållen."
+     ],
+     "min": "sluten",
+     "efter": "sixten-a-klicket"
+    }
+   ],
+   "brott": [
+    {
+     "id": "sixten-a-klicket",
+     "pastaende": "tagitfel",
+     "bevis": [
+      153
+     ],
+     "replik": [
+      "(Han slutar vicka på stolen.)",
+      "Klickade? Sa hon att det klickade?",
+      "Klingan på mitt går in i fästet när det tar emot. Då klickar det. Ett äkta svärd klickar inte.",
+      "Om det klickade var det mitt. Mitt svärd kan inte döda en smörgås. Någon har haft det här bytet för sig efteråt eller före, men inte då.",
+      "Då var det rätt svärd som gick in.",
+      "(Han lutar sig tillbaka. Stolen håller.)",
+      "Jag bockade rätt."
+     ],
+     "min": "lugn",
+     "ger": 154
+    }
+   ],
+   "nastan": [
+    {
+     "pastaende": "tagitfel",
+     "bevis": [
+      238
+     ],
+     "replik": [
+      "Mina bockar. Sju stycken.",
+      "(Han räknar dem med pennan.)",
+      "Jag brukar inte bocka fel. Men jag brukar inte sitta här heller."
+     ]
+    },
+    {
+     "pastaende": "tagitfel",
+     "bevis": [
+      227
+     ],
+     "replik": [
+      "Fyra och sex. Det är samma pinne på var sin sida om femman. Den som har bråttom tar fel på dem.",
+      "Jag har aldrig bråttom."
+     ]
+    },
+    {
+     "pastaende": "tagitfel",
+     "bevis": [
+      214
+     ],
+     "replik": [
+      "Den har jag inte gjort. Hade jag gjort den hade den hållit tätt."
+     ]
+    },
+    {
+     "pastaende": "tagitfel",
+     "bevis": [
+      231
+     ],
+     "replik": [
+      "Det ska skuras med såpa. Har någon skurat?",
+      "(Han ser på er.)",
+      "Nej. Jag tänkte väl det."
+     ]
+    },
+    {
+     "pastaende": "ennyckel",
+     "bevis": [
+      306
+     ],
+     "replik": [
+      "Från verkstaden? Det går inte. Där var låst, och jag stod i foajén.",
+      "Då är det fel på tablån.",
+      "(Han kliar sig i skägget.)",
+      "Fast den har det aldrig varit fel på."
+     ]
+    },
+    {
+     "pastaende": "arg",
+     "bevis": [
+      325
+     ],
+     "replik": [
+      "Var det så illa.",
+      "(Han läser en i taget.)",
+      "Då ljög han inte om pengarna. Han brukade ljuga om pengarna."
+     ]
+    },
+    {
+     "pastaende": "arg",
+     "bevis": [
+      133
+     ],
+     "replik": [
+      "Ett hotell. Där är sängarna fastskruvade i väggen. De behöver ingen som jag."
+     ]
+    },
+    {
+     "pastaende": "skogen",
+     "bevis": [
+      312
+     ],
+     "replik": [
+      "Folke fyllde alltid år mitt i älgjakten. Jag åkte in, åt tårta och åkte ut igen. Jag hade kängorna på."
+     ]
+    },
+    {
+     "pastaende": "tagitfel",
+     "bevis": [
+      151
+     ],
+     "replik": [
+      "Levde?",
+      "(Han ser på er, en i taget.)",
+      "Vad är jag då anhållen för?"
+     ]
+    },
+    {
+     "pastaende": "ennyckel",
+     "bevis": [
+      151
+     ],
+     "replik": [
+      "Levde?",
+      "(Han ser på er, en i taget.)",
+      "Vad är jag då anhållen för?"
+     ]
+    },
+    {
+     "pastaende": "arg",
+     "bevis": [
+      151
+     ],
+     "replik": [
+      "Levde?",
+      "(Han ser på er, en i taget.)",
+      "Vad är jag då anhållen för?"
+     ]
+    },
+    {
+     "pastaende": "skogen",
+     "bevis": [
+      151
+     ],
+     "replik": [
+      "Levde?",
+      "(Han ser på er, en i taget.)",
+      "Vad är jag då anhållen för?"
+     ]
+    }
+   ],
+   "fel": [
+    "Det har jag inget att säga om.",
+    "Ni frågade en sak och visar en annan.",
+    "Lägg tillbaka det där ni tog det. Det är det första man lär sig.",
+    "Nej.",
+    "Jag har suttit sju timmar på ett älgpass och sett mer än så.",
+    "Är det ett prov? Jag gick ut verkstadsskolan 1973.",
+    "Jaha. Och nu väntar ni på att jag ska säga något. Det gör jag inte."
+   ],
+   "avbrott": "Nu vill jag tillbaka till cellen. Där är det ingen som visar mig saker."
+  },
+  {
+   "person": "bodil",
+   "rubrik": "Första förhöret",
+   "inled": "(Bodil Ahlin har med sig en kakburk och ställer den mitt på bordet. Hon räknar er, räknar kakorna och ser lättad ut.)",
+   "min": "lugn",
+   "amnen": [
+    {
+     "id": "kvallen",
+     "fraga": "Var satt du när det hände?",
+     "svar": [
+      "Första raden, plats fyra. Harriet på trean och Leo på femman. Hundrafyrtio platser minus tre är hundratrettiosju tomma.",
+      "Jag räknar när jag är nervös. Jag räknade svärden också. Sju in.",
+      "Sedan kom det rött, och då tappade jag räkningen."
+     ],
+     "min": "lugn"
+    },
+    {
+     "id": "telefonen",
+     "fraga": "Berätta om telefonen i foajén.",
+     "svar": [
+      "Vi var sex. Harriet, Sixten, Göran, Vendela, Leo och jag. Jag räknade två gånger, för vi skulle ju vara sju.",
+      "Den ringde två signaler och Harriet hann först. Fel nummer.",
+      "Tablån hade jag nollat 19.45. Alla åtta luckorna uppe. Det gör jag varje föreställningskväll, vad som än händer."
+     ],
+     "min": "lugn",
+     "pastaende": {
+      "id": "nollat",
+      "text": "Jag nollade tablån 19.45. Alla luckor var uppe."
+     }
+    },
+    {
+     "id": "kassan",
+     "fraga": "Hur är det med teaterns pengar?",
+     "svar": [
+      "Det går runt. Det har gått runt i trettioett år.",
+      "Kassan stämmer. Den stämmer alltid.",
+      "(Hon flyttar kakburken två centimeter.)",
+      "Ta en kaka."
+     ],
+     "min": "spand",
+     "pastaende": {
+      "id": "kassan",
+      "text": "Kassan stämmer. Den stämmer alltid."
+     }
+    },
+    {
+     "id": "talet",
+     "fraga": "Vad sa Folke före sista numret?",
+     "svar": [
+      "Något om en vecka. Han hade alltid något.",
+      "En gång höll han tal om en paraplyhylla. Elva minuter. Jag tog tid.",
+      "Den här gången satt jag mest och tänkte på bakelserna. Sju stycken, trettiotvå kronor styck."
+     ],
+     "min": "lugn"
+    },
+    {
+     "id": "vanligt",
+     "fraga": "Var något annorlunda den kvällen?",
+     "svar": [
+      "Tre saker. Ett: Folke betalade tillbaka en tjugolapp som han lånade 2019.",
+      "Två: han ville ha mig på första raden. Jag sitter annars vid dörren, ifall någon kommer sent.",
+      "Tre: han sa god natt till mig redan före föreställningen.",
+      "(Hon rättar till kedjan på glasögonen.)",
+      "Jag sa att han var lite tidig."
+     ],
+     "min": "lugn"
+    },
+    {
+     "id": "folke",
+     "fraga": "Hur var Folke som chef?",
+     "svar": [
+      "Han kom ihåg allas födelsedagar och ingens löner.",
+      "Han lovade mig löneförhöjning tjugosex gånger. Varje gång drog han en bukett ur rockärmen. Papper, men ändå.",
+      "Jag har tjugosex buketter. De står i badrummet. Man behöver inte vattna dem."
+     ],
+     "min": "lugn"
+    },
+    {
+     "id": "borgen",
+     "fraga": "Du har gått i borgen för teatern två gånger.",
+     "svar": [
+      "Två gånger, ja. Ingen bad mig. Det vill jag ha sagt.",
+      "Jag har sovit gott en natt av tre sedan dess. Det är trettiotre procent.",
+      "Det är bättre än beläggningen."
+     ],
+     "min": "spand",
+     "pastaende": {
+      "id": "borgen",
+      "text": "Ingen bad mig gå i borgen."
+     }
+    },
+    {
+     "id": "vannen",
+     "fraga": "Vem gav pengarna till taket?",
+     "svar": [
+      "Jag har haft en lista. Apotekaren, fru Hoffner på Strandgatan och två präster.",
+      "Alla har nekat. Den ena prästen nekade lite långsamt.",
+      "”En vän av teatern”, stod det. Fyrahundratusen jämnt. Vem har jämna pengar?"
+     ],
+     "min": "lugn",
+     "efter": "bodil-a-rakningar"
+    }
+   ],
+   "brott": [
+    {
+     "id": "bodil-a-rakningar",
+     "pastaende": "kassan",
+     "bevis": [
+      325
+     ],
+     "replik": [
+      "(Hon tar av sig läsglasögonen. De blir hängande i kedjan.)",
+      "Tre stycken. Ni har hittat tre. Det finns fler.",
+      "Teatern är pank. Jag har betalat själv. Först med semesterpengarna och sedan med resten.",
+      "Den enda gången det har varit lätt var 2013. Då kom det fyrahundratusen till taket från ingenstans.",
+      "Folke sa alltid att det ordnar sig. Och det gjorde det ju. Det var jag som ordnade det."
+     ],
+     "min": "bruten",
+     "ger": 155
+    }
+   ],
+   "nastan": [
+    {
+     "pastaende": "kassan",
+     "bevis": [
+      133
+     ],
+     "replik": [
+      "Nordhotell? Har Vendela skrivit på det där?",
+      "(Hon räknar på fingrarna, kommer till fyra och slutar.)",
+      "Det har inte med kassan att göra. Det har med allt annat att göra."
+     ]
+    },
+    {
+     "pastaende": "kassan",
+     "bevis": [
+      312
+     ],
+     "replik": [
+      "Folke sextioett år! Den tårtan bakade jag. Åtta ägg.",
+      "Äggen är bokförda, om det är det ni undrar."
+     ]
+    },
+    {
+     "pastaende": "kassan",
+     "bevis": [
+      109
+     ],
+     "replik": [
+      "Trettioen miljoner. Det är värmen i hundrafyra år. Jag räknade ut det när det stod i tidningen."
+     ]
+    },
+    {
+     "pastaende": "kassan",
+     "bevis": [
+      238
+     ],
+     "replik": [
+      "Sixtens bockar är väldigt fina. Så ska en bock se ut. Men de står i fel bok för mig."
+     ]
+    },
+    {
+     "pastaende": "nollat",
+     "bevis": [
+      306
+     ],
+     "replik": [
+      "Där är en nere. Verkstaden.",
+      "Den var uppe 19.45, det svär jag på. Och efter det ringde det bara en enda gång.",
+      "(Hon räknar något på fingrarna och får inte ihop det.)"
+     ]
+    },
+    {
+     "pastaende": "borgen",
+     "bevis": [
+      325
+     ],
+     "replik": [
+      "Ja, sådana får man när man går i borgen. Fast de där är ställda till teatern.",
+      "Fråga hellre om kassan. Nej, gör inte det."
+     ]
+    },
+    {
+     "pastaende": "borgen",
+     "bevis": [
+      128
+     ],
+     "replik": [
+      "Är det de fina glasen? De får bara diskas för hand.",
+      "Sju stycken.",
+      "(Hon räknar er igen, fast hon vet hur många ni är.)"
+     ]
+    },
+    {
+     "pastaende": "nollat",
+     "bevis": [
+      117
+     ],
+     "replik": [
+      "Det är Harriets handstil. Hon skrev alla sina recept så. Apoteket ringde varje gång."
+     ]
+    },
+    {
+     "pastaende": "kassan",
+     "bevis": [
+      117
+     ],
+     "replik": [
+      "Det är Harriets handstil. Hon skrev alla sina recept så. Apoteket ringde varje gång."
+     ]
+    },
+    {
+     "pastaende": "borgen",
+     "bevis": [
+      117
+     ],
+     "replik": [
+      "Det är Harriets handstil. Hon skrev alla sina recept så. Apoteket ringde varje gång."
+     ]
+    },
+    {
+     "pastaende": "nollat",
+     "bevis": [
+      151
+     ],
+     "replik": [
+      "Levde? Men då var vi ju sju hela tiden.",
+      "(Hon sätter på locket på kakburken och tar av det igen.)"
+     ]
+    },
+    {
+     "pastaende": "kassan",
+     "bevis": [
+      151
+     ],
+     "replik": [
+      "Levde? Men då var vi ju sju hela tiden.",
+      "(Hon sätter på locket på kakburken och tar av det igen.)"
+     ]
+    },
+    {
+     "pastaende": "borgen",
+     "bevis": [
+      151
+     ],
+     "replik": [
+      "Levde? Men då var vi ju sju hela tiden.",
+      "(Hon sätter på locket på kakburken och tar av det igen.)"
+     ]
+    }
+   ],
+   "fel": [
+    "Nej, den säger mig ingenting. Vill ni ha en kaka?",
+    "Är den inventarieförd? Jag ser ingen lapp.",
+    "Där kan jag inte hjälpa er. Jag kan hjälpa er med mycket annat.",
+    "Vänta, jag ska ta på mig glasögonen. Nej. Det blev inte bättre.",
+    "Jag har trettioett års kvitton hemma. Det där är inte ett av dem.",
+    "Oj. Ja. Nej.",
+    "Det får bli ett frågetecken i kanten. Jag har en hel spalt med sådana."
+   ],
+   "avbrott": "Nu tar vi paus i fem minuter. Jag räknar dem."
+  },
+  {
+   "person": "leo",
+   "rubrik": "Första förhöret",
+   "inled": "(Leo Vidal går runt bordet tills han hittar det bästa ljuset. Där ställer han sin stol.)",
+   "min": "lugn",
+   "amnen": [
+    {
+     "id": "kvallen",
+     "fraga": "Var var du när det hände?",
+     "svar": [
+      "På första raden. Jag var där för att hylla min mentor.",
+      "(Han låter meningen verka.)",
+      "Först trodde jag att det ingick. Jag tänkte att det var bättre än mitt.",
+      "Sedan såg jag Bodils ansikte. Jag satt kvar. Jag rörde varken skåpet eller svärden."
+     ],
+     "min": "lugn",
+     "pastaende": {
+      "id": "svarden",
+      "text": "Jag rörde varken skåpet eller svärden."
+     }
+    },
+    {
+     "id": "telefonen",
+     "fraga": "Du ringde 112 två gånger. Vad hände i foajén?",
+     "svar": [
+      "Första gången lät jag proffsig. Andra gången ville jag bara veta var de var.",
+      "Alla sex var där. Mitt i samtalet började den gamla telefonen på väggen ringa. Två signaler.",
+      "Doktorn tog den. Fel nummer. I tv hade det varit roligt."
+     ],
+     "min": "lugn"
+    },
+    {
+     "id": "talet",
+     "fraga": "Vad sa Folke före sista numret?",
+     "svar": [
+      "Han sa en vecka och ett årtal. Då blev de gamla tysta.",
+      "Jag läser publik för mitt uppehälle. Det var som när någon tappar ett glas.",
+      "Alla fyra. Bodil slutade till och med prassla. Vad det handlade om får ni fråga dem."
+     ],
+     "min": "lugn"
+    },
+    {
+     "id": "larare",
+     "fraga": "Du var Folkes elev. Varför blev ni osams?",
+     "svar": [
+      "2009 till 2012. Jag är honom evigt tacksam.",
+      "Sedan visade jag Tomma rummet i tv, och han ringde redaktionen. Han sa att numret var hans.",
+      "(Meningen därefter är inte inövad.)",
+      "Jag har gjort det trehundra gånger. Någon gång blir det väl mitt."
+     ],
+     "min": "spand"
+    },
+    {
+     "id": "inbjudan",
+     "fraga": "Varför var du bjuden? Det var ju bara de närmaste.",
+     "svar": [
+      "Han skickade ett kort. ”Kom och se hur det slutar.” Jag har det i plånboken.",
+      "Jag trodde att han ville be om ursäkt. Eller att jag skulle göra det. Jag hade förberett båda."
+     ],
+     "min": "lugn",
+     "pastaende": {
+      "id": "bjuden",
+      "text": "Folke bjöd in mig själv."
+     }
+    },
+    {
+     "id": "namnet",
+     "fraga": "Du heter egentligen Lars Viklund.",
+     "svar": [
+      "Det står i passet. Låt det gärna stå där.",
+      "Lasse Viklund kan byta däck på en bil. Han kan inte sväva.",
+      "Folke kallade mig Lasse inför hela första raden. Den bestod av tre personer. Jag var en av dem."
+     ],
+     "min": "spand"
+    },
+    {
+     "id": "logen",
+     "fraga": "Var du inne i Folkes loge i tisdags?",
+     "svar": [
+      "I logen? Nej. Vi hälsade i foajén. Han klappade mig på kinden inför alla. Mycket värdigt.",
+      "Jag har aldrig varit inne i logen. Inte den kvällen.",
+      "(Han snurrar på ringen i örat.)"
+     ],
+     "min": "spand",
+     "pastaende": {
+      "id": "logen",
+      "text": "Jag har aldrig varit inne i logen. Inte den kvällen."
+     }
+    },
+    {
+     "id": "boken",
+     "fraga": "Vi visade dig en tom plats på en hylla. Vi sa aldrig att det var en bok.",
+     "svar": [
+      "(Han ler. Det slutar lite för tidigt.)",
+      "Det är en bokhylla.",
+      "Vad skulle det ha varit? En häst?"
+     ],
+     "min": "sluten",
+     "efter": "leo-a-hyllan"
+    }
+   ],
+   "brott": [
+    {
+     "id": "leo-a-hyllan",
+     "pastaende": "logen",
+     "bevis": [
+      122
+     ],
+     "replik": [
+      "(Han tittar på luckan i hyllan. Han tittar lite för länge.)",
+      "Jaha. Den.",
+      "Då har någon lånat en bok. Det gör man av bibliotek också."
+     ],
+     "min": "sluten"
+    }
+   ],
+   "nastan": [
+    {
+     "pastaende": "logen",
+     "bevis": [
+      117
+     ],
+     "replik": [
+      "Lådan med de fyra ringarna? Den försökte jag få upp i tre år.",
+      "(Han glömmer rösten.)",
+      "Har ni fått upp den?"
+     ]
+    },
+    {
+     "pastaende": "logen",
+     "bevis": [
+      128
+     ],
+     "replik": [
+      "Sju glas. Då hade han räknat med mig.",
+      "(Han flyttar sig ut ur det bästa ljuset utan att märka det.)"
+     ]
+    },
+    {
+     "pastaende": "logen",
+     "bevis": [
+      133
+     ],
+     "replik": [
+      "Ur papperskorgen? Så djupt har jag aldrig sjunkit. Det har jag folk till."
+     ]
+    },
+    {
+     "pastaende": "logen",
+     "bevis": [
+      109
+     ],
+     "replik": [
+      "Vid spegeln brukade han ha sina recensioner. Aldrig mina."
+     ]
+    },
+    {
+     "pastaende": "svarden",
+     "bevis": [
+      227
+     ],
+     "replik": [
+      "Två sexor? Hos mig hade någon fått sparken för det.",
+      "(Han hör vad han säger.)",
+      "Förlåt. Det var inte snyggt."
+     ]
+    },
+    {
+     "pastaende": "svarden",
+     "bevis": [
+      122
+     ],
+     "replik": [
+      "Det där är en hylla. Fråga om hyllan när ni pratar om hyllan.",
+      "Nej, förresten. Gör inte det."
+     ]
+    },
+    {
+     "pastaende": "bjuden",
+     "bevis": [
+      128
+     ],
+     "replik": [
+      "Där ser ni. Sju glas. Han hade tänkt på mig.",
+      "(Det låter mer som en fråga.)"
+     ]
+    },
+    {
+     "pastaende": "svarden",
+     "bevis": [
+      151
+     ],
+     "replik": [
+      "Va?",
+      "(Han harklar sig och hittar inte tillbaka till rösten.)",
+      "Har hon sagt det? Då är det det bästa numret jag har sett."
+     ]
+    },
+    {
+     "pastaende": "bjuden",
+     "bevis": [
+      151
+     ],
+     "replik": [
+      "Va?",
+      "(Han harklar sig och hittar inte tillbaka till rösten.)",
+      "Har hon sagt det? Då är det det bästa numret jag har sett."
+     ]
+    },
+    {
+     "pastaende": "logen",
+     "bevis": [
+      151
+     ],
+     "replik": [
+      "Va?",
+      "(Han harklar sig och hittar inte tillbaka till rösten.)",
+      "Har hon sagt det? Då är det det bästa numret jag har sett."
+     ]
+    }
+   ],
+   "fel": [
+    "Snyggt framlagt. Men jag ser inte poängen.",
+    "Där tappade ni publiken.",
+    "Jag har en kommentar färdig till pressen. Den handlar inte om det där.",
+    "Om ni väntar på en reaktion så var det här den.",
+    "Ett tips från branschen: visa aldrig kortet förrän ni vet vilket det är.",
+    "Kan vi ta om det? Från er fråga.",
+    "Är det allt? Jag är van vid trumvirvel."
+   ],
+   "avbrott": "Vi bryter där. Det brukar min agent säga, men i dag får jag göra det själv."
+  },
+  {
+   "person": "goran",
+   "rubrik": "Första förhöret",
+   "inled": "(Göran Palm rättar till flugan, sätter sig och drar in stolen en bit för långt. Han skjuter ut den igen.)",
+   "min": "lugn",
+   "amnen": [
+    {
+     "id": "kvallen",
+     "fraga": "Var satt du när det hände?",
+     "svar": [
+      "Vid scenpianot. Jag spelade in svärdsnumret. Ett ackord för varje svärd, så att publiken vet när den ska bli orolig.",
+      "Vi hade tre i publiken. De var oroliga redan vid tvåan.",
+      "När Vendela skrek reste jag mig mitt i ett septimackord. Det hänger väl kvar där än."
+     ],
+     "min": "lugn",
+     "pastaende": {
+      "id": "scenen",
+      "text": "Jag satt vid scenpianot tills Vendela skrek."
+     }
+    },
+    {
+     "id": "telefonen",
+     "fraga": "Vad minns du från foajén efteråt?",
+     "svar": [
+      "Alla sex, en soffa och ingen som ville sätta sig först.",
+      "Så ringde telefonen. Två signaler, mitt emellan två toner. Den har retat mig i fyrtiofem år.",
+      "Harriet svarade och sa att det var fel nummer. Det kändes som en sammanfattning."
+     ],
+     "min": "lugn",
+     "pastaende": {
+      "id": "foajen",
+      "text": "Vi var i foajén alla sex när telefonen ringde."
+     }
+    },
+    {
+     "id": "talet",
+     "fraga": "Vad sa Folke före sista numret?",
+     "svar": [
+      "Han var inne på någon vecka. Folkes tal var som preludier. Man satt och väntade på att stycket skulle börja.",
+      "Jag väntade på min insats. Den kom aldrig där vi hade repeterat den."
+     ],
+     "min": "lugn"
+    },
+    {
+     "id": "folke",
+     "fraga": "Hur var Folke när ni inte stod på scenen?",
+     "svar": [
+      "Likadan, men med smörgås.",
+      "Vi åt och grälade om tempo. Han ville spela kort, men vem spelar kort med en trollkarl? Vi spelade aldrig om pengar här.",
+      "Fyrtiofem år. Mitt äktenskap höll i sex, och hon spelade rent.",
+      "(Han ler, och sedan tittar han ner i bordet.)",
+      "Han kom alltid in en takt för tidigt. Jag vet inte vem jag ska skylla på nu."
+     ],
+     "min": "lugn",
+     "pastaende": {
+      "id": "pengar",
+      "text": "Vi spelade aldrig om pengar här."
+     }
+    },
+    {
+     "id": "handen",
+     "fraga": "Det står ”åtta och ett halvt finger” i programbladet.",
+     "svar": [
+      "En scenlucka, 1994. Den vann.",
+      "Ringfingret och lillfingret på vänster hand har stått i givakt sedan dess. De är artiga men gör ingen nytta.",
+      "Folke skickade blommor till sjukhuset. Kortet var ställt till tummen."
+     ],
+     "min": "lugn"
+    },
+    {
+     "id": "huset",
+     "fraga": "Du köpte hus vid havet 2012. På en kapellmästarlön?",
+     "svar": [
+      "På en mosters. Ragnhild i Winnipeg. Jag hade träffat henne två gånger, och hon hade tyckt om den ena.",
+      "Det är ett bra hus. Det regnar in på två ställen, så man slipper känna sig förmögen."
+     ],
+     "min": "spand"
+    },
+    {
+     "id": "teatern",
+     "fraga": "Hur väl känner du teatern?",
+     "svar": [
+      "Scenen, foajén och kylskåpet i pentryt. Där går min gräns.",
+      "Under scenen? Där har jag inte varit på trettio år. Det drar och Sixten bits."
+     ],
+     "min": "lugn"
+    },
+    {
+     "id": "tipset",
+     "fraga": "Vilka var med och tippade?",
+     "svar": [
+      "Folke, Harriet, Sixten, Bodil och jag. En rad i veckan, och vi turades om att gå med den.",
+      "Vi hade inget system, och det höll vi oss till.",
+      "Det är väl tio år sedan vi slutade. Vi glömde bort det en vecka, och ingen saknade det."
+     ],
+     "min": "lugn",
+     "efter": "goran-a-fotot"
+    }
+   ],
+   "brott": [
+    {
+     "id": "goran-a-fotot",
+     "pastaende": "pengar",
+     "bevis": [
+      312
+     ],
+     "replik": [
+      "(Han håller fotot på armlängds avstånd.)",
+      "Titta, Bodils tårta. Så unga vi är.",
+      "Jaså, tipset. Vi vann en gång trehundratolv kronor och köpte räkor.",
+      "Det räknas inte som pengar. Det räknas som räkor."
+     ],
+     "min": "lugn"
+    }
+   ],
+   "nastan": [
+    {
+     "pastaende": "pengar",
+     "bevis": [
+      109
+     ],
+     "replik": [
+      "Trettioen miljoner. Hela stan gick och sneglade på varandra den hösten. Frisören hade det värst, hon hade just köpt ny bil."
+     ]
+    },
+    {
+     "pastaende": "pengar",
+     "bevis": [
+      325
+     ],
+     "replik": [
+      "Där ser ni. Vi hade inga att spela om."
+     ]
+    },
+    {
+     "pastaende": "pengar",
+     "bevis": [
+      155
+     ],
+     "replik": [
+      "En vän av teatern. Tänk att vi hade en. På tisdagarna var det svårt att se det."
+     ]
+    },
+    {
+     "pastaende": "foajen",
+     "bevis": [
+      306
+     ],
+     "replik": [
+      "Från verkstaden? Men vi stod ju där allihop. Då har ingen ringt.",
+      "(Han lyssnar på det han just har sagt.)",
+      "Fråga Bodil. Hon har ordning på luckorna."
+     ]
+    },
+    {
+     "pastaende": "foajen",
+     "bevis": [
+      109
+     ],
+     "replik": [
+      "Fel sorts tidning. Den telefonen har aldrig ringt med goda nyheter."
+     ]
+    },
+    {
+     "pastaende": "scenen",
+     "bevis": [
+      238
+     ],
+     "replik": [
+      "Sixtens bockar. Han bockar av allting. En gång bockade han av mig."
+     ]
+    },
+    {
+     "pastaende": "scenen",
+     "bevis": [
+      214
+     ],
+     "replik": [
+      "Vad är det där? Nej, säg inte. Jag har delat garderob med trollkarlar i fyrtiofem år. Man lär sig att inte fråga."
+     ]
+    },
+    {
+     "pastaende": "scenen",
+     "bevis": [
+      128
+     ],
+     "replik": [
+      "Sju glas? Han sa inget om champagne. Då hade jag spelat fortare.",
+      "(Han skrattar och slutar.)"
+     ]
+    },
+    {
+     "pastaende": "scenen",
+     "bevis": [
+      151
+     ],
+     "replik": [
+      "Levde?",
+      "(Han tittar på er, på papperet och på er igen.)",
+      "Det är inte roligt. Och jag är den som brukar säga sådant."
+     ]
+    },
+    {
+     "pastaende": "foajen",
+     "bevis": [
+      151
+     ],
+     "replik": [
+      "Levde?",
+      "(Han tittar på er, på papperet och på er igen.)",
+      "Det är inte roligt. Och jag är den som brukar säga sådant."
+     ]
+    },
+    {
+     "pastaende": "pengar",
+     "bevis": [
+      151
+     ],
+     "replik": [
+      "Levde?",
+      "(Han tittar på er, på papperet och på er igen.)",
+      "Det är inte roligt. Och jag är den som brukar säga sådant."
+     ]
+    }
+   ],
+   "fel": [
+    "Fin. Vad gör den?",
+    "Där hör jag ingen melodi.",
+    "Vill ni att jag säger något, eller räcker det att jag ser besvärad ut?",
+    "Allt jag vet om bevis är att de brukar komma i tredje akten.",
+    "Fel tangent. Det händer mig dagligen.",
+    "Nej. Men ni håller den mycket fint.",
+    "Får jag gissa vad det är? Nej? Synd."
+   ],
+   "avbrott": "Kan vi ta paus? Till och med Wagner har paus."
+  }
+ ]
+}
