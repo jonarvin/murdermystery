@@ -1,0 +1,197 @@
+{
+ "delar": [
+  {
+   "namn": "Kuvert A, teatern och de första förhören",
+   "problem": [
+    {
+     "id": "a-start",
+     "rubrik": "Var börjar vi?",
+     "steg": [
+      "Dela upp er enligt brevet (A01): scenen, foajén, logen och handlingarna. Läs upp varje beslagsnummer så att alla får samma saker.",
+      "När rummen är genomgångna samlas ni kring en telefon och håller förhören. Ställ alla frågor till en person innan ni lägger fram bevis.",
+      "En fråga räcker för kuvert A: Stämmer det som alla såg klockan 21.04?"
+     ]
+    },
+    {
+     "id": "a-ladan",
+     "rubrik": "Lådan i logen",
+     "steg": [
+      "På locket står det var man ska börja. Resten av ordningen står på ett annat ställe. Fråga den som har handlingarna.",
+      "Teaterns valspråk finns i programbladet (A06). Det går runt i en ring.",
+      "Börja med ägget och följ valspråket ett varv.",
+      "Ägg, fågel, eld, aska."
+     ]
+    },
+    {
+     "id": "a-rott",
+     "rubrik": "Det röda på scenen",
+     "steg": [
+      "Två dygn är lång tid för blod. Känn efter på scengolvet och titta i skåpets hörn.",
+      "Det är klibbigt och luktar sött, och i skåpet ligger en sprucken blåsa. Fråga Vendela hur svärden kändes.",
+      "Fyran klickade som den skulle. Pröva det mot Sixten: om det klickade var svärdet ofarligt (154). Vad var det då ni såg rinna?",
+      "Det var teaterblod. Det som hände 21.04 var ett nummer."
+     ]
+    },
+    {
+     "id": "a-tablan",
+     "rubrik": "Telefonen som ringde",
+     "steg": [
+      "I foajén finns en tavla som visar varifrån det senast ringde. Jämför med larmloggen (A02).",
+      "Det ringde från verkstaden 21.12. Var var alla sex då? Fråga dem, och läs vad Leo Vidal säger till larmcentralen.",
+      "Alla sex satt i foajén. Huset var låst. Vem finns då kvar som kan ha ringt?",
+      "Folke Mirander. Han levde."
+     ]
+    },
+    {
+     "id": "a-harriet",
+     "rubrik": "Harriet",
+     "steg": [
+      "Hon var den enda som kände på honom. Vad har ni som säger något annat?",
+      "Lådan i logen innehåller en lapp i hennes handstil. Lägg fram den när hon säger att han var död.",
+      "Lägg fram 117 mot ”Jag kände på halsen. Han var död.” Då berättar hon att hon var med på det."
+     ]
+    },
+    {
+     "id": "a-kod",
+     "rubrik": "Koden till kuvert B",
+     "steg": [
+      "Portalen frågar efter ett namn. Det är inte någon av de sex.",
+      "Se ledtråden om telefonen som ringde.",
+      "Skriv FOLKE."
+     ]
+    }
+   ]
+  },
+  {
+   "namn": "Kuvert B och verkstaden",
+   "problem": [
+    {
+     "id": "b-start",
+     "rubrik": "Vad är frågan nu?",
+     "steg": [
+      "Han levde 21.12 och var död när polisen kom. Någon var hos honom däremellan. Ta reda på var och när.",
+      "Gå ner i verkstaden, ett nytt rum på brottsplatsen. Titta i garderoben i foajén en gång till. Håll sedan förhören på nytt.",
+      "Skriv upp de sex och var de säger att de var mellan 21.12 och 21.36 (B04). Pröva en uppgift i taget."
+     ]
+    },
+    {
+     "id": "b-var",
+     "rubrik": "Var dog han?",
+     "steg": [
+      "Det var ont om blod i skåpet (B03). Var finns resten?",
+      "Någon har strött nytt sågspån på verkstadens golv. Sopa undan det. Titta också på svärden i stället.",
+      "Trollerisvärdet från numret hänger på fel krok, kladdigt. Det äkta svärdet fanns i skåpet. Bytet gjordes i verkstaden, efter numret.",
+      "Han dog i verkstaden under scenen och hissades upp igen."
+     ]
+    },
+    {
+     "id": "b-hissen",
+     "rubrik": "Hissen",
+     "steg": [
+      "Läs skylten vid veven. Åt vilket håll går hissen utan hjälp?",
+      "Plattformen är uppe, och upp måste någon veva nerifrån. Den personen stod alltså kvar i verkstaden.",
+      "Dörren var låst utifrån och Harriet hade nyckeln (B06). Hur kom personen ut? Titta efter något på golvet vid kulisserna."
+     ]
+    },
+    {
+     "id": "b-harriet",
+     "rubrik": "Harriet igen",
+     "steg": [
+      "Labbet har hittat ett skoavtryck (B02). Numret står på handlingen. För in det.",
+      "Hon säger att hon aldrig gick tillbaka. Lägg fram 441.",
+      "Hon gick in 21.36, och då var han redan död. Jämför med vem som såg henne tidigare: Vendela, hela samtalet 21.21–21.27."
+     ]
+    },
+    {
+     "id": "b-leo",
+     "rubrik": "Leo Vidal",
+     "steg": [
+      "Han säger att han mådde illa på toaletten. Vad saknas i logen, och vad finns i hans rock?",
+      "Svarta boken ligger i rockfodret i foajéns garderob. Lägg fram 418.",
+      "Han var i logen och hörde något skramla under golvet 21.26. Han lämnar också en sida ur boken (453). Den behöver ni."
+     ]
+    },
+    {
+     "id": "b-las",
+     "rubrik": "Kortlåset",
+     "steg": [
+      "Skjut undan kulissen i verkstaden. Vad ska skivorna visa? Leo har något som hjälper er.",
+      "”Min bästa hand, så som publiken ser den.” Var i huset har publiken sett Mirandos hand?",
+      "Affischen i foajén. Läs korten från vänster: spader ess, hjärter sju, ruter kung, hjärter tre.",
+      "Spader, hjärter, ruter, hjärter."
+     ]
+    },
+    {
+     "id": "b-kod",
+     "rubrik": "Koden till kuvert C",
+     "steg": [
+      "Ordet står på en vägg som polisen inte har sett.",
+      "Öppna kortlåset i verkstaden och läs väggen innanför.",
+      "SIMSALABIM."
+     ]
+    },
+    {
+     "id": "b-parm",
+     "rubrik": "Tipspärmen",
+     "steg": [
+      "Läs talet bakom draperiet (532). Jämför klippet i logen med fotot i foajén.",
+      "Vännernas rad vann 31 400 000 kronor vecka 43 år 2011. Någon har rivit ut just den sidan.",
+      "Turordningen pekar på Sixten. Men vad gör Sixten vecka 43 varje år? Det sa han i första förhöret. Sidan finns kvar i huset, men inte i verkstaden."
+     ]
+    }
+   ]
+  },
+  {
+   "namn": "Kuvert C och Spegelsalongen",
+   "problem": [
+    {
+     "id": "c-start",
+     "rubrik": "Vad är nytt?",
+     "steg": [
+      "Gången från verkstaden slutar någonstans. Gå till Spegelsalongen, ett nytt rum på brottsplatsen.",
+      "Vem befann sig i det rummet 21.15–21.34? Och hur vet ni det?",
+      "Alla hörde musik. Ingen såg vem som spelade. Titta noga på pianot."
+     ]
+    },
+    {
+     "id": "c-pianot",
+     "rubrik": "Pianot",
+     "steg": [
+      "Skjut undan luckan ovanför tangenterna.",
+      "Slå på strömbrytaren. Läs fakturan (C03).",
+      "Pianot spelar själv. Rullen är 19 minuter lång, precis som musiken den kvällen.",
+      "Tänk på mellandelen som Vendela berättade om (förhör 2). Vem spelade in rullen, och när? Och vad står det om hans hand i programbladet (A06)?"
+     ]
+    },
+    {
+     "id": "c-sidan",
+     "rubrik": "Sidan som saknas",
+     "steg": [
+      "Den togs i verkstaden och har inte lämnat huset. Var skulle ni gömma ett hopvikt papper i Spegelsalongen?",
+      "En av askarna på hyllan har ingen rulle, för den sitter i pianot.",
+      "Öppna asken till Mirandos vals. Vecka 43 är signerad G.P. för Sixten, som var på älgjakt."
+     ]
+    },
+    {
+     "id": "c-goran",
+     "rubrik": "Det sista förhöret",
+     "steg": [
+      "Göran Palm säger fyra saker som ni kan pröva. Ni har ett bevis mot var och en.",
+      "Pianot (604), affischen (632), sidan (611) och sågspånet (625).",
+      "604 mot att han satt vid pianot, 632 mot gången, 611 mot att de aldrig vann, 625 mot att han inte har varit där nere."
+     ]
+    },
+    {
+     "id": "c-atal",
+     "rubrik": "Åtalet",
+     "steg": [
+      "Ni behöver veta vem, vad som hände 21.04, var han dog, varför alibit höll och varför han dog.",
+      "Ordna det i tid: ett låtsat dödsfall, två signaler, någon genom spegeln, hissen upp.",
+      "Folke iscensatte sin död. Han dog i verkstaden. Musiken kom från ett självspelande piano. Han kände till vinsten som någon tigit om.",
+      "Göran Palm."
+     ]
+    }
+   ]
+  }
+ ]
+}
