@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Brottsplatsen – Fallet Mirando</title>
+<link rel="stylesheet" href="../lib/fonts.css">
+<link rel="stylesheet" href="../lib/varld.css">
+<link rel="stylesheet" href="plats.css">
+</head>
+<body>
+<main id="vy" aria-label="Rummet">
+  <canvas id="duk" tabindex="0" aria-label="Rummet i 360 grader. Dra eller använd piltangenterna för att se er om."></canvas>
+  <div id="markor"></div>
+  <p id="laddar" role="status">Tänder ljuset …</p>
+</main>
+<header class="topp"><a class="x" href="../index.html" aria-label="Till utredningsportalen">‹</a><h1 id="rumnamn">Brottsplatsen</h1><button id="rumknapp" class="kn tyst">Rum</button></header>
+<footer class="bott"><button class="kn tyst" id="listknapp"><span id="sett"></span></button><button class="kn" data-beslag>Beslag <b data-antal>0</b></button></footer>
+<div class="ark" id="rumlista" role="dialog" aria-label="Välj rum" hidden></div>
+<div class="ark" id="saker" role="dialog" aria-label="Saker i rummet" hidden></div>
+<section class="nara" id="nara" role="dialog" aria-modal="true" aria-label="Närbild" hidden></section>
+<script src="../lib/lock.js"></script>
+<script src="../data/fall.js"></script>
+<script src="../lib/varld.js"></script>
+<script src="apparater.js"></script>
+<script src="plats.js"></script>
+</body>
+</html>
