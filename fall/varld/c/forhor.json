@@ -350,7 +350,8 @@
      "replik": [
       "Den delen är struken sedan 1994.",
       "(Han hör vad han säger och ser på sin vänstra hand.)",
-      "Det blev en stämningsfull kväll. Man sträcker sig längre då."
+      "Det blev en stämningsfull kväll. Man sträcker sig längre då.",
+      "Vem skulle annars ha spelat? Det satt ju ingen annan där."
      ]
     },
     {
@@ -612,6 +613,15 @@
       "Nu säger den mig något.",
       "(Fråga honom om vecka 43 en gång till.)"
      ]
+    },
+    {
+     "pastaende": "teg",
+     "bevis": [
+      454
+     ],
+     "replik": [
+      "Där står att jag har lovat. Det är samma sak som jag säger nu."
+     ]
     }
    ],
    "fel": [
@@ -726,7 +736,7 @@
      "id": "valsen",
      "fraga": "Du låg i soffan och lyssnade på valsen. Vad hörde du?",
      "svar": [
-      "Hela. Från första takten till sista. Mellandelen också, den som räcker ända in i väggen.",
+      "Nästan hela. I garderoben hörde jag mest Boije. Sedan lade jag mig i soffan igen, och då kom mellandelen, den som räcker ända in i väggen.",
       "(Hon tystnar. Det tar tid.)",
       "Den har jag inte hört sedan jag var tolv. Sedan fick Göran luckan över handen, och de strök den. Man når inte greppen med stela fingrar. Det har han förklarat för mig själv.",
       "(Hon lägger ner pennan hon håller i.)",
@@ -777,6 +787,15 @@
       "Spelar det själv?",
       "(Hon sitter alldeles stilla.)",
       "Får jag höra?"
+     ]
+    },
+    {
+     "pastaende": "a:nyckel",
+     "bevis": [
+      618
+     ],
+     "replik": [
+      "En dörr utan nyckel. Och jag som bad i sex år."
      ]
     }
    ],
@@ -934,6 +953,16 @@
       "Fyrahundratusen jämnt.",
       "(Hon börjar räkna på något och slutar.)",
       "Kan jag få ett glas vatten?"
+     ]
+    },
+    {
+     "pastaende": "mejlet",
+     "bevis": [
+      325,
+      456
+     ],
+     "replik": [
+      "De tre räkningarna, ja. Dem har jag lagt ut nu. Kvittona ligger i datumordning."
      ]
     }
    ],

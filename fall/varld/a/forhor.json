@@ -838,6 +838,15 @@
       "(Han ser på er, en i taget.)",
       "Vad är jag då anhållen för?"
      ]
+    },
+    {
+     "pastaende": "skogen",
+     "bevis": [
+      109
+     ],
+     "replik": [
+      "Trettioen miljoner. Vad gör man med det? Jag har redan en såg."
+     ]
     }
    ],
    "fel": [
@@ -1148,7 +1157,7 @@
      "id": "talet",
      "fraga": "Vad sa Folke före sista numret?",
      "svar": [
-      "Han sa en vecka och ett årtal. Då blev de gamla tysta.",
+      "Han sa en vecka, ett årtal och trettioen miljoner. Då blev de gamla tysta.",
       "Jag läser publik för mitt uppehälle. Det var som när någon tappar ett glas.",
       "Alla fyra. Bodil slutade till och med prassla. Vad det handlade om får ni fråga dem."
      ],

@@ -137,7 +137,7 @@ Det **röda sågspånet** färgas av Sixten i verkstaden (till manegenumret) och
 |---|---|---|---|
 | Lådan i logen | ägg, fågel, eld, aska (fyra vridringar, åtta symboler: ägg, fågel, eld, aska, måne, hand, öga, nyckel) | På locket: "Börja med ägget." Teaterns valspråk i programmet (A06): "Fågeln blir eld. Elden blir aska. Askan blir ägg. Ägget blir fågel." | Harriets lapp |
 | Kuvert B | FOLKE (även MIRANDO, MIRANDER, FOLKE MIRANDER) | "Vem ringde till foajén klockan 21.12?" | Kuvert B, verkstaden, förhör omgång 2 |
-| Kortlåset i verkstaden | spader, hjärter, ruter, hjärter | Svarta boken (Leos genombrott): "Gången: min bästa hand, så som publiken ser den, från vänster." Affischen från 1979 i foajén: Mirando håller fyra kort: spader ess, hjärter sju, ruter kung, hjärter tre | Gången, och ordet på dess vägg |
+| Kortlåset i verkstaden | hjärter, ruter, hjärter, spader | Svarta boken (Leos genombrott): "Gången: min bästa hand, från vänster. MIN vänster. Publiken får gärna läsa den baklänges." Affischen från 1979 i foajén: Mirando håller fyra kort: spader ess, hjärter sju, ruter kung, hjärter tre | Gången, och ordet på dess vägg |
 | Kuvert C | SIMSALABIM | Skrivet på väggen innanför kortlåset: "Lösenordet är simsalabim. Abrakadabra är för amatörer. F.M. 1988" | Kuvert C, Spegelsalongen, förhör omgång 3 |
 
 ## Brottsplatsen (rum, punkter, beslag)
@@ -275,7 +275,7 @@ Tre omgångar. Se `mallar/KONTRAKT.md` för formatet. **p** = påstående som g�
 | Vem | Påstående | Bevis | Genombrott ger |
 |---|---|---|---|
 | Harriet | "Jag gick aldrig tillbaka in till honom." | 441 Skoavtrycket (ur B02) | **451 21.36.** Hon gick in 21.36 för att hämta honom. Han satt i skåpet, död på riktigt. Hon trodde att hon hade missat något när hon kände på halsen |
-| Leo | "Jag låg på toaletten och mådde illa." | 418 Svarta boken | **452 Något skramlade.** Han var i logen 21.17–21.33. "Det skramlade under golvet. Som ett ankarspel. Klockan på väggen var tjugosex minuter över nio." Han lämnar också sidan ur boken: **453 Sidan om gången**: "Gången: min bästa hand, så som publiken ser den, från vänster." |
+| Leo | "Jag låg på toaletten och mådde illa." | 418 Svarta boken | **452 Något skramlade.** Han var i logen 21.17–21.33. "Det skramlade under golvet. Som ett ankarspel. Klockan på väggen var tjugosex minuter över nio." Han lämnar också sidan ur boken: **453 Sidan om gången**: "Gången: min bästa hand, från vänster. MIN vänster. Publiken får gärna läsa den baklänges." |
 | Sixten | "En dörr. Det finns en dörr till min verkstad." | 540 Skrapmärket eller 503 Veven | **454 Jag har lovat.** "Folke och jag lagade något där nere 1988. Jag har lovat att inte säga vad." Vart den leder säger han inte: "Den går dit den går." |
 | Vendela | "Jag pratade med en kollega." | 442 Samtalslistan (ur B05) | **455 Uppsagt.** Hon ringde Boije och sa upp avtalet. Hon såg Harriet i soffan hela samtalet |
 | Bodil | "Lite papper, bara." | 325 Räkningarna | **456 Under mattan.** Hon gömde räkningarna så att Vendela skulle slippa dem |
@@ -323,3 +323,8 @@ Folke: Dancing Script. Harriet: Homemade Apple. Sixten: Permanent Marker. Bodil:
 - Scenhissen är inte låst. Spaken visar bara läget. En spärr håller den uppe.
 - Fotot 312 låg i en kartong tills Folke hittade det hösten 2026.
 - Tipset pågick 2003–2016, fjorton år, back drygt sjuttontusen.
+- Kortlåset läses från Folkes håll: hjärter, ruter, hjärter, spader. Bladet (453) behövs alltså.
+- Harriet skulle gå ner 21.35 och veva upp Folke. Hon gick först in på scenen 21.36 för att tända. Då satt han redan i skåpet, och hon förstod att någon i foajén hade vevat.
+- Sticket: Folke hade börjat gå, hörde svärdet lyftas ner och vände sig om. Göran knäppte kavajen över skjortan. Sidan 611 skulle han elda upp senare, men rummet blev förseglat.
+- Vendela hörde mellandelen när hon var tillbaka i soffan, från ca 21.27.
+- Nycklarna räckte Harriet till patrullen 21.52.
