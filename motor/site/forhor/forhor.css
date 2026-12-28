@@ -3,7 +3,7 @@ body{background:#10151d}
 .ftopp .x,.fbar .x{display:grid;place-items:center;color:#f2ece0;text-decoration:none;font-size:30px;line-height:1}
 .hur{max-width:640px;margin:4px auto 16px;padding:0 16px;color:#d2cab9}
 #folk{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;padding:0 14px 40px;max-width:1000px;margin:0 auto}
-.pers{position:relative;border:0;padding:0;background:#1f2632;border-radius:3px;overflow:hidden;text-align:left}
+.pers{position:relative;display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;border:0;padding:0;background:#1f2632;border-radius:3px;overflow:hidden;text-align:left}
 .pers img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}.pers:hover img{filter:brightness(1.12)}
 .pers span{display:block;padding:10px 12px 12px}.pers b{display:block;font:700 19px/1.2 Oswald,sans-serif}.pers small{display:block;color:#c9c1b0;font-size:14px;line-height:1.35;margin-top:3px}.pers em{display:block;font-style:normal;color:#e2b13c;font-size:14px;font-weight:700;margin-top:6px}
 #rum{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
