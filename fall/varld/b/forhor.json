@@ -458,6 +458,15 @@
      "replik": [
       "Harriet fick veta. Hon kan hålla en min. Jag kunde inte ens hålla ett träd."
      ]
+    },
+    {
+     "pastaende": "kollega",
+     "bevis": [
+      452
+     ],
+     "replik": [
+      "Tjugosex över? Då pratade jag. Och valsen var framme vid det starka stället. Då hör man inte ens Boije."
+     ]
     }
    ],
    "fel": [
@@ -543,7 +552,6 @@
      "id": "tipset",
      "fraga": "Vecka 43 år 2011 var din vecka, enligt ordningen i pärmen.",
      "svar": [
-      "Vecka fyrtiotre är älg.",
       "Vad som stod i pärmen får pärmen svara för.",
       "(Han drar med tummen längs bordskanten.)",
       "Den här är dåligt hyvlad."
@@ -628,7 +636,7 @@
       532
      ],
      "replik": [
-      "Fyrtiotre igen. Han hade kunnat välja en vecka när jag var hemma."
+      "Fyrtiotre igen. Folke sa åt mig att fråga i pausen. Det blev ingen paus."
      ]
     },
     {
@@ -657,7 +665,7 @@
       532
      ],
      "replik": [
-      "Där står inget om någon skog. Men det var där jag var."
+      "Där står det igen. Den säger mig ingenting nu heller."
      ]
     }
    ],
@@ -1020,6 +1028,16 @@
       "(Han läser med läpparna.)",
       "De sitter precis rätt."
      ]
+    },
+    {
+     "pastaende": "lurad",
+     "bevis": [
+      418
+     ],
+     "replik": [
+      "Det står inte i boken. Jag har letat. Nittiotvå nummer, men inte det här.",
+      "(Han låter nästan stolt.)"
+     ]
     }
    ],
    "fel": [
@@ -1197,6 +1215,15 @@
      ],
      "replik": [
       "Tipset räknas inte som pengar. Det räknas som räkor."
+     ]
+    },
+    {
+     "pastaende": "spelade",
+     "bevis": [
+      540
+     ],
+     "replik": [
+      "Repor i ett golv. Jag har spelat på värre."
      ]
     }
    ],

@@ -311,3 +311,15 @@ Görans hand (A06, noterna på scenen), hans hus 2012 (A09), taket 2013 (monter,
 
 ## Handstilar
 Folke: Dancing Script. Harriet: Homemade Apple. Sixten: Permanent Marker. Bodil: Patrick Hand. Leo: Rock Salt. Vendela: Kalam. **Göran: Caveat** (sidan v 41–45, noterna "Utgår. G.P. 1994", griffeltavlan, v 40 och v 50 i pärmen). Disa: Shadows Into Light.
+
+## Ändrat efter speltesten (gäller före texten ovan)
+- Vendela berättar om mellandelen först i C. I B säger hon bara att han spelade pappas vals. Noterna på scenpianot kan läsas först i C (beslag 638, `c/tillagg-scenen.json`). A06 säger inget om att valsen är förkortad.
+- Bodil såg Göran "spela" genom dörrspringan 21.20 (B, B04). I C säger hon att hon bara såg tangenterna.
+- Gången delar sig: grenen mot lastkajen är igenmurad 1988 (sägs i C01 och av Sixten i C), den andra slutar i Spegelsalongen.
+- Sixten säger inget om älgjakten före C. Han vill inte skvallra på en vän.
+- Mostern nämns i A, Winnipeg först i C.
+- Falska spår: Sixten köpte skog 2012 för 196 000 kr (sparat sedan 1979), Harriet bodde på Madeira om vintrarna (systerns lägenhet). Båda förklaras i C04.
+- C04: Leos elva bilder i logen 21.18–21.32, Görans smokingskjorta på kemtvätten den 7 januari 08.05 ("rödvin").
+- Scenhissen är inte låst. Spaken visar bara läget. En spärr håller den uppe.
+- Fotot 312 låg i en kartong tills Folke hittade det hösten 2026.
+- Tipset pågick 2003–2016, fjorton år, back drygt sjuttontusen.

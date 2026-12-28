@@ -110,7 +110,7 @@
      "fraga": "Du slutade arbeta 2012. Du var bara femtiofem.",
      "svar": [
       "Bara? Ni har inte tittat i så många öron som jag.",
-      "Nu har jag en pension, ett radhus och en bil som startar ibland. Mer finns det inte att hitta."
+      "Nu har jag en pension, ett radhus, en bil som startar ibland och en syster på Madeira. Mer finns det inte att hitta."
      ],
      "min": "lugn",
      "pastaende": {
@@ -140,6 +140,17 @@
      ],
      "min": "bruten",
      "efter": "harriet-a-lappen"
+    },
+    {
+     "id": "hamta",
+     "efter": "harriet-a-lappen",
+     "fraga": "Du skulle hämta honom 21.35. Gjorde du det?",
+     "svar": [
+      "Jag drack kaffe.",
+      "Sedan kom polisen. Då var det för sent att hämta någon.",
+      "(Hon låser handväskan. Den var redan låst.)"
+     ],
+     "min": "sluten"
     }
    ],
    "brott": [
@@ -268,6 +279,15 @@
      ],
      "replik": [
       "De är ställda till teatern. Mina egna ligger på hallbordet, och de är betalda."
+     ]
+    },
+    {
+     "pastaende": "pension",
+     "bevis": [
+      312
+     ],
+     "replik": [
+      "Det är Folkes tårta. Den stora biten är min. Något annat fick jag inte ut av det året."
      ]
     }
    ],
@@ -638,13 +658,14 @@
      "fraga": "Vad sa Folke före sista numret?",
      "svar": [
       "Han sa vecka fyrtiotre.",
-      "Vecka fyrtiotre är jag i skogen. Varje år. Det kan ni fråga älgen om.",
-      "Vad han skulle med den till vet jag inte. Jag hade sju svärd att hålla reda på."
+      "Den säger mig ingenting.",
+      "(Han säger det till bordet.)",
+      "Jag hade sju svärd att hålla reda på."
      ],
      "min": "lugn",
      "pastaende": {
       "id": "skogen",
-      "text": "Vecka fyrtiotre är jag i skogen. Varje år."
+      "text": "Vecka fyrtiotre säger mig ingenting."
      }
     },
     {
@@ -771,7 +792,7 @@
       312
      ],
      "replik": [
-      "Folke fyllde alltid år mitt i älgjakten. Jag åkte in, åt tårta och åkte ut igen. Jag hade kängorna på."
+      "Folke fyllde år i oktober. Jag åkte in, åt tårta och åkte ut igen. Mer säger den mig inte."
      ]
     },
     {
@@ -1397,7 +1418,7 @@
      "id": "huset",
      "fraga": "Du köpte hus vid havet 2012. På en kapellmästarlön?",
      "svar": [
-      "På en mosters. Ragnhild i Winnipeg. Jag hade träffat henne två gånger, och hon hade tyckt om den ena.",
+      "På ett arv, efter en moster. Jag hade träffat henne två gånger, och hon hade tyckt om den ena.",
       "Det är ett bra hus. Det regnar in på två ställen, så man slipper känna sig förmögen."
      ],
      "min": "spand"
@@ -1406,8 +1427,8 @@
      "id": "teatern",
      "fraga": "Hur väl känner du teatern?",
      "svar": [
-      "Scenen, foajén och kylskåpet i pentryt. Där går min gräns.",
-      "Allt annat har Folke och Sixten hand om. De har lampor och åsikter."
+      "Som ett piano. Jag vet vad som låter falskt, men jag kan inte laga det.",
+      "Resten har Folke och Sixten hand om. De har lampor och åsikter."
      ],
      "min": "lugn"
     },
@@ -1417,7 +1438,7 @@
      "svar": [
       "Folke, Harriet, Sixten, Bodil och jag. En rad i veckan, och vi turades om att gå med den.",
       "Vi hade inget system, och det höll vi oss till.",
-      "Det är väl tio år sedan vi slutade. Vi glömde bort det en vecka, och ingen saknade det."
+      "Det tog slut av sig självt, som kaffe. 2016, säger Bodil, och då är det 2016."
      ],
      "min": "lugn",
      "efter": "goran-a-fotot"
