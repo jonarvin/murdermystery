@@ -1,298 +1,298 @@
 {
- "rum": [
-  {
-   "id": "verkstaden",
-   "namn": "Verkstaden",
-   "pano": "verkstaden.webp",
-   "start": [
-    0,
-    0
-   ],
-   "ljud": "",
-   "punkter": [
+  "rum": [
     {
-     "id": "hissen",
-     "namn": "Hissen",
-     "yaw": 31.8,
-     "pitch": -5.8,
-     "visas": "start",
-     "lagen": {
-      "start": {
-       "bild": "hissen-1.webp",
-       "alt": "En vinsch med vev på en brädvägg, under en handskriven skylt",
-       "beslag": 503,
-       "text": "Fyra stolpar bildar ett schakt från golvet till en lucka i taket. Luckan är stängd underifrån av en plattform, och motvikten står nere vid golvet. På väggen bredvid sitter en vinsch med vev. Skylten är textad med tuschpenna: ”NED går den själv. UPP får du veva. /S.R.”",
-       "val": [
+      "id": "verkstaden",
+      "namn": "Verkstaden",
+      "pano": "verkstaden.webp",
+      "start": [
+        0,
+        0
+      ],
+      "ljud": "",
+      "punkter": [
         {
-         "text": "Titta upp i schaktet",
-         "till": "upp"
-        }
-       ]
-      },
-      "upp": {
-       "bild": "hissen-2.webp",
-       "alt": "Undersidan av en plattform högst upp i ett schakt",
-       "text": "Plattformen sedd underifrån: grova plankor och ett kryss av järn. Det drar kallt runt kanterna. Någon har spikat upp två gamla affischer i schaktet, där bara den som åker hiss kan läsa dem."
-      }
-     }
-    },
-    {
-     "id": "stallet",
-     "namn": "Svärdsstället",
-     "yaw": 71.7,
-     "pitch": 0.0,
-     "visas": "start",
-     "lagen": {
-      "start": {
-       "bild": "stallet-1.webp",
-       "alt": "Sju svärd på rad i ett ställ",
-       "text": "Ett ställ i mörkt trä med röd filt. Sju krokar, numrerade I till VII, och ett svärd på varje. Fästena har emaljbrickor med romerska siffror. En lapp är uppsatt i överkanten: ”1911. Äkta. Vassa. Fingrarna i styr. /S.R.”",
-       "val": [
-        {
-         "text": "Känn på trean",
-         "till": "trean"
+          "id": "hissen",
+          "namn": "Hissen",
+          "yaw": 31.8,
+          "pitch": -5.8,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "hissen-1.webp",
+              "alt": "En vinsch med vev på en brädvägg, under en handskriven skylt",
+              "beslag": 503,
+              "text": "Fyra stolpar bildar ett schakt från golvet till en lucka i taket. Luckan är stängd underifrån av en plattform, och motvikten står nere vid golvet. På väggen bredvid sitter en vinsch med vev. Skylten är textad med tuschpenna: ”NED går den själv. UPP får du veva. /S.R.” En spärr håller plattformen kvar när den är uppe.",
+              "val": [
+                {
+                  "text": "Titta upp i schaktet",
+                  "till": "upp"
+                }
+              ]
+            },
+            "upp": {
+              "bild": "hissen-2.webp",
+              "alt": "Undersidan av en plattform högst upp i ett schakt",
+              "text": "Plattformen sedd underifrån: grova plankor och ett kryss av järn. Det drar kallt runt kanterna. Någon har spikat upp två gamla affischer i schaktet, där bara den som åker hiss kan läsa dem."
+            }
+          }
         },
         {
-         "text": "Dra ut sexan",
-         "till": "utdragen"
-        }
-       ]
-      },
-      "trean": {
-       "bild": "stallet-1.webp",
-       "alt": "Sju svärd på rad i ett ställ",
-       "text": "Trean är tung och kall. Klingan sitter fast i fästet och är vass hela vägen ner. Lappen hade rätt om fingrarna.",
-       "val": [
+          "id": "stallet",
+          "namn": "Svärdsstället",
+          "yaw": 71.7,
+          "pitch": 0.0,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "stallet-1.webp",
+              "alt": "Sju svärd på rad i ett ställ",
+              "text": "Ett ställ i mörkt trä med röd filt. Sju krokar, numrerade I till VII, och ett svärd på varje. Fästena har emaljbrickor med romerska siffror. En lapp är uppsatt i överkanten: ”1911. Äkta. Vassa. Fingrarna i styr. /S.R.”",
+              "val": [
+                {
+                  "text": "Känn på trean",
+                  "till": "trean"
+                },
+                {
+                  "text": "Dra ut sexan",
+                  "till": "utdragen"
+                }
+              ]
+            },
+            "trean": {
+              "bild": "stallet-1.webp",
+              "alt": "Sju svärd på rad i ett ställ",
+              "text": "Trean är tung och kall. Klingan sitter fast i fästet och är vass hela vägen ner. Lappen hade rätt om fingrarna.",
+              "val": [
+                {
+                  "text": "Dra ut sexan",
+                  "till": "utdragen"
+                }
+              ]
+            },
+            "utdragen": {
+              "bild": "stallet-2.webp",
+              "alt": "Ett svärd på en grå duk, med siffran synlig på fästet",
+              "text": "Svärdet från krok VI ligger på duken. Brickan på fästet är märkt IV.",
+              "val": [
+                {
+                  "text": "Tryck på klingan",
+                  "till": "klinga"
+                }
+              ]
+            },
+            "klinga": {
+              "bild": "stallet-3.webp",
+              "alt": "Samma svärd med klingan till större delen inne i fästet",
+              "beslag": 511,
+              "text": "Klingan glider in i fästet med ett klick. När du släpper åker den ut igen. Fingrarna blir röda och klibbiga."
+            }
+          }
+        },
         {
-         "text": "Dra ut sexan",
-         "till": "utdragen"
-        }
-       ]
-      },
-      "utdragen": {
-       "bild": "stallet-2.webp",
-       "alt": "Ett svärd på en grå duk, med siffran synlig på fästet",
-       "text": "Svärdet från krok VI ligger på duken. Brickan på fästet är märkt IV.",
-       "val": [
+          "id": "sagspanet",
+          "namn": "Sågspånet",
+          "yaw": 48.0,
+          "pitch": -33.5,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "sagspanet-1.webp",
+              "alt": "Högar av rött sågspån på ett plankgolv",
+              "text": "Rött sågspån i högar mot väggen, en säck till och en skyffel. På hyllkanten står ”Manegerött”. Framför högarna är en fläck av golvet nyströdd, i ett tunt lager.",
+              "val": [
+                {
+                  "text": "Sopa undan",
+                  "till": "sopat"
+                }
+              ]
+            },
+            "sopat": {
+              "bild": "sagspanet-2.webp",
+              "alt": "Sågspånet undansopat från en mörk fläck på golvet",
+              "beslag": 519,
+              "text": "Under sågspånet är plankorna mörka. Fläcken är drygt en halv meter bred, torr och nästan svart. Den har gått ner i träet."
+            }
+          }
+        },
         {
-         "text": "Tryck på klingan",
-         "till": "klinga"
-        }
-       ]
-      },
-      "klinga": {
-       "bild": "stallet-3.webp",
-       "alt": "Samma svärd med klingan till större delen inne i fästet",
-       "beslag": 511,
-       "text": "Klingan glider in i fästet med ett klick. När du släpper åker den ut igen. Fingrarna blir röda och klibbiga."
-      }
-     }
-    },
-    {
-     "id": "sagspanet",
-     "namn": "Sågspånet",
-     "yaw": 48.0,
-     "pitch": -33.5,
-     "visas": "start",
-     "lagen": {
-      "start": {
-       "bild": "sagspanet-1.webp",
-       "alt": "Högar av rött sågspån på ett plankgolv",
-       "text": "Rött sågspån i högar mot väggen, en säck till och en skyffel. På hyllkanten står ”Manegerött”. Framför högarna är en fläck av golvet nyströdd, i ett tunt lager.",
-       "val": [
+          "id": "parmarna",
+          "namn": "Pärmarna",
+          "yaw": -143.2,
+          "pitch": -1.7,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "parmarna-1.webp",
+              "alt": "En rad pärmar med årtal på ryggarna",
+              "text": "Fjorton pärmar på rad, 2003 till 2016, alla märkta ”Tips”. Bredvid står en cylinderhatt med malhål. På hyllan ovanför har färgburkarna runnit, men aldrig på pärmarna.",
+              "val": [
+                {
+                  "text": "Öppna 2011",
+                  "till": "oppen"
+                }
+              ]
+            },
+            "oppen": {
+              "bild": "parmarna-2.webp",
+              "alt": "En uppslagen pärm med två blad och en pappersremsa i ringarna",
+              "beslag": 526,
+              "text": "Ett blad för fem veckor, en rad för varje vecka, och var och en har skrivit sitt eget namn. Till vänster v 36–40: Folke, Harriet, Sixten, Bodil, Göran. Till höger v 46–50: Folke, Harriet, Sixten, Bodil, Göran. Bladet med v 41–45 är utrivet. En remsa av det sitter kvar i ringarna."
+            }
+          }
+        },
         {
-         "text": "Sopa undan",
-         "till": "sopat"
-        }
-       ]
-      },
-      "sopat": {
-       "bild": "sagspanet-2.webp",
-       "alt": "Sågspånet undansopat från en mörk fläck på golvet",
-       "beslag": 519,
-       "text": "Under sågspånet är plankorna mörka. Fläcken är drygt en halv meter bred, torr och nästan svart. Den har gått ner i träet."
-      }
-     }
-    },
-    {
-     "id": "parmarna",
-     "namn": "Pärmarna",
-     "yaw": -143.2,
-     "pitch": -1.7,
-     "visas": "start",
-     "lagen": {
-      "start": {
-       "bild": "parmarna-1.webp",
-       "alt": "En rad pärmar med årtal på ryggarna",
-       "text": "Fjorton pärmar på rad, 2003 till 2016, alla märkta ”Tips”. Bredvid står en cylinderhatt med malhål. På hyllan ovanför har färgburkarna runnit, men aldrig på pärmarna.",
-       "val": [
+          "id": "draperiet",
+          "namn": "Draperiet",
+          "yaw": -57.8,
+          "pitch": -8.0,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "draperiet-1.webp",
+              "alt": "Ett grönt sammetsdraperi i ett hörn av verkstaden",
+              "text": "Ett grönt sammetsdraperi på en trästång, fördraget. Det luktar mal, damm och gammal föreställning. En remsa golv syns under kanten.",
+              "val": [
+                {
+                  "text": "Dra undan draperiet",
+                  "till": "undan"
+                }
+              ]
+            },
+            "undan": {
+              "bild": "draperiet-2.webp",
+              "alt": "En stol med filt och frackrock bakom draperiet",
+              "text": "En stol, vänd mot rummet. En rutig filt på sitsen och en frackrock över ryggstödet. På en låda bredvid står en termos och en mugg med en skvätt kallt kaffe. Några papper ligger på filten.",
+              "val": [
+                {
+                  "text": "Läs papperen",
+                  "till": "talet"
+                }
+              ]
+            },
+            "talet": {
+              "bild": "draperiet-3.webp",
+              "alt": "Ett handskrivet papper på en rutig filt",
+              "beslag": 532,
+              "text": "Handskrivet, på korrekturpapper: ”Vänner. Vecka fyrtiotre, tvåtusenelva. Raden gick in. Trettioen miljoner och fyrahundra tusen. Vi satt runt min tårta och hittade på den tillsammans, alla fem, och en av er har vetat det i femton år. Pärmen står i verkstaden, under era fötter. I morgon klockan nio kommer advokaten och hämtar den. Den som vill säga något till mig först vet var jag finns. [Paus. Titta inte på någon.] Och nu: svärden.”"
+            }
+          }
+        },
         {
-         "text": "Öppna 2011",
-         "till": "oppen"
-        }
-       ]
-      },
-      "oppen": {
-       "bild": "parmarna-2.webp",
-       "alt": "En uppslagen pärm med två blad och en pappersremsa i ringarna",
-       "beslag": 526,
-       "text": "Ett blad för fem veckor, en rad för varje vecka, och var och en har skrivit sitt eget namn. Till vänster v 36–40: Folke, Harriet, Sixten, Bodil, Göran. Till höger v 46–50: Folke, Harriet, Sixten, Bodil, Göran. Bladet med v 41–45 är utrivet. En remsa av det sitter kvar i ringarna."
-      }
-     }
-    },
-    {
-     "id": "draperiet",
-     "namn": "Draperiet",
-     "yaw": -57.8,
-     "pitch": -8.0,
-     "visas": "start",
-     "lagen": {
-      "start": {
-       "bild": "draperiet-1.webp",
-       "alt": "Ett grönt sammetsdraperi i ett hörn av verkstaden",
-       "text": "Ett grönt sammetsdraperi på en trästång, fördraget. Det luktar mal, damm och gammal föreställning. En remsa golv syns under kanten.",
-       "val": [
+          "id": "kulisserna",
+          "namn": "Kulisserna",
+          "yaw": 112.5,
+          "pitch": -5.5,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "kulisserna-1.webp",
+              "alt": "En kuliss med ett målat slott och ett golv med repor",
+              "beslag": 540,
+              "text": "Ett målat slott med röda tak, två meter högt och tre centimeter djupt. Kulissen sitter fast i en stolpe med ena kanten. I golvet framför den går en kvartscirkel av repor.",
+              "val": [
+                {
+                  "text": "Skjut undan kulissen",
+                  "till": "undan"
+                }
+              ]
+            },
+            "undan": {
+              "bild": "kulisserna-2.webp",
+              "alt": "En mässingsplatta med fyra vridskivor på en brädvägg",
+              "text": "Slottet svänger åt sidan på gnisslande gångjärn. På brädväggen bakom sitter en mässingsplatta med fyra vridskivor. Varje skiva går att ställa på spader, hjärter, ruter eller klöver.",
+              "apparat": "kortlaset"
+            }
+          }
+        },
         {
-         "text": "Dra undan draperiet",
-         "till": "undan"
-        }
-       ]
-      },
-      "undan": {
-       "bild": "draperiet-2.webp",
-       "alt": "En stol med filt och frackrock bakom draperiet",
-       "text": "En stol, vänd mot rummet. En rutig filt på sitsen och en frackrock över ryggstödet. På en låda bredvid står en termos och en mugg med en skvätt kallt kaffe. Några papper ligger på filten.",
-       "val": [
+          "id": "hustelefonen-v",
+          "namn": "Hustelefonen",
+          "yaw": -83.1,
+          "pitch": -2.5,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "hustelefonen-1.webp",
+              "alt": "En gammal väggtelefon med luren på sned",
+              "text": "En hustelefon av det slag som överlever sina hus. Den har en knapp, ”Foajén”, och en skylt som talar om var man är. Luren hänger snett i klykan. Lappen bredvid: ”Ring kort. Tala högt. Jag har hörselkåpor. /S.R.”"
+            }
+          }
+        },
         {
-         "text": "Läs papperen",
-         "till": "talet"
-        }
-       ]
-      },
-      "talet": {
-       "bild": "draperiet-3.webp",
-       "alt": "Ett handskrivet papper på en rutig filt",
-       "beslag": 532,
-       "text": "Handskrivet, på korrekturpapper: ”Vänner. Vecka fyrtiotre, tvåtusenelva. Raden gick in. Trettioen miljoner och fyrahundra tusen. Vi satt runt min tårta och hittade på den tillsammans, alla fem, och en av er har vetat det i femton år. Pärmen står i verkstaden, under era fötter. I morgon klockan nio kommer advokaten och hämtar den. Den som vill säga något till mig först vet var jag finns. [Paus. Titta inte på någon.] Och nu: svärden.”"
-      }
-     }
-    },
-    {
-     "id": "kulisserna",
-     "namn": "Kulisserna",
-     "yaw": 112.5,
-     "pitch": -5.5,
-     "visas": "start",
-     "lagen": {
-      "start": {
-       "bild": "kulisserna-1.webp",
-       "alt": "En kuliss med ett målat slott och ett golv med repor",
-       "beslag": 540,
-       "text": "Ett målat slott med röda tak, två meter högt och tre centimeter djupt. Kulissen sitter fast i en stolpe med ena kanten. I golvet framför den går en kvartscirkel av repor.",
-       "val": [
+          "id": "banken",
+          "namn": "Arbetsbänken",
+          "yaw": 168.2,
+          "pitch": -12.6,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "banken-1.webp",
+              "alt": "En arbetsbänk med ett halvfärdigt duvslag i furu",
+              "text": "Mitt på bänken står ett duvslag i furu: tre ingångar, tre sittpinnar och ett halvt tak. Ena långsidan fattas ännu. På gaveln sitter en lapp: ”till Berit”. Hyvel, tumstock och kaffemugg står där de ställdes. Varje verktyg på väggen har sin egen spik."
+            }
+          }
+        },
         {
-         "text": "Skjut undan kulissen",
-         "till": "undan"
+          "id": "trappdorren",
+          "namn": "Dörren",
+          "yaw": -101.7,
+          "pitch": -10.7,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "trappdorren-1.webp",
+              "alt": "En grönmålad plankdörr med låskista",
+              "text": "Dörren till källartrappan. Den var låst när polisen kom hit. Låset är helt och utan märken, och nyckelhålet finns på båda sidor. En lapp i ögonhöjd för den som är kort: ”Trappan upp: huka dig. /S.R.”"
+            }
+          }
         }
-       ]
-      },
-      "undan": {
-       "bild": "kulisserna-2.webp",
-       "alt": "En mässingsplatta med fyra vridskivor på en brädvägg",
-       "text": "Slottet svänger åt sidan på gnisslande gångjärn. På brädväggen bakom sitter en mässingsplatta med fyra vridskivor. Varje skiva går att ställa på spader, hjärter, ruter eller klöver.",
-       "apparat": "kortlaset"
-      }
-     }
-    },
-    {
-     "id": "hustelefonen-v",
-     "namn": "Hustelefonen",
-     "yaw": -83.1,
-     "pitch": -2.5,
-     "visas": "start",
-     "lagen": {
-      "start": {
-       "bild": "hustelefonen-1.webp",
-       "alt": "En gammal väggtelefon med luren på sned",
-       "text": "En hustelefon av det slag som överlever sina hus. Den har en knapp, ”Foajén”, och en skylt som talar om var man är. Luren hänger snett i klykan. Lappen bredvid: ”Ring kort. Tala högt. Jag har hörselkåpor. /S.R.”"
-      }
-     }
-    },
-    {
-     "id": "banken",
-     "namn": "Arbetsbänken",
-     "yaw": 168.2,
-     "pitch": -12.6,
-     "visas": "start",
-     "lagen": {
-      "start": {
-       "bild": "banken-1.webp",
-       "alt": "En arbetsbänk med ett halvfärdigt duvslag i furu",
-       "text": "Mitt på bänken står ett duvslag i furu: tre ingångar, tre sittpinnar och ett halvt tak. Ena långsidan fattas ännu. På gaveln sitter en lapp: ”till Berit”. Hyvel, tumstock och kaffemugg står där de ställdes. Varje verktyg på väggen har sin egen spik."
-      }
-     }
-    },
-    {
-     "id": "trappdorren",
-     "namn": "Dörren",
-     "yaw": -101.7,
-     "pitch": -10.7,
-     "visas": "start",
-     "lagen": {
-      "start": {
-       "bild": "trappdorren-1.webp",
-       "alt": "En grönmålad plankdörr med låskista",
-       "text": "Dörren till källartrappan. Den var låst när polisen kom hit. Låset är helt och utan märken, och nyckelhålet finns på båda sidor. En lapp i ögonhöjd för den som är kort: ”Trappan upp: huka dig. /S.R.”"
-      }
-     }
+      ],
+      "dorrar": [
+        {
+          "namn": "Källartrappan upp till foajén",
+          "till": "foajen",
+          "yaw": -108.4,
+          "pitch": 4.2
+        }
+      ]
     }
-   ],
-   "dorrar": [
+  ],
+  "beslag": [
     {
-     "namn": "Källartrappan upp till foajén",
-     "till": "foajen",
-     "yaw": -108.4,
-     "pitch": 4.2
+      "nr": 503,
+      "namn": "Veven",
+      "bild": "hissen-1.webp",
+      "text": "Scenhissens vinsch i verkstaden. ”NED går den själv. UPP får du veva. /S.R.”"
+    },
+    {
+      "nr": 511,
+      "namn": "Svärdet på sexans krok",
+      "bild": "stallet-3.webp",
+      "text": "Hängde på krok VI i verkstadens ställ. Fästet är märkt IV. Klingan glider in med ett klick och är röd och klibbig."
+    },
+    {
+      "nr": 519,
+      "namn": "Fläcken under sågspånet",
+      "bild": "sagspanet-2.webp",
+      "text": "En mörk, intorkad fläck på verkstadsgolvet, under nystrött rött sågspån."
+    },
+    {
+      "nr": 526,
+      "namn": "Tipspärmen 2011",
+      "bild": "parmarna-2.webp",
+      "text": "Bladen v 36–40 och v 46–50 finns. Bladet v 41–45 är utrivet."
+    },
+    {
+      "nr": 532,
+      "namn": "Talet",
+      "bild": "draperiet-3.webp",
+      "text": "Folke Miranders tal på korrekturpapper. Det låg på stolen bakom draperiet i verkstaden."
+    },
+    {
+      "nr": 540,
+      "namn": "Skrapmärket",
+      "bild": "kulisserna-1.webp",
+      "text": "En kvartscirkel av repor i verkstadsgolvet, framför slottskulissen."
     }
-   ]
-  }
- ],
- "beslag": [
-  {
-   "nr": 503,
-   "namn": "Veven",
-   "bild": "hissen-1.webp",
-   "text": "Scenhissens vinsch i verkstaden. ”NED går den själv. UPP får du veva. /S.R.”"
-  },
-  {
-   "nr": 511,
-   "namn": "Svärdet på sexans krok",
-   "bild": "stallet-3.webp",
-   "text": "Hängde på krok VI i verkstadens ställ. Fästet är märkt IV. Klingan glider in med ett klick och är röd och klibbig."
-  },
-  {
-   "nr": 519,
-   "namn": "Fläcken under sågspånet",
-   "bild": "sagspanet-2.webp",
-   "text": "En mörk, intorkad fläck på verkstadsgolvet, under nystrött rött sågspån."
-  },
-  {
-   "nr": 526,
-   "namn": "Tipspärmen 2011",
-   "bild": "parmarna-2.webp",
-   "text": "Bladen v 36–40 och v 46–50 finns. Bladet v 41–45 är utrivet."
-  },
-  {
-   "nr": 532,
-   "namn": "Talet",
-   "bild": "draperiet-3.webp",
-   "text": "Folke Miranders tal på korrekturpapper. Det låg på stolen bakom draperiet i verkstaden."
-  },
-  {
-   "nr": 540,
-   "namn": "Skrapmärket",
-   "bild": "kulisserna-1.webp",
-   "text": "En kvartscirkel av repor i verkstadsgolvet, framför slottskulissen."
-  }
- ]
+  ]
 }

@@ -1,0 +1,42 @@
+{
+  "tillagg": {
+    "scenen": {
+      "punkter": [
+        {
+          "id": "pianot-scen",
+          "namn": "Scenpianot",
+          "yaw": 98.8,
+          "pitch": -11.3,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "pianot-scen-1.webp",
+              "alt": "Ett svart piano med uppslagna noter och en rund pall",
+              "text": "Samma piano, samma noter. Nu är det värt att läsa dem.",
+              "val": [
+                {
+                  "text": "Läs noterna",
+                  "till": "noterna"
+                }
+              ]
+            },
+            "noterna": {
+              "bild": "pianot-scen-2.webp",
+              "alt": "Ett notuppslag där en stor del är överstruken med rött",
+              "text": "Mirandos vals, för piano. Hela mellandelen är överstruken med rödpenna: ”Utgår. G.P. 1994”. Vänsterhandens grepp är så breda att noterna knappt får plats på raden.",
+              "beslag": 638
+            }
+          }
+        }
+      ]
+    }
+  },
+  "beslag": [
+    {
+      "nr": 638,
+      "namn": "De överstrukna noterna",
+      "bild": "pianot-scen-2.webp",
+      "text": "Noterna till Mirandos vals på scenpianot. Mellandelen är struken med rödpenna: ”Utgår. G.P. 1994”."
+    }
+  ]
+}

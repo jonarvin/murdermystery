@@ -20,7 +20,7 @@
      "svar": [
       "Så här många omtagningar fick jag aldrig av Folke.",
       "Jag satt vid pianot från första takten till sista.",
-      "Alla fem hörde mig. Det är en bra publik för en tisdag."
+      "Alla fem hörde mig, och Bodil såg mig. Det är en bra publik för en tisdag."
      ],
      "min": "lugn",
      "pastaende": {
@@ -341,6 +341,46 @@
       "Den där hittade ni inte i verkstaden.",
       "(Han stänger munnen. Det är för sent.)"
      ]
+    },
+    {
+     "pastaende": "pianot",
+     "bevis": [
+      638
+     ],
+     "replik": [
+      "Den delen är struken sedan 1994.",
+      "(Han hör vad han säger och ser på sin vänstra hand.)",
+      "Det blev en stämningsfull kväll. Man sträcker sig längre då."
+     ]
+    },
+    {
+     "pastaende": "a:pengar",
+     "bevis": [
+      611
+     ],
+     "replik": [
+      "Tipset räknas inte som pengar. Det räknas som räkor."
+     ]
+    },
+    {
+     "pastaende": "a:scenen",
+     "bevis": [
+      638
+     ],
+     "replik": [
+      "Där är jag oskyldig. På scenen spelade jag bara det som inte är överstruket."
+     ]
+    },
+    {
+     "pastaende": "b:spelade",
+     "bevis": [
+      604
+     ],
+     "replik": [
+      "(Han lyssnar, fast det är tyst i rummet.)",
+      "Jag sa att jag spelade. Hur länge sa jag inte.",
+      "(Fråga honom om musiken en gång till.)"
+     ]
     }
    ],
    "fel": [
@@ -544,6 +584,34 @@
      "replik": [
       "Tjugosex över nio. Då var plogbilen just borta och jag hade halva cigaretten kvar."
      ]
+    },
+    {
+     "pastaende": "teg",
+     "bevis": [
+      618
+     ],
+     "replik": [
+      "Ni har hittat den. Då behöver jag inte säga det. Men jag har inte sagt det till någon."
+     ]
+    },
+    {
+     "pastaende": "a:ennyckel",
+     "bevis": [
+      618
+     ],
+     "replik": [
+      "En nyckel, sa jag. Jag sa inget om hur många vägar."
+     ]
+    },
+    {
+     "pastaende": "a:skogen",
+     "bevis": [
+      611
+     ],
+     "replik": [
+      "Ja. Jag var i skogen. Det är ju det som är felet.",
+      "(Fråga honom om vecka 43 en gång till.)"
+     ]
     }
    ],
    "fel": [
@@ -616,6 +684,26 @@
       "(Hon håller papperet nära glasögonen.)",
       "En rätt. Tänk att det får plats på en så kort rad."
      ]
+    },
+    {
+     "pastaende": "b:vaskan",
+     "bevis": [
+      618
+     ],
+     "replik": [
+      "Så nyckeln låg där den skulle hela tiden.",
+      "(Hon sätter på sig glasögonen, och tar av sig dem igen.)",
+      "Då kan jag kanske sova i natt."
+     ]
+    },
+    {
+     "pastaende": "b:soffan",
+     "bevis": [
+      618
+     ],
+     "replik": [
+      "Då stämmer det jag säger. Ingen gick in den vägen. Det fanns en annan."
+     ]
     }
    ],
    "fel": [
@@ -636,11 +724,11 @@
    "amnen": [
     {
      "id": "valsen",
-     "fraga": "Mellandelen i valsen. När hade du hört den före i tisdags?",
+     "fraga": "Du låg i soffan och lyssnade på valsen. Vad hörde du?",
      "svar": [
-      "(Hon tänker efter. Det tar tid.)",
-      "När jag var tolv. Sedan fick Göran luckan över handen, och de strök den.",
-      "Det är stora grepp i vänsterhanden. Man når inte med stela fingrar. Det har han förklarat för mig själv.",
+      "Hela. Från första takten till sista. Mellandelen också, den som räcker ända in i väggen.",
+      "(Hon tystnar. Det tar tid.)",
+      "Den har jag inte hört sedan jag var tolv. Sedan fick Göran luckan över handen, och de strök den. Man når inte greppen med stela fingrar. Det har han förklarat för mig själv.",
       "(Hon lägger ner pennan hon håller i.)",
       "Jag låg där och tyckte att det var så fint gjort av honom."
      ],
@@ -785,7 +873,8 @@
      "svar": [
       "(Hon är tyst exakt så länge som det tar att dela med fem.)",
       "Sex miljoner tvåhundraåttiotusen var.",
-      "Jag har använt varje kaffefilter två gånger. I femton år."
+      "Jag har använt varje kaffefilter två gånger. I femton år.",
+      "Och fotot med siffrorna låg i en kartong hela tiden. Folke hittade det i höstas och spikade upp det själv. Rakt, till och med. Jag dammade det varje fredag."
      ],
      "min": "bruten"
     },
@@ -798,6 +887,17 @@
       "Jag sa inget till honom. Han hade det ju svårt nog."
      ],
      "min": "spand"
+    },
+    {
+     "id": "springan",
+     "fraga": "Du såg Göran spela genom dörrspringan klockan 21.20. Vad såg du?",
+     "svar": [
+      "Pianot. Tangenterna gick upp och ner, så fint. Det var till och med svårt att räkna dem.",
+      "(Hon tittar på sina egna händer.)",
+      "Händer? Nej. Några händer såg jag inte. Det var en smal springa.",
+      "Jag skrev upp honom ändå. Man räknar ju med att det sitter händer på."
+     ],
+     "min": "bruten"
     },
     {
      "id": "banken",

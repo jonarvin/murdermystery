@@ -154,7 +154,7 @@
       "Han satt i skåpet. Jag kände på halsen igen. Den här gången på riktigt.",
       "Jag trodde att jag hade missat något första gången. Att han satt och dog när jag kände, och att jag låste in honom.",
       "(Hon säger resten fort.)",
-      "Så jag låste igen och satte mig i soffan."
+      "Så jag låste igen och satte mig i soffan. De andra stod i fönstret och tittade efter blåljus. Ingen vände sig om."
      ],
      "min": "bruten",
      "ger": 451
@@ -238,6 +238,35 @@
      "replik": [
       "En vev. Jag vred om två nycklar den kvällen. Någon vev var det inte tal om."
      ]
+    },
+    {
+     "pastaende": "vaskan",
+     "bevis": [
+      454
+     ],
+     "replik": [
+      "Så nyckeln låg där den skulle hela tiden.",
+      "(Hon sätter på sig glasögonen, och tar av sig dem igen.)",
+      "Då kan jag kanske sova i natt."
+     ]
+    },
+    {
+     "pastaende": "soffan",
+     "bevis": [
+      454
+     ],
+     "replik": [
+      "Då stämmer det jag säger. Ingen gick in den vägen. Det fanns en annan."
+     ]
+    },
+    {
+     "pastaende": "soffan",
+     "bevis": [
+      451
+     ],
+     "replik": [
+      "Ingen utom jag själv. Ja. Det har ni redan fått ur mig."
+     ]
     }
    ],
    "fel": [
@@ -277,7 +306,7 @@
      "fraga": "Hörde du något under tiden?",
      "svar": [
       "Göran. Dörren stod på glänt.",
-      "Han spelade hela pappas vals. Mellandelen också, den från när jag var liten. Jag låg i soffan och tänkte att den räcker ända in i väggen.",
+      "Han spelade pappas vals. Jag låg i soffan och tittade i taket.",
       "Pappa sa alltid att jag somnade före slutet. Det gjorde jag inte."
      ],
      "min": "lugn"
@@ -418,6 +447,16 @@
      "replik": [
       "Stackars Harriet.",
       "(Hon låter förvånad över att hon menar det.)"
+     ]
+    },
+    {
+     "pastaende": "ovetande",
+     "bevis": [
+      117,
+      151
+     ],
+     "replik": [
+      "Harriet fick veta. Hon kan hålla en min. Jag kunde inte ens hålla ett träd."
      ]
     }
    ],
@@ -600,6 +639,26 @@
      "replik": [
       "En utriven sida. Man river inte i en pärm. Man öppnar ringarna."
      ]
+    },
+    {
+     "pastaende": "a:ennyckel",
+     "bevis": [
+      454,
+      540
+     ],
+     "replik": [
+      "En nyckel, sa jag. Jag sa inget om hur många vägar."
+     ]
+    },
+    {
+     "pastaende": "a:skogen",
+     "bevis": [
+      526,
+      532
+     ],
+     "replik": [
+      "Där står inget om någon skog. Men det var där jag var."
+     ]
     }
    ],
    "fel": [
@@ -623,7 +682,7 @@
      "id": "efter",
      "fraga": "Vad gjorde du efter 21.12?",
      "svar": [
-      "Tretton över nio till nitton över: kaffe. Sex koppar.",
+      "Tretton över nio till nitton över: kaffe. Sex koppar. Sedan gick jag förbi Spegelsalongen. Dörren stod på glänt, så jag såg att Göran satt och spelade.",
       "Tjugotvå över nio till en över halv tio: kontoret. Lite papper, bara.",
       "(Hon viker listan en gång till.)",
       "Fem över halv tio: kaffe till Göran. Då hade det stått en stund."
@@ -640,7 +699,7 @@
      "svar": [
       "Harriet rörde inte sitt. Vendela tog tre sockerbitar, och hon dricker det svart annars.",
       "Leo kom tillbaka alldeles grön, och Sixten luktade rök och snö.",
-      "Göran satt ju kvar inne vid pianot. Han var alldeles slut när jag kom med kaffet. Två glas vatten drack han.",
+      "Göran satt kvar inne vid pianot. Han ville hellre ha vatten.",
       "Det tar på alla olika. Själv diskade jag sådant som var rent."
      ],
      "min": "lugn"
@@ -666,7 +725,7 @@
      "svar": [
       "Nej, det hade jag kommit ihåg. Jag kommer ihåg alla vinsterna.",
       "Fyrtio kronor, det blev bullar. Nittiosex, det blev en hink. Trehundratolv, det blev räkor. Och tolv kronor en gång, dem har jag kvar.",
-      "Fem personer i tretton år. Vi gick back drygt sextontusen. Jag trodde att Folke skojade."
+      "Fem personer i fjorton år. Vi gick back drygt sjuttontusen. Jag trodde att Folke skojade."
      ],
      "min": "lugn",
      "kraver": 532
@@ -1119,6 +1178,25 @@
       "Gick hon in och hittade honom? Ensam?",
       "(Han skjuter halstabletterna åt sidan.)",
       "Och sedan satt hon i soffan och sa inget. Hon är hårdare än jag."
+     ]
+    },
+    {
+     "pastaende": "ovetande",
+     "bevis": [
+      151
+     ],
+     "replik": [
+      "Harriet, ja. Hon fick en hel roll. Jag fick ett ackord per svärd."
+     ]
+    },
+    {
+     "pastaende": "a:pengar",
+     "bevis": [
+      526,
+      532
+     ],
+     "replik": [
+      "Tipset räknas inte som pengar. Det räknas som räkor."
      ]
     }
    ],

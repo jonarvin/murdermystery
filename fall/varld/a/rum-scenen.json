@@ -1,239 +1,228 @@
 {
- "rum": [
-  {
-   "id": "scenen",
-   "namn": "Scenen",
-   "pano": "scenen.webp",
-   "start": [
-    0,
-    -8
-   ],
-   "ljud": "",
-   "punkter": [
+  "rum": [
     {
-     "id": "skapet",
-     "namn": "Fenixskåpet",
-     "yaw": 0.0,
-     "pitch": -8.7,
-     "visas": "start",
-     "lagen": {
-      "start": {
-       "bild": "skapet-1.webp",
-       "alt": "Ett högt skåp i rött och guld med öppna dörrar och svärd genom sidorna",
-       "text": "Fenixskåpet, rött och guld, två meter och tio. Dörrarna står öppna. Sex svärd sitter kvar i springorna. En lampa i krönet har gett upp.",
-       "val": [
+      "id": "scenen",
+      "namn": "Scenen",
+      "pano": "scenen.webp",
+      "start": [
+        0,
+        -8
+      ],
+      "ljud": "",
+      "punkter": [
         {
-         "text": "Titta på svärden",
-         "till": "svarden"
+          "id": "skapet",
+          "namn": "Fenixskåpet",
+          "yaw": 0.0,
+          "pitch": -8.7,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "skapet-1.webp",
+              "alt": "Ett högt skåp i rött och guld med öppna dörrar och svärd genom sidorna",
+              "text": "Fenixskåpet, rött och guld, två meter och tio. Dörrarna står öppna. Sex svärd sitter kvar i springorna. En lampa i krönet har gett upp.",
+              "val": [
+                {
+                  "text": "Titta på svärden",
+                  "till": "svarden"
+                },
+                {
+                  "text": "Titta i hörnet",
+                  "till": "hornet"
+                },
+                {
+                  "text": "Titta på golvet",
+                  "till": "golvet"
+                }
+              ]
+            },
+            "svarden": {
+              "bild": "skapet-2.webp",
+              "alt": "Två bilder av svärdsfästen: tre på skåpets vänstra sida och tre på den högra",
+              "text": "Sex fästen, vart och ett med en rund emaljbricka. Springorna är numrerade från 1 till 7. Till vänster sitter svärd I, II och III, till höger V, VI och VII. Springa 4 är tom."
+            },
+            "hornet": {
+              "bild": "skapet-3.webp",
+              "alt": "En sprucken gummiblåsa med slang i skåpets hörn",
+              "text": "En gummiblåsa, tom och trasig, med en bit slang. Den är klibbig och luktar kola. Bredvid ligger en grön paljett och en tandpetare.",
+              "beslag": 214
+            },
+            "golvet": {
+              "bild": "skapet-4.webp",
+              "alt": "Skåpets trägolv med mässingskant och en spak på väggen",
+              "text": "Skåpets golv är en egen platta med en springa runt om. På väggen sitter en visare med två lägen, UPPE och NERE. Den följer med plattan och pekar på UPPE."
+            }
+          }
         },
         {
-         "text": "Titta i hörnet",
-         "till": "hornet"
+          "id": "svardet",
+          "namn": "Teknikerns bord",
+          "yaw": 37.8,
+          "pitch": -14.3,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "svardet-1.webp",
+              "alt": "Ett hopfällbart bord med ett svärd i en genomskinlig påse",
+              "text": "Ett hopfällbart bord med vitt papper. Svärdet från skåpets golv ligger i en genomskinlig påse med etikett. Bredvid står en kamera och en ask handskar.",
+              "val": [
+                {
+                  "text": "Titta på fästet",
+                  "till": "fastet"
+                }
+              ]
+            },
+            "fastet": {
+              "bild": "svardet-2.webp",
+              "alt": "Ett svärdsfäste med siffran VI på en emaljbricka",
+              "text": "Brickan på fästet har siffran VI.",
+              "beslag": 227
+            }
+          }
         },
         {
-         "text": "Titta på golvet",
-         "till": "golvet"
-        }
-       ]
-      },
-      "svarden": {
-       "bild": "skapet-2.webp",
-       "alt": "Två bilder av svärdsfästen: tre på skåpets vänstra sida och tre på den högra",
-       "text": "Sex fästen, vart och ett med en rund emaljbricka. Springorna är numrerade från 1 till 7. Till vänster sitter svärd I, II och III, till höger V, VI och VII. Springa 4 är tom."
-      },
-      "hornet": {
-       "bild": "skapet-3.webp",
-       "alt": "En sprucken gummiblåsa med slang i skåpets hörn",
-       "text": "En gummiblåsa, tom och trasig, med en bit slang. Den är klibbig och luktar kola. Bredvid ligger en grön paljett och en tandpetare.",
-       "beslag": 214
-      },
-      "golvet": {
-       "bild": "skapet-4.webp",
-       "alt": "Skåpets trägolv med mässingskant och en spak på väggen",
-       "text": "Skåpets golv är en egen platta med en springa runt om. På väggen sitter en spak med två lägen, UPPE och NERE. Den står på UPPE och är låst med en sprint."
-      }
-     }
-    },
-    {
-     "id": "svardet",
-     "namn": "Teknikerns bord",
-     "yaw": 37.8,
-     "pitch": -14.3,
-     "visas": "start",
-     "lagen": {
-      "start": {
-       "bild": "svardet-1.webp",
-       "alt": "Ett hopfällbart bord med ett svärd i en genomskinlig påse",
-       "text": "Ett hopfällbart bord med vitt papper. Svärdet från skåpets golv ligger i en genomskinlig påse med etikett. Bredvid står en kamera och en ask handskar.",
-       "val": [
+          "id": "spillet",
+          "namn": "Det röda på golvet",
+          "yaw": 0.6,
+          "pitch": -40.1,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "spillet-1.webp",
+              "alt": "Ett rött spår på ett slitet scengolv",
+              "text": "Ett rött spår från skåpet och en och en halv meter ut mot rampen. Det har legat här i två dygn.",
+              "val": [
+                {
+                  "text": "Känn efter",
+                  "till": "kann"
+                }
+              ]
+            },
+            "kann": {
+              "bild": "spillet-2.webp",
+              "alt": "En bomullstopp lyfts ur det röda och drar trådar",
+              "text": "Topsen fastnar och drar trådar. Det luktar sött, som saft som har kokat för länge.",
+              "beslag": 231
+            }
+          }
+        },
         {
-         "text": "Titta på fästet",
-         "till": "fastet"
-        }
-       ]
-      },
-      "fastet": {
-       "bild": "svardet-2.webp",
-       "alt": "Ett svärdsfäste med siffran VI på en emaljbricka",
-       "text": "Brickan på fästet har siffran VI.",
-       "beslag": 227
-      }
-     }
-    },
-    {
-     "id": "spillet",
-     "namn": "Det röda på golvet",
-     "yaw": 0.6,
-     "pitch": -40.1,
-     "visas": "start",
-     "lagen": {
-      "start": {
-       "bild": "spillet-1.webp",
-       "alt": "Ett rött spår på ett slitet scengolv",
-       "text": "Ett rött spår från skåpet och en och en halv meter ut mot rampen. Det har legat här i två dygn.",
-       "val": [
+          "id": "pulten",
+          "namn": "Inspicientpulten",
+          "yaw": -90.1,
+          "pitch": -8.9,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "pulten-1.webp",
+              "alt": "En pulpet med strömbrytare, signallampor, telefon och ett papper",
+              "text": "Härifrån styrs ljus, ridå och humör. Strömbrytare, signallampor, en termos och en hustelefon. Lampan är fortfarande tänd.",
+              "val": [
+                {
+                  "text": "Läs körschemat",
+                  "till": "korschemat"
+                }
+              ]
+            },
+            "korschemat": {
+              "bild": "pulten-2.webp",
+              "alt": "Ett maskinskrivet körschema med bockar i blått",
+              "text": "Körschemat för den 5 januari, avbockat rad för rad. Vid punkt fem står det med tuschpenna: ”Svärd I–VII framlagda 19.30, kontrollerade, SR”.",
+              "beslag": 238
+            }
+          }
+        },
         {
-         "text": "Känn efter",
-         "till": "kann"
-        }
-       ]
-      },
-      "kann": {
-       "bild": "spillet-2.webp",
-       "alt": "En bomullstopp lyfts ur det röda och drar trådar",
-       "text": "Topsen fastnar och drar trådar. Det luktar sött, som saft som har kokat för länge.",
-       "beslag": 231
-      }
-     }
-    },
-    {
-     "id": "pulten",
-     "namn": "Inspicientpulten",
-     "yaw": -90.1,
-     "pitch": -8.9,
-     "visas": "start",
-     "lagen": {
-      "start": {
-       "bild": "pulten-1.webp",
-       "alt": "En pulpet med strömbrytare, signallampor, telefon och ett papper",
-       "text": "Härifrån styrs ljus, ridå och humör. Strömbrytare, signallampor, en termos och en hustelefon. Lampan är fortfarande tänd.",
-       "val": [
+          "id": "pianot-scen",
+          "namn": "Scenpianot",
+          "yaw": 98.8,
+          "pitch": -11.3,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "pianot-scen-1.webp",
+              "alt": "Ett svart piano med uppslagna noter och en rund pall",
+              "text": "Svart lack, två ljusstakar och en metronom. Pallen går att skruva upp och ner och gör det helst själv. På notstället står Mirandos vals, tummad i hörnen."
+            }
+          }
+        },
         {
-         "text": "Läs körschemat",
-         "till": "korschemat"
-        }
-       ]
-      },
-      "korschemat": {
-       "bild": "pulten-2.webp",
-       "alt": "Ett maskinskrivet körschema med bockar i blått",
-       "text": "Körschemat för den 5 januari, avbockat rad för rad. Vid punkt fem står det med tuschpenna: ”Svärd I–VII framlagda 19.30, kontrollerade, SR”.",
-       "beslag": 238
-      }
-     }
-    },
-    {
-     "id": "pianot-scen",
-     "namn": "Scenpianot",
-     "yaw": 98.8,
-     "pitch": -11.3,
-     "visas": "start",
-     "lagen": {
-      "start": {
-       "bild": "pianot-scen-1.webp",
-       "alt": "Ett svart piano med uppslagna noter och en rund pall",
-       "text": "Svart lack, två ljusstakar och en metronom. Pallen går att skruva upp och ner och gör det helst själv. På notstället står Mirandos vals.",
-       "val": [
+          "id": "salongen",
+          "namn": "Första raden",
+          "yaw": -161.0,
+          "pitch": -23.0,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "salongen-1.webp",
+              "alt": "Röda fåtöljer med programblad, en grön sjal och en selfiepinne",
+              "text": "Tre programblad, en grön sjal över ett ryggstöd och en selfiepinne som ligger kvar på sin plats. Hundratrettiosju stolar till, alla tomma."
+            }
+          }
+        },
         {
-         "text": "Läs noterna",
-         "till": "noterna"
+          "id": "kulissen",
+          "namn": "Kulissen",
+          "yaw": -43.3,
+          "pitch": -25.3,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "kulissen-1.webp",
+              "alt": "Ett par silverskor på golvet framför en kista med en plyschkanin",
+              "text": "Vendela Miranders scenskor, sparkade åt var sitt håll. På rekvisitakistan sitter en kanin av plysch. Den är den enda här som ser förvånad ut."
+            }
+          }
+        },
+        {
+          "id": "scendorren",
+          "namn": "Scendörren",
+          "yaw": 76.0,
+          "pitch": -5.0,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "scendorren-1.webp",
+              "alt": "En grönmålad dörr med skylten Logegången",
+              "text": "Låst. Den går till logegången. Grön färg i minst fyra lager, och under dem en som var brun."
+            }
+          }
         }
-       ]
-      },
-      "noterna": {
-       "bild": "pianot-scen-2.webp",
-       "alt": "Ett notuppslag där en stor del är överstruken med rött",
-       "text": "Mirandos vals, för piano. Hela mellandelen är överstruken med rödpenna: ”Utgår. G.P. 1994”."
-      }
-     }
-    },
-    {
-     "id": "salongen",
-     "namn": "Första raden",
-     "yaw": -161.0,
-     "pitch": -23.0,
-     "visas": "start",
-     "lagen": {
-      "start": {
-       "bild": "salongen-1.webp",
-       "alt": "Röda fåtöljer med programblad, en grön sjal och en selfiepinne",
-       "text": "Tre programblad, en grön sjal över ett ryggstöd och en selfiepinne som ligger kvar på sin plats. Hundratrettiosju stolar till, alla tomma."
-      }
-     }
-    },
-    {
-     "id": "kulissen",
-     "namn": "Kulissen",
-     "yaw": -43.3,
-     "pitch": -25.3,
-     "visas": "start",
-     "lagen": {
-      "start": {
-       "bild": "kulissen-1.webp",
-       "alt": "Ett par silverskor på golvet framför en kista med en plyschkanin",
-       "text": "Vendela Miranders scenskor, sparkade åt var sitt håll. På rekvisitakistan sitter en kanin av plysch. Den är den enda här som ser förvånad ut."
-      }
-     }
-    },
-    {
-     "id": "scendorren",
-     "namn": "Scendörren",
-     "yaw": 76.0,
-     "pitch": -5.0,
-     "visas": "start",
-     "lagen": {
-      "start": {
-       "bild": "scendorren-1.webp",
-       "alt": "En grönmålad dörr med skylten Logegången",
-       "text": "Låst. Den går till logegången. Grön färg i minst fyra lager, och under dem en som var brun."
-      }
-     }
+      ],
+      "dorrar": [
+        {
+          "namn": "Foajén",
+          "till": "foajen",
+          "yaw": 180.0,
+          "pitch": -1.9
+        }
+      ]
     }
-   ],
-   "dorrar": [
+  ],
+  "beslag": [
     {
-     "namn": "Foajén",
-     "till": "foajen",
-     "yaw": 180.0,
-     "pitch": -1.9
+      "nr": 214,
+      "namn": "Gummiblåsan",
+      "bild": "skapet-3.webp",
+      "text": "En trasig gummiblåsa med slang, från Fenixskåpets bakre hörn. Klibbig, luktar kola."
+    },
+    {
+      "nr": 227,
+      "namn": "Två sexor",
+      "bild": "svardet-2.webp",
+      "text": "Svärdet från skåpets golv är märkt VI. I skåpets springor sitter redan ett svärd märkt VI."
+    },
+    {
+      "nr": 231,
+      "namn": "Det röda på golvet",
+      "bild": "spillet-2.webp",
+      "text": "Rött spår på scengolvet, en och en halv meter långt. Klibbigt efter två dygn. Luktar sött."
+    },
+    {
+      "nr": 238,
+      "namn": "Körschemat",
+      "bild": "pulten-2.webp",
+      "text": "Sixten Rasks körschema: ”Svärd I–VII framlagda 19.30, kontrollerade, SR”."
     }
-   ]
-  }
- ],
- "beslag": [
-  {
-   "nr": 214,
-   "namn": "Gummiblåsan",
-   "bild": "skapet-3.webp",
-   "text": "En trasig gummiblåsa med slang, från Fenixskåpets bakre hörn. Klibbig, luktar kola."
-  },
-  {
-   "nr": 227,
-   "namn": "Två sexor",
-   "bild": "svardet-2.webp",
-   "text": "Svärdet från skåpets golv är märkt VI. I skåpets springor sitter redan ett svärd märkt VI."
-  },
-  {
-   "nr": 231,
-   "namn": "Det röda på golvet",
-   "bild": "spillet-2.webp",
-   "text": "Rött spår på scengolvet, en och en halv meter långt. Klibbigt efter två dygn. Luktar sött."
-  },
-  {
-   "nr": 238,
-   "namn": "Körschemat",
-   "bild": "pulten-2.webp",
-   "text": "Sixten Rasks körschema: ”Svärd I–VII framlagda 19.30, kontrollerade, SR”."
-  }
- ]
+  ]
 }

@@ -681,7 +681,7 @@
       "(Han slutar vicka på stolen.)",
       "Klickade? Sa hon att det klickade?",
       "Klingan på mitt går in i fästet när det tar emot. Då klickar det. Ett äkta svärd klickar inte.",
-      "Om det klickade var det mitt. Mitt svärd kan inte döda en smörgås. Någon har haft det här bytet för sig efteråt eller före, men inte då.",
+      "Om det klickade var det mitt. Mitt svärd kan inte döda en smörgås. Har någon bytt så är det gjort efteråt.",
       "Då var det rätt svärd som gick in.",
       "(Han lutar sig tillbaka. Stolen håller.)",
       "Jag bockade rätt."
@@ -718,7 +718,8 @@
       214
      ],
      "replik": [
-      "Den har jag inte gjort. Hade jag gjort den hade den hållit tätt."
+      "Den har jag inte gjort. Hade jag gjort den hade den hållit tätt.",
+      "Tandpetaren som låg bredvid är min. Den håller dörren från att gnissla."
      ]
     },
     {
@@ -1387,7 +1388,7 @@
      "fraga": "Det står ”åtta och ett halvt finger” i programbladet.",
      "svar": [
       "En scenlucka, 1994. Den vann.",
-      "Ringfingret och lillfingret på vänster hand har stått i givakt sedan dess. De är artiga men gör ingen nytta.",
+      "Ringfingret och lillfingret på vänster hand har stått i givakt sedan dess. De är artiga, och de andra tre får arbeta över.",
       "Folke skickade blommor till sjukhuset. Kortet var ställt till tummen."
      ],
      "min": "lugn"
@@ -1406,7 +1407,7 @@
      "fraga": "Hur väl känner du teatern?",
      "svar": [
       "Scenen, foajén och kylskåpet i pentryt. Där går min gräns.",
-      "Under scenen? Där har jag inte varit på trettio år. Det drar och Sixten bits."
+      "Allt annat har Folke och Sixten hand om. De har lampor och åsikter."
      ],
      "min": "lugn"
     },
