@@ -333,3 +333,5 @@ Folke: Dancing Script. Harriet: Homemade Apple. Sixten: Permanent Marker. Bodil:
 - Sixtens "man torkar av ett svärd" och "man sopar innan man strör" kommer först i C.
 - Skjortan och den knäppta kavajen berättar Bodil om i C. C04 nämner dem inte.
 - Hissen är tyst ner och skramlar upp. Göran trodde att Folke var död när han gick ner.
+- Före C märks bara snölukten i gången. Att den delar sig högst upp sägs först i C01.
+- Raden trycktes inte 2011, bara summan. Ingen i sällskapet mindes den.

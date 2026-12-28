@@ -292,6 +292,15 @@
      "replik": [
       "Ingen annan, sa jag. Det var jag. Det är ju det som är det tråkiga."
      ]
+    },
+    {
+     "pastaende": "a:nycklar",
+     "bevis": [
+      441
+     ],
+     "replik": [
+      "Skon är min, och nyckeln hade jag. Fråga hellre vad jag gjorde efter samtalet."
+     ]
     }
    ],
    "fel": [
@@ -521,6 +530,24 @@
      "replik": [
       "Fyran hamnade på sexans krok? Hos mig gick de i ordning."
      ]
+    },
+    {
+     "pastaende": "a:tappade",
+     "bevis": [
+      511
+     ],
+     "replik": [
+      "Hänger det där nere? Då har det flyttat på sig utan mig."
+     ]
+    },
+    {
+     "pastaende": "ovetande",
+     "bevis": [
+      152
+     ],
+     "replik": [
+      "”Efter i kväll.” Ja. Nu förstår jag vad han menade. Då trodde jag att han hade köpt en present."
+     ]
     }
    ],
    "fel": [
@@ -739,6 +766,33 @@
      "replik": [
       "Det ena har inget med det andra att göra. Jag rökte där man röker."
      ]
+    },
+    {
+     "pastaende": "rokte",
+     "bevis": [
+      503
+     ],
+     "replik": [
+      "Veven sitter i verkstaden. Jag stod på kajen. Så långa armar har jag inte."
+     ]
+    },
+    {
+     "pastaende": "a:ennyckel",
+     "bevis": [
+      453
+     ],
+     "replik": [
+      "Där står det inget om nycklar."
+     ]
+    },
+    {
+     "pastaende": "rokte",
+     "bevis": [
+      540
+     ],
+     "replik": [
+      "Repor i golvet. Fråga om dörrarna, inte om röken."
+     ]
     }
    ],
    "fel": [
@@ -805,7 +859,8 @@
      "svar": [
       "Nej, det hade jag kommit ihåg. Jag kommer ihåg alla vinsterna.",
       "Fyrtio kronor, det blev bullar. Nittiosex, det blev en hink. Trehundratolv, det blev räkor. Och tolv kronor en gång, dem har jag kvar.",
-      "Fem personer i fjorton år. Vi gick back drygt sjuttontusen. Jag trodde att Folke skojade."
+      "Fem personer i fjorton år. Vi gick back drygt sjuttontusen. Jag trodde att Folke skojade.",
+      "Och en advokat som arbetar på trettondagen klockan nio? Vad skulle det ha kostat?"
      ],
      "min": "lugn",
      "kraver": 532
@@ -908,6 +963,15 @@
      ],
      "replik": [
       "Det skramlar jämt i det huset. Rören, taket och Sixten. Jag hörde bara pianot."
+     ]
+    },
+    {
+     "pastaende": "papper",
+     "bevis": [
+      452
+     ],
+     "replik": [
+      "Under golvet? Kontoret ligger åt andra hållet. Jag hörde bara mig själv räkna."
      ]
     }
    ],
@@ -1128,6 +1192,15 @@
      "replik": [
       "Jag är inte med i talet. Jag har letat efter mig själv två gånger."
      ]
+    },
+    {
+     "pastaende": "lurad",
+     "bevis": [
+      214
+     ],
+     "replik": [
+      "En blåsa. Jag satt fyra meter bort och såg den inte. Det är jag som ska vara trollkarlen."
+     ]
     }
    ],
    "fel": [
@@ -1314,6 +1387,24 @@
      ],
      "replik": [
       "Repor i ett golv. Jag har spelat på värre."
+     ]
+    },
+    {
+     "pastaende": "a:scenen",
+     "bevis": [
+      532
+     ],
+     "replik": [
+      "Där har han skrivit in pausen. Den spelade jag. Man hör den inte så bra."
+     ]
+    },
+    {
+     "pastaende": "spelade",
+     "bevis": [
+      454
+     ],
+     "replik": [
+      "Sixten håller det han lovar. Det är hans enda ovana."
      ]
     }
    ],

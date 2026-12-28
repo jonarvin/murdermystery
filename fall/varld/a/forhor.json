@@ -289,6 +289,15 @@
      "replik": [
       "Det är Folkes tårta. Den stora biten är min. Något annat fick jag inte ut av det året."
      ]
+    },
+    {
+     "pastaende": "pension",
+     "bevis": [
+      155
+     ],
+     "replik": [
+      "Fyrahundratusen? Då hade jag velat ha en skylt med mitt namn."
+     ]
     }
    ],
    "fel": [
@@ -1109,6 +1118,15 @@
       "Levde? Men då var vi ju sju hela tiden.",
       "(Hon sätter på locket på kakburken och tar av det igen.)"
      ]
+    },
+    {
+     "pastaende": "borgen",
+     "bevis": [
+      155
+     ],
+     "replik": [
+      "Fyrahundratusen till taket. Jag skrev tack till ”Vännen” i programmet tre år i rad."
+     ]
     }
    ],
    "fel": [
@@ -1213,7 +1231,7 @@
     },
     {
      "id": "boken",
-     "fraga": "Vi visade dig en tom plats på en hylla. Vi sa aldrig att det var en bok.",
+     "fraga": "Du sa att någon hade lånat en bok. Vi visade dig bara en lucka på en hylla.",
      "svar": [
       "(Han ler. Det slutar lite för tidigt.)",
       "Det är en bokhylla.",

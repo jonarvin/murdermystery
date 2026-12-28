@@ -86,7 +86,7 @@
             "luckan": {
               "bild": "hyllan-2.webp",
               "alt": "Närbild av en hylla med en lucka mellan två pärmar.",
-              "text": "Mellan Ringar och Bollar är det tomt, lika brett som en tjock bok. Hyllan är dammig från gavel till gavel, utom där.",
+              "text": "Mellan Ringar och Bollar är det tomt, en handsbredd. Hyllan är dammig från gavel till gavel, utom där.",
               "beslag": 122
             }
           }
@@ -202,7 +202,7 @@
       "nr": 122,
       "namn": "Luckan i bokhyllan",
       "bild": "hyllan-2.webp",
-      "text": "En dammfri lucka mellan två pärmar i logen, lika bred som en tjock bok."
+      "text": "En dammfri lucka mellan två pärmar i logen, en handsbredd."
     },
     {
       "nr": 128,
