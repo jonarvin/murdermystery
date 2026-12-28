@@ -670,7 +670,7 @@
   {
    "person": "harriet",
    "rubrik": "Tredje förhöret",
-   "inled": "(Harriet Ekwall har hängt av sig kappan. Hon ser mindre ut utan den.)",
+   "inled": "(Harriet Ekwall har hängt av sig koftan. Hon ser mindre ut utan den.)",
    "min": "lugn",
    "amnen": [
     {
@@ -879,6 +879,16 @@
       "id": "takt",
       "text": "Pianot spelade medan det skramlade under golvet."
      }
+    },
+    {
+     "id": "bilderna",
+     "fraga": "Kan du visa att du var i logen hela tiden?",
+     "svar": [
+      "(Han lägger telefonen på bordet, för en gångs skull med skärmen uppåt.)",
+      "Elva bilder på sidor ur boken. Den första är från 21.18 och den sista från 21.32. Det är aldrig mer än två minuter emellan.",
+      "Jag tänkte radera dem. Men de blev så bra."
+     ],
+     "min": "spand"
     },
     {
      "id": "konsten",

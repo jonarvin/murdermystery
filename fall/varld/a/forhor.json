@@ -35,7 +35,7 @@
   {
    "person": "harriet",
    "rubrik": "Första förhöret",
-   "inled": "(Harriet Ekwall sätter sig utan att ta av sig kappan. Hon tittar på väggklockan och sedan på er.)",
+   "inled": "(Harriet Ekwall sätter sig utan att knäppa upp koftan. Hon tittar på väggklockan och sedan på er.)",
    "min": "lugn",
    "amnen": [
     {
@@ -123,7 +123,7 @@
      "fraga": "Verkstaden var låst. Vem kan ha ringt därifrån?",
      "svar": [
       "Bra fråga. Nyckeln låg i min väska.",
-      "(Hon knäpper översta knappen i kappan.)",
+      "(Hon knäpper översta knappen i koftan.)",
       "Jag är läkare. Jag är inte växeltelefonist."
      ],
      "min": "sluten",
