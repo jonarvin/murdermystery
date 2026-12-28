@@ -1,0 +1,220 @@
+{
+  "rum": [
+    {
+      "id": "logen",
+      "namn": "Logen",
+      "pano": "logen.webp",
+      "start": [
+        0,
+        -6
+      ],
+      "ljud": "",
+      "punkter": [
+        {
+          "id": "spegeln",
+          "namn": "Sminkspegeln",
+          "yaw": 0.0,
+          "pitch": -4.9,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "spegeln-1.webp",
+              "alt": "Ett sminkbord med en stor spegel och glödlampor runt ramen.",
+              "text": "Tretton lampor runt spegeln, tolv lyser. På bordet: puder, penslar, hög hatt, vita handskar, en kortlek och en halv kopp kaffe. I ramen sitter ett vykort, ett tidningsklipp och ett telegram från kusin Algot: ”Bryt ett ben stopp inte duvans stopp”.",
+              "val": [
+                {
+                  "text": "Läs tidningsklippet",
+                  "till": "klippet"
+                }
+              ]
+            },
+            "klippet": {
+              "bild": "spegeln-2.webp",
+              "alt": "Ett tidningsklipp instucket i en spegelram.",
+              "text": "Skeppsviks Allehanda, torsdag 29 oktober 2026: ”Femton år sedan: Vem vann 31 miljoner?” Raden är tryckt i en ruta: 3 8 14 19 22 27 35. Den drogs lördagen den 29 oktober 2011 och var inlämnad i Skeppsvik. Vinnaren har aldrig gett sig till känna.",
+              "beslag": 109
+            }
+          }
+        },
+        {
+          "id": "ladan",
+          "namn": "Lådan",
+          "yaw": 39.5,
+          "pitch": -15.8,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "ladan-1.webp",
+              "alt": "En svartlackerad låda med fyra ringar på framsidan.",
+              "text": "En svartlackerad låda med guldkant. På framsidan sitter fyra ringar, och på varje ring finns samma åtta bilder: ägg, fågel, eld, aska, måne, hand, öga och nyckel. På locket står det: ”Börja med ägget.” Locket går inte att rubba.",
+              "val": [
+                {
+                  "text": "Vrid på ringarna",
+                  "till": "ringarna"
+                }
+              ]
+            },
+            "ringarna": {
+              "bild": "ladan-1.webp",
+              "alt": "Lådans fyra ringar på nära håll.",
+              "text": "Ringarna går lätt. Någon har oljat dem.",
+              "apparat": "ladan",
+              "apparatGer": [
+                117
+              ]
+            }
+          }
+        },
+        {
+          "id": "hyllan",
+          "namn": "Bokhyllan",
+          "yaw": 90.6,
+          "pitch": -5.7,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "hyllan-1.webp",
+              "alt": "En bokhylla i ek med rader av svarta pärmar.",
+              "text": "Svarta pärmar med etiketter i prydlig handstil: Mynt, Kort I, Kort II, Silke, Rep, Rök, Kanin. På en hyllkant sitter en lapp: ”RÖR INTE”. I kartongerna under finns näsdukar, fjädrar och lösa skägg.",
+              "val": [
+                {
+                  "text": "Titta på hyllan med lappen",
+                  "till": "luckan"
+                }
+              ]
+            },
+            "luckan": {
+              "bild": "hyllan-2.webp",
+              "alt": "Närbild av en hylla med en lucka mellan två pärmar.",
+              "text": "Mellan Ringar och Bollar är det tomt, lika brett som en tjock bok. Hyllan är dammig från gavel till gavel, utom där.",
+              "beslag": 122
+            }
+          }
+        },
+        {
+          "id": "glasen",
+          "namn": "Champagnen",
+          "yaw": -69.8,
+          "pitch": -25.4,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "glasen-1.webp",
+              "alt": "Ett runt bord med duk, en flaska i ishink, höga skålar på fot och ett kort.",
+              "text": "En oöppnad flaska champagne i en ishink. Isen har smält. Sju glas, alla torra. Kortet är skrivet med bläck: ”Till er alla, när ni har lugnat er. F.”",
+              "beslag": 128
+            }
+          }
+        },
+        {
+          "id": "skjortan",
+          "namn": "Klädstången",
+          "yaw": -132.7,
+          "pitch": -9.8,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "skjortan-1.webp",
+              "alt": "En klädstång med scenkläder och en vit skjorta med en lapp.",
+              "text": "Frack, röd sammetskappa, blå scenrock och en brun kavaj. Längst ut hänger en nystruken vit skjorta. I en knapp sitter en lapp på ett snöre: ”efteråt”."
+            }
+          }
+        },
+        {
+          "id": "papperskorgen",
+          "namn": "Papperskorgen",
+          "yaw": -39.5,
+          "pitch": -37.0,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "papperskorgen-1.webp",
+              "alt": "En papperskorg av mässingstråd med rivet papper överst.",
+              "text": "Hopknycklade papper, och överst ett tjockt brev som någon har rivit i tolv bitar. En bit har landat bredvid. Man ser en mörkblå brevkant.",
+              "val": [
+                {
+                  "text": "Lägg ihop bitarna",
+                  "till": "brevet"
+                }
+              ]
+            },
+            "brevet": {
+              "bild": "papperskorgen-2.webp",
+              "alt": "Ett sönderrivet brev, hoplagt bit för bit.",
+              "text": "”Förköpsavtal.” Nordhotell får köpa Lilla Fenix före alla andra den dag huset byter ägare. Undertecknat V. Mirander, 3 december 2026. Längst ner står en bilaga: spa i salongen.",
+              "beslag": 133
+            }
+          }
+        },
+        {
+          "id": "buren",
+          "namn": "Buren",
+          "yaw": 132.0,
+          "pitch": -4.8,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "buren-1.webp",
+              "alt": "En vit duva på en pinne i en rund mässingsbur.",
+              "text": "En vit duva. På skylten står det Berit. Hon har vatten, frön och ren sand, och hon vänder ryggen till när man säger något om numret med hatten."
+            }
+          }
+        },
+        {
+          "id": "klockan",
+          "namn": "Väggklockan",
+          "yaw": 36.4,
+          "pitch": 12.1,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "klockan-1.webp",
+              "alt": "En rund väggklocka med teaterns namn på urtavlan.",
+              "text": "En väggklocka i mahogny med teaterns namn på urtavlan. Den går rätt. Den är nog ensam om det i huset."
+            }
+          }
+        }
+      ],
+      "dorrar": [
+        {
+          "namn": "Foajén",
+          "till": "foajen",
+          "yaw": 180.0,
+          "pitch": -13.0
+        }
+      ]
+    }
+  ],
+  "beslag": [
+    {
+      "nr": 109,
+      "namn": "Tidningsklippet",
+      "bild": "spegeln-2.webp",
+      "text": "Klipp ur Skeppsviks Allehanda, 29 oktober 2026: ”Femton år sedan: Vem vann 31 miljoner?” Raden: 3 8 14 19 22 27 35."
+    },
+    {
+      "nr": 117,
+      "namn": "Lappen i lådan",
+      "bild": "ladan-oppen.webp",
+      "text": "En handskriven lapp till Folke, undertecknad H. Den låg i den lackerade lådan i logen."
+    },
+    {
+      "nr": 122,
+      "namn": "Luckan i bokhyllan",
+      "bild": "hyllan-2.webp",
+      "text": "En dammfri lucka mellan två pärmar i logen, lika bred som en tjock bok."
+    },
+    {
+      "nr": 128,
+      "namn": "Sju glas",
+      "bild": "glasen-1.webp",
+      "text": "Champagne, sju glas och ett kort: ”Till er alla, när ni har lugnat er. F.”"
+    },
+    {
+      "nr": 133,
+      "namn": "Avtalet med Nordhotell",
+      "bild": "papperskorgen-2.webp",
+      "text": "Sönderrivet förköpsavtal om Lilla Fenix, undertecknat V. Mirander den 3 december 2026."
+    }
+  ]
+}

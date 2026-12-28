@@ -1,0 +1,53 @@
+{
+  "tillagg": {
+    "foajen": {
+      "punkter": [
+        {
+          "id": "garderoben",
+          "namn": "Garderoben",
+          "yaw": 105.0,
+          "pitch": -4.3,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "garderoben-1.webp",
+              "alt": "En öppen nisch med sju ytterplagg på en stång.",
+              "text": "Samma sju plagg på samma sju krokar: grå kappa, rutig jacka, svart rock, dunjacka med huva, päls, trenchcoat och blå ulster. Fickorna är genomgångna. Fodren är det inte.",
+              "val": [
+                {
+                  "text": "Känn på plaggen, ett i taget",
+                  "till": "rocken"
+                }
+              ]
+            },
+            "rocken": {
+              "bild": "garderoben-2.webp",
+              "alt": "En uppslagen svart rock med vinrött foder.",
+              "text": "I den svarta rocken är fodret uppsprättat en bit och hopträcklat igen med grov tråd. Där bakom ligger något hårt. Etiketten i nacken: L. Vidal.",
+              "val": [
+                {
+                  "text": "Sprätta upp sömmen",
+                  "till": "boken"
+                }
+              ]
+            },
+            "boken": {
+              "bild": "garderoben-3.webp",
+              "alt": "En tjock svart bok i ett uppsprättat foder.",
+              "text": "En tjock svart anteckningsbok med en guldfenix på pärmen. Handstilen är Folkes. På första sidan: ”Den som läser det här har redan förstört det för sig.”",
+              "beslag": 418
+            }
+          }
+        }
+      ]
+    }
+  },
+  "beslag": [
+    {
+      "nr": 418,
+      "namn": "Svarta boken",
+      "bild": "garderoben-3.webp",
+      "text": "Folkes svarta anteckningsbok. Den låg insydd i fodret på en rock märkt L. Vidal."
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+ "rum": [
+  {
+   "id": "spegelsalongen",
+   "namn": "Spegelsalongen",
+   "pano": "spegelsalongen.webp",
+   "start": [
+    0,
+    -8
+   ],
+   "ljud": "",
+   "punkter": [
+    {
+     "id": "pianot",
+     "namn": "Pianot",
+     "yaw": 0.0,
+     "pitch": -12.5,
+     "visas": "start",
+     "lagen": {
+      "start": {
+       "bild": "pianot-1.webp",
+       "alt": "Ett piano i valnöt mellan höga speglar",
+       "text": "Ett piano i valnöt från Löfmark & Son, Skeppsvik. Ovanför tangenterna sitter en skjutlucka i två delar. Den är stängd.",
+       "val": [
+        {
+         "text": "Skjut undan luckan",
+         "till": "luckan"
+        }
+       ]
+      },
+      "luckan": {
+       "bild": "pianot-2.webp",
+       "alt": "En öppen lucka i pianot med en pappersrulle mellan två spolar",
+       "text": "Bakom luckan sitter en pappersrulle full av små hål, spänd mellan två spolar. Slangar, en mässingslist och små spakar. Till höger om tangenterna finns en strömbrytare.",
+       "val": [
+        {
+         "text": "Gå närmare strömbrytaren",
+         "till": "spelar"
+        }
+       ]
+      },
+      "spelar": {
+       "bild": "pianot-3.webp",
+       "alt": "Pianots klaviatur rakt framifrån, med pappersrullen ovanför",
+       "text": "Strömbrytaren är av bakelit och står på av. Tangenterna ligger stilla.",
+       "apparat": "pianot",
+       "apparatGer": [
+        604
+       ]
+      }
+     }
+    },
+    {
+     "id": "rullarna",
+     "namn": "Hyllan med askar",
+     "yaw": 35.8,
+     "pitch": -8.4,
+     "visas": "start",
+     "lagen": {
+      "start": {
+       "bild": "rullarna-1.webp",
+       "alt": "En hylla med tjugofyra askar med etiketter",
+       "text": "En hylla med tjugofyra avlånga askar. Alla har etikett, de flesta har damm.",
+       "val": [
+        {
+         "text": "Läs etiketterna",
+         "till": "etiketterna"
+        }
+       ]
+      },
+      "etiketterna": {
+       "bild": "rullarna-2.webp",
+       "alt": "Närbild av askar med tryckta etiketter",
+       "text": "Pianorullar. ”Applåder, 2 min.”, ”Hambo i motvind”, ”Sorti med hatt”. På en ask står det: ”Mirandos vals, fullständig. Insp. G. Palm 1988. 19 min.”",
+       "val": [
+        {
+         "text": "Öppna ”Mirandos vals, fullständig”",
+         "till": "asken"
+        },
+        {
+         "text": "Öppna ”Okänd. Fin.”",
+         "till": "okand"
+        }
+       ]
+      },
+      "okand": {
+       "bild": "rullarna-5.webp",
+       "alt": "En öppen ask med en pappersrulle",
+       "text": "En pappersrulle, prydligt upprullad. Ingen har skrivit upp vad det är, bara vad de tyckte."
+      },
+      "asken": {
+       "bild": "rullarna-3.webp",
+       "alt": "En öppen ask med ett hopvikt papper på botten",
+       "text": "Ingen rulle. På botten ligger ett hopvikt papper.",
+       "val": [
+        {
+         "text": "Vik ut papperet",
+         "till": "sidan"
+        }
+       ]
+      },
+      "sidan": {
+       "bild": "rullarna-4.webp",
+       "alt": "En utvikt sida med fem handskrivna rader",
+       "text": "En utriven sida ur tipspärmen, 2011. v 41 Folke, 2 rätt, 0 kr. v 42 Harriet, 1 rätt, 0 kr. v 43 ”1 rätt. 0 kr. G.P. (för Sixten)”. v 44 Bodil, 3 rätt, 40 kr, bullar. v 45 ”Sixten (för Göran). 0 rätt. Älgen gick också fri.”",
+       "beslag": 611
+      }
+     }
+    },
+    {
+     "id": "spegeln-s",
+     "namn": "En spegel",
+     "yaw": 77.3,
+     "pitch": -2.6,
+     "visas": "start",
+     "lagen": {
+      "start": {
+       "bild": "spegeln-s-1.webp",
+       "alt": "En hög spegel i guldram",
+       "text": "En av speglarna, högre än en vuxen karl, i förgylld ram. Glaset är fläckigt i kanterna.",
+       "val": [
+        {
+         "text": "Tryck på ramen",
+         "till": "oppen"
+        }
+       ]
+      },
+      "oppen": {
+       "bild": "spegeln-s-2.webp",
+       "alt": "Spegeln står utsvängd och bakom den går en trappa ner",
+       "text": "Det klickar till och hela spegeln svänger ut. Bakom den går en trappa ner i mörkret. Det drar kallt om fötterna.",
+       "beslag": 618
+      }
+     }
+    },
+    {
+     "id": "pallen",
+     "namn": "Pianopallen",
+     "yaw": 9.6,
+     "pitch": -39.4,
+     "visas": "start",
+     "lagen": {
+      "start": {
+       "bild": "pallen-1.webp",
+       "alt": "En rund pianopall på en blå matta med rött sågspån",
+       "text": "En rund pianopall i grön sammet. I mattan runt den ligger rött sågspån, nertrampat i luggen.",
+       "beslag": 625
+      }
+     }
+    },
+    {
+     "id": "affisch-88",
+     "namn": "Affischen",
+     "yaw": -63.5,
+     "pitch": 0.3,
+     "visas": "start",
+     "lagen": {
+      "start": {
+       "bild": "affisch-88-1.webp",
+       "alt": "En inramad affisch med en halvt genomskinlig man vid ett piano",
+       "text": "”DEN OSYNLIGE PIANISTEN”, 1988. Göran Palm, då 29 år, sitter halvt genomskinlig vid ett piano. Under honom står det: ”Han spelar – och är borta – och spelar än!”",
+       "beslag": 632
+      }
+     }
+    },
+    {
+     "id": "glasen-s",
+     "namn": "Det lilla bordet",
+     "yaw": -33.5,
+     "pitch": -16.2,
+     "visas": "start",
+     "lagen": {
+      "start": {
+       "bild": "glasen-s-1.webp",
+       "alt": "Ett runt bord med en kaffekopp och två tomma glas",
+       "text": "En kaffekopp, nästan full, och två tomma vattenglas. Ingen använde underlägg."
+      }
+     }
+    },
+    {
+     "id": "stolarna",
+     "namn": "Stolarna",
+     "yaw": -135.0,
+     "pitch": -15.8,
+     "visas": "start",
+     "lagen": {
+      "start": {
+       "bild": "stolarna-1.webp",
+       "alt": "Förgyllda sammetsstolar under ett lakan",
+       "text": "Sammetsstolar under lakan. Sex under tyget och en som inte fick plats. Den vaktar de andra."
+      }
+     }
+    },
+    {
+     "id": "dorren-s",
+     "namn": "Dörren",
+     "yaw": -171.2,
+     "pitch": -2.5,
+     "visas": "start",
+     "lagen": {
+      "start": {
+       "bild": "dorren-s-1.webp",
+       "alt": "En ljus pardörr med en lös tejpremsa",
+       "text": "Pardörr till foajén. Remsan ”Undersöks senare. LB” hänger kvar i ena änden."
+      }
+     }
+    }
+   ],
+   "dorrar": [
+    {
+     "namn": "Foajén",
+     "till": "foajen",
+     "yaw": 180.0,
+     "pitch": -10.7
+    }
+   ]
+  }
+ ],
+ "beslag": [
+  {
+   "nr": 604,
+   "namn": "Pianot spelar själv",
+   "bild": "pianot-3.webp",
+   "text": "Pianot i Spegelsalongen har pappersrulle, spelmekanism och strömbrytare. Det spelar utan pianist."
+  },
+  {
+   "nr": 611,
+   "namn": "Sidan v 41–45",
+   "bild": "rullarna-4.webp",
+   "text": "Utriven sida ur tipspärmen 2011. v 43: ”1 rätt. 0 kr. G.P. (för Sixten)”. Den låg i asken till Mirandos vals, fullständig."
+  },
+  {
+   "nr": 618,
+   "namn": "Gången",
+   "bild": "spegeln-s-2.webp",
+   "text": "En spegel i Spegelsalongen är en dörr. Bakom den går en trappa ner."
+  },
+  {
+   "nr": 625,
+   "namn": "Rött sågspån i mattan",
+   "bild": "pallen-1.webp",
+   "text": "Rött sågspån på mattan runt pianopallen i Spegelsalongen."
+  },
+  {
+   "nr": 632,
+   "namn": "Affischen från 1988",
+   "bild": "affisch-88-1.webp",
+   "text": "”Den osynlige pianisten”, 1988, med Göran Palm, 29 år. ”Han spelar – och är borta – och spelar än!”"
+  }
+ ]
+}

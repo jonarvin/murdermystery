@@ -1,0 +1,237 @@
+{
+  "rum": [
+    {
+      "id": "foajen",
+      "namn": "Foajén",
+      "pano": "foajen.webp",
+      "start": [
+        0,
+        0
+      ],
+      "ljud": "",
+      "punkter": [
+        {
+          "id": "salongsdorrarna",
+          "namn": "Salongsdörrarna",
+          "yaw": 0.0,
+          "pitch": 1.7,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "salongsdorrarna-1.webp",
+              "alt": "Dubbeldörrar i rött läder mellan två sammetsdraperier.",
+              "text": "Dubbeldörrar klädda i rött läder, med mässingsknappar och runda fönster. Lädret är slitet i axelhöjd, efter drygt hundra års publik med händerna fulla. Innanför ligger salongen och scenen."
+            }
+          }
+        },
+        {
+          "id": "tablan",
+          "namn": "Nummertablån",
+          "yaw": 34.5,
+          "pitch": 5.5,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "tablan-1.webp",
+              "alt": "En träram med åtta namnskyltar och en lucka under varje.",
+              "text": "Nummertablån, en lucka för varje hustelefon i huset. Sju luckor är uppe: KASSAN, LOGEN, SCENEN, SPEGELSALONGEN, LASTKAJEN, PENTRYT och KONTORET. En är nere: VERKSTADEN.",
+              "beslag": 306
+            }
+          }
+        },
+        {
+          "id": "telefonen",
+          "namn": "Hustelefonen",
+          "yaw": 34.9,
+          "pitch": -5.8,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "telefonen-1.webp",
+              "alt": "En svart bakelittelefon med vev på en hylla, under en handskriven lapp.",
+              "text": "Hustelefonen, svart bakelit med vev. Den går bara inom huset. Lappen ovanför: ”Luckan visar vem som ringer. Nolla efter er. /Bodil” På blocket bredvid: glödlampor 40 W, kattsand, mer kaffe. Teatern har ingen katt. Den har en duva."
+            }
+          }
+        },
+        {
+          "id": "tavlan",
+          "namn": "Tavlorna",
+          "yaw": 56.0,
+          "pitch": 1.6,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "tavlan-1.webp",
+              "alt": "Ett inramat foto i mörk träram.",
+              "text": "Ett inramat foto i mörk träram. Till höger hänger en ritning av fasaden från 1911 och en gammal biljett: rad 7, plats 12, två kronor, garderob ingår.",
+              "val": [
+                {
+                  "text": "Titta närmare på fotot",
+                  "till": "foto"
+                }
+              ]
+            },
+            "foto": {
+              "bild": "fotot.webp",
+              "alt": "Foto av fem vänner runt en tårta, med en griffeltavla.",
+              "text": "Bodil, Sixten, Folke, Göran och Harriet bakom en tårta med två ljus. Bredvid tårtan står en griffeltavla: 3 8 14 19 22 27 35. Under fotot har någon skrivit ”Folke 61 år”.",
+              "beslag": 312
+            }
+          }
+        },
+        {
+          "id": "affischen",
+          "namn": "Affischen",
+          "yaw": 78.5,
+          "pitch": 3.0,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "affischen-1.webp",
+              "alt": "En inramad affisch med en trollkarl som håller upp fyra kort.",
+              "text": "”Lilla Fenix presenterar: Mirando. Kortkonst, duvor och eld.” Affischen är från 1979. Glaset är nyputsat, ramen är det inte.",
+              "val": [
+                {
+                  "text": "Titta närmare på affischen",
+                  "till": "nara"
+                }
+              ]
+            },
+            "nara": {
+              "bild": "affischen-2.webp",
+              "alt": "Närbild av trollkarlens hand med fyra kort.",
+              "text": "Mirando vid 28, med svart mustasch och vit näsduk. Han håller fyra kort mot publiken: spader ess, hjärter sju, ruter kung och hjärter tre. Två veck går tvärs över affischen. Den har legat hopvikt i en låda i några år."
+            }
+          }
+        },
+        {
+          "id": "garderoben",
+          "namn": "Garderoben",
+          "yaw": 105.0,
+          "pitch": -4.3,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "garderoben-1.webp",
+              "alt": "En öppen nisch med sju ytterplagg på en stång.",
+              "text": "Sju krokar, sju ytterplagg: grå kappa, rutig jacka, svart rock, dunjacka med huva, päls, trenchcoat och en blå ulster med halsduk. Under dem står stövlar och lågskor i par. Fickorna är genomgångna: halstabletter, vantar, en tändsticksask och ett kvitto på lampolja."
+            }
+          }
+        },
+        {
+          "id": "kaffet",
+          "namn": "Kaffebordet",
+          "yaw": 180.0,
+          "pitch": -22.4,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "kaffet-1.webp",
+              "alt": "Ett soffbord med fem kaffekoppar, en röd kanna och ett fat bakelser.",
+              "text": "Fem koppar. Fyra är urdruckna så när som på en slurk. Den femte är full, och kaffet har fått skinn. På fatet ligger sju semlor. Ingen är uppäten, och grädden har börjat luta."
+            }
+          }
+        },
+        {
+          "id": "kassan",
+          "namn": "Kassan",
+          "yaw": -106.0,
+          "pitch": -5.3,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "kassan-1.webp",
+              "alt": "En kassalucka med mässingsgaller, grön lampa och ett grönt kassaskrin.",
+              "text": "Kassaluckan: mässingsgaller, biljettrulle, räknemaskin och en grön lampa som har fått stå tänd. Mitt på disken står kassaskrinet, märkt ”Växel”. Det sticker fram papper under det.",
+              "val": [
+                {
+                  "text": "Lyft på kassaskrinet",
+                  "till": "under"
+                }
+              ]
+            },
+            "under": {
+              "bild": "kassan-2.webp",
+              "alt": "Tre röda påminnelser bredvid varandra på en grön disk.",
+              "text": "Tre röda påminnelser. Skeppsviks Elverk, 22 760 kr. Hamnbolaget Värme, 18 450 kr. Östkustens Försäkring, 9 875 kr. Alla tre är ställda till Lilla Fenix, Hamngatan 8.",
+              "beslag": 325
+            }
+          }
+        },
+        {
+          "id": "montern",
+          "namn": "Montern",
+          "yaw": -72.5,
+          "pitch": -7.5,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "montern-1.webp",
+              "alt": "En glasmonter med en fjäder av guldtråd och ett äggformat programblad.",
+              "text": "En fenixfjäder av guldtråd och ett programblad från invigningen 1911, format som ett ägg. Kvällen bjöd på trollerier, sång och dressyr av gäss. På väggen bakom sitter en mässingsskylt.",
+              "val": [
+                {
+                  "text": "Läs skylten på väggen",
+                  "till": "skylten"
+                }
+              ]
+            },
+            "skylten": {
+              "bild": "montern-2.webp",
+              "alt": "En mässingsskylt på tapeten.",
+              "text": "”Taket 2013. En gåva från en vän av teatern. 400 000 kr.” Fyra skruvar, inget namn."
+            }
+          }
+        },
+        {
+          "id": "spegeldorren",
+          "namn": "Dörren till Spegelsalongen",
+          "yaw": -41.0,
+          "pitch": -4.0,
+          "visas": "start",
+          "lagen": {
+            "start": {
+              "bild": "spegeldorren-1.webp",
+              "alt": "En dörr med spegel, förseglad med två remsor tejp och en lapp.",
+              "text": "Dörren till Spegelsalongen. Två remsor förseglingstejp och en lapp: ”Undersöks senare. LB” I dörrspegeln ser man foajén bakom sig, och den ser tröttare ut från det hållet."
+            }
+          }
+        }
+      ],
+      "dorrar": [
+        {
+          "namn": "Scenen",
+          "till": "scenen",
+          "yaw": 0.0,
+          "pitch": -14.2
+        },
+        {
+          "namn": "Logen",
+          "till": "logen",
+          "yaw": 138.0,
+          "pitch": -7.8
+        }
+      ]
+    }
+  ],
+  "beslag": [
+    {
+      "nr": 306,
+      "namn": "Nummertablån",
+      "bild": "tablan-1.webp",
+      "text": "Tablån i foajén. Luckan för VERKSTADEN är nere, de andra sju är uppe."
+    },
+    {
+      "nr": 312,
+      "namn": "Fotot med griffeltavlan",
+      "bild": "fotot.webp",
+      "text": "Fem vänner runt en tårta och en griffeltavla med 3 8 14 19 22 27 35. ”Folke 61 år”."
+    },
+    {
+      "nr": 325,
+      "namn": "Obetalda räkningar",
+      "bild": "kassan-2.webp",
+      "text": "Tre röda påminnelser till Lilla Fenix. De låg under kassaskrinet."
+    }
+  ]
+}
