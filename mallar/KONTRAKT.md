@@ -60,7 +60,7 @@ Innehållet ligger i `fall/varld/<kuvert-id>/*.json` (alla filer i mappen slås 
 - Ett beslag som står på en handling har `"handling": true` och numret utskrivet i texten.
 - Ett läge med apparat skriver `apparatGer: [nr]` och `apparatTill: "läge"` för det apparaten kan ge, så att kontrollen kan räkna med det.
 - `min`: `lugn`, `spand`, `sluten` eller `bruten`. Bilderna heter `fall/art/min-<person>-<min>.html`, 900x1100, och ligger i `forhor/bild/` i det byggda spelet. Repliker inom parentes visas som regi.
-- `kraver` (beslagsnummer) och `efter` (id på ett genombrott) styr när ett ämne syns. `nastan` är bevis som ger ett eget svar men inget genombrott och kostar inget tålamod.
+- `kraver` (beslagsnummer) och `efter` (id på ett genombrott) styr när ett ämne syns. `nastan` är bevis som ger ett eget svar men inget genombrott och kostar inget tålamod. Ge varje rimligt bevis ett sådant svar, annars känns pausen orättvis. En senare omgång kan svara på ett äldre påstående med `"pastaende": "a:hemma"`. Då ligger svaret kvar bakom rätt kuvert.
 - `apparat` är en egen interaktiv sak. `fall/site/plats/apparater.js` definierar `APPARATER.<namn> = (el, api) => { … }`. `api.las(id, kod)` låser upp en del ur `lasta`, `api.beslag(nr)` registrerar, `api.ga(lage)` byter läge, `api.spara(k, v)` och `api.hamta(k)` minns mellan besök. Returnera gärna en städfunktion.
 - `npm run kontroll` spelar igenom grafen: alla beslag, ämnen och genombrott måste gå att nå i sin del.
 
