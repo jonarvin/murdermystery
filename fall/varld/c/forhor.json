@@ -106,7 +106,7 @@
      "id": "elva",
      "fraga": "Elva sekunder. Hur gjorde ni?",
      "svar": [
-      "Jag spelade, och så spelade jag inte, och ingen hörde skillnaden.",
+      "Den som satt på pallen när ljuset blinkade var Folkes rock på en hängare. Jag hade gått för länge sedan.",
       "Folk går inte och tittar till en pianist så länge det låter.",
       "(Han hör vad han säger.)",
       "Det var 1988. Sixten smorde gångjärnen och Folke tog applåderna."
@@ -125,6 +125,17 @@
      ],
      "min": "bruten",
      "efter": "goran-c-sidan"
+    },
+    {
+     "id": "arende",
+     "efter": "goran-c-mattan",
+     "fraga": "Vad skulle du göra i verkstaden?",
+     "svar": [
+      "Hämta något. Det var inte bråttom. Folke var ju död.",
+      "(Han hör att han har sagt det högt.)",
+      "Det trodde vi allihop, menar jag."
+     ],
+     "min": "bruten"
     }
    ],
    "brott": [
@@ -382,6 +393,17 @@
       "Jag sa att jag spelade. Hur länge sa jag inte.",
       "(Fråga honom om musiken en gång till.)"
      ]
+    },
+    {
+     "pastaende": "b:spelade",
+     "bevis": [
+      638
+     ],
+     "replik": [
+      "Mellandelen, ja. Den är struken.",
+      "(Han ser på sin vänstra hand.)",
+      "(Fråga honom om musiken en gång till.)"
+     ]
     }
    ],
    "fel": [
@@ -442,6 +464,16 @@
       "id": "kajen",
       "text": "Jag gick inte från lastkajen förrän halv tio."
      }
+    },
+    {
+     "id": "kladdigt",
+     "fraga": "Fyran hängde kladdig på sexans krok, och någon hade strött över en fläck. Var det du?",
+     "svar": [
+      "Man torkar av ett svärd innan man hänger upp det. Det kan ett barn.",
+      "Och man sopar innan man strör.",
+      "(Han är upprörd nu. Han ber om en kvast.)"
+     ],
+     "min": "spand"
     },
     {
      "id": "gangen",
@@ -745,6 +777,16 @@
      "min": "bruten"
     },
     {
+     "id": "soffan",
+     "fraga": "Såg du någon i foajén medan du talade med Boije?",
+     "svar": [
+      "Harriet. Hon satt i soffan hela samtalet och höll i väskan med båda händerna. Vi såg på varandra.",
+      "Hon måste ha hört vartenda ord. Hon har inte sagt något om det.",
+      "Efter halv tio stod vi i fönstret och tittade efter blåljus, Leo, Sixten och jag. Då sa Harriet att hon skulle tvätta händerna."
+     ],
+     "min": "lugn"
+    },
+    {
      "id": "raden",
      "fraga": "Din pappas tipslag vann trettioen miljoner 2011.",
      "svar": [
@@ -913,10 +955,21 @@
      "svar": [
       "Pianot. Tangenterna gick upp och ner, så fint. Det var till och med svårt att räkna dem.",
       "(Hon tittar på sina egna händer.)",
-      "Händer? Nej. Några händer såg jag inte. Det var en smal springa.",
+      "Händer? Nej. Några händer såg jag inte, och pallen skymdes av dörren. Det var en smal springa.",
       "Jag skrev upp honom ändå. Man räknar ju med att det sitter händer på."
      ],
      "min": "bruten"
+    },
+    {
+     "id": "skjortan",
+     "fraga": "Du kom med kaffe till Göran 21.35. Lade du märke till något?",
+     "svar": [
+      "Han hade knäppt kavajen. Det gör han aldrig vid pianot. Han säger att det stramar i andra satsen.",
+      "Och på torsdagen mötte jag honom utanför kemtvätten, fem över åtta. Skjortan. ”Rödvin”, sa han.",
+      "(Hon bläddrar i sitt block, fast hon redan vet.)",
+      "Det var jag som köpte in drycken. Det fanns inget rödvin."
+     ],
+     "min": "spand"
     },
     {
      "id": "banken",

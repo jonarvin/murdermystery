@@ -49,7 +49,7 @@
    "nr": 455,
    "namn": "Uppsagt",
    "bild": "min-vendela-bruten",
-   "text": "Vendela Mirander ringde Henning Boije för att säga upp avtalet med Nordhotell. Under hela samtalet, 21.21–21.27, såg hon Harriet Ekwall sitta i soffan i foajén."
+   "text": "Vendela Mirander ringde Henning Boije klockan 21.21 för att säga upp avtalet med Nordhotell. Samtalet varade i sex minuter."
   },
   {
    "nr": 456,
@@ -110,9 +110,9 @@
      "id": "andra",
      "fraga": "Vad såg du från soffan?",
      "svar": [
-      "Bodil bar koppar. Vendela stod i garderoben och talade i telefon. Sixten gick för att röka.",
+      "Bodil bar koppar. Vendela gick ut och in. Sixten gick för att röka.",
       "Leo försvann och höll sig för magen. Dåligt spelat, tyckte jag. Men vem är jag att säga något.",
-      "Och Göran spelade. Det var det enda på hela kvällen som lät som det skulle."
+      "Och Göran spelade. Det var skönt att någon gjorde något."
      ],
      "min": "lugn"
     },
@@ -207,9 +207,7 @@
       455
      ],
      "replik": [
-      "Har Vendela sagt det?",
-      "(Hon andas ut.)",
-      "Hälsa henne det."
+      "Jaså, det var hotellet. Jag trodde att hon gjorde slut med någon."
      ]
     },
     {
@@ -218,7 +216,7 @@
       442
      ],
      "replik": [
-      "Hon talade i telefon. Med vem hörde jag inte. Hon såg ut som när man lämnar tillbaka något i en butik."
+      "Hon talade i telefon. Med vem hörde jag inte."
      ]
     },
     {
@@ -275,6 +273,24 @@
      ],
      "replik": [
       "Trettioen miljoner delat på fem. Då hade jag haft en egen lägenhet på Madeira."
+     ]
+    },
+    {
+     "pastaende": "vaskan",
+     "bevis": [
+      451
+     ],
+     "replik": [
+      "Jag har haft dem. Jag använde en av dem. Det har jag sagt nu."
+     ]
+    },
+    {
+     "pastaende": "a:nycklar",
+     "bevis": [
+      451
+     ],
+     "replik": [
+      "Ingen annan, sa jag. Det var jag. Det är ju det som är det tråkiga."
      ]
     }
    ],
@@ -382,7 +398,7 @@
       "(Hon följer raden med fingret.)",
       "Nej. Henning Boije är ingen kollega. Han är Nordhotell.",
       "Jag ringde för att säga upp avtalet. Sex minuter. Han sa ”synergi” i fyra av dem.",
-      "Harriet satt i soffan hela samtalet. Vi såg på varandra. Hon måste ha hört vartenda ord, men hon har inte sagt något om det."
+      "Man hör det mesta i den foajén, så hela sällskapet vet nog. Ingen har sagt något om det."
      ],
      "min": "bruten",
      "ger": 455
@@ -487,6 +503,24 @@
       "(Hon vänder bilden upp och ner.)",
       "Då är det inte samma svärd som ni hittade."
      ]
+    },
+    {
+     "pastaende": "fyran",
+     "bevis": [
+      443
+     ],
+     "replik": [
+      "Där ligger den. Leos bild och jag är överens. Det händer inte ofta."
+     ]
+    },
+    {
+     "pastaende": "a:ordning",
+     "bevis": [
+      511
+     ],
+     "replik": [
+      "Fyran hamnade på sexans krok? Hos mig gick de i ordning."
+     ]
     }
    ],
    "fel": [
@@ -539,8 +573,8 @@
      "fraga": "Du sa att hissen var ur bruk. Det sitter en vev på väggen.",
      "svar": [
       "Ur bruk betyder att ingen får använda den. Det betyder inte att den är trasig. Jag har inget som är trasigt.",
-      "Ner går den själv. Upp får man veva, och det gör man nerifrån. Det står på skylten.",
-      "Den skramlar. Det ska den göra. Då hör man att den går."
+      "Ner går den själv, tyst som en katt. Upp får man veva, och det gör man nerifrån. Det står på skylten.",
+      "Då skramlar den. Det ska den göra. Då hör man att den går."
      ],
      "min": "spand",
      "kraver": 503
@@ -550,8 +584,8 @@
      "fraga": "Ditt svärd nummer fyra hänger på sexans krok.",
      "svar": [
       "Det har de sagt. Jag sov inte i natt.",
-      "Kladdigt är det också. Man torkar av ett svärd innan man hänger upp det. Det kan ett barn.",
-      "Den som gjorde det där hade bråttom."
+      "(Han tittar på sina händer.)",
+      "Jag har inget svar på det. Skriv det."
      ],
      "min": "spand",
      "kraver": 511
@@ -563,7 +597,7 @@
       "Det är till manegenumret. ”Kan man inte bara färga det”, sa Folke.",
       "Jag färgar det i verkstaden och där stannar det. Kommer det upp i huset får jag höra det av Bodil.",
       "(Han tittar på bilden av golvet.)",
-      "Och man sopar innan man strör. Det där har inte jag gjort."
+      "Ni får fråga den som strödde."
      ],
      "min": "lugn",
      "kraver": 519
@@ -647,7 +681,7 @@
       511
      ],
      "replik": [
-      "Hade jag hängt upp det hade det hängt rätt."
+      "Där ska det inte hänga. Mer vet jag inte."
      ]
     },
     {
@@ -686,6 +720,24 @@
      ],
      "replik": [
       "Där står det igen. Den säger mig ingenting nu heller."
+     ]
+    },
+    {
+     "pastaende": "rokte",
+     "bevis": [
+      452
+     ],
+     "replik": [
+      "Tjugosex över nio? Då rökte jag. Fråga cigaretten."
+     ]
+    },
+    {
+     "pastaende": "rokte",
+     "bevis": [
+      454
+     ],
+     "replik": [
+      "Det ena har inget med det andra att göra. Jag rökte där man röker."
      ]
     }
    ],
@@ -727,7 +779,7 @@
      "svar": [
       "Harriet rörde inte sitt. Vendela tog tre sockerbitar, och hon dricker det svart annars.",
       "Leo kom tillbaka alldeles grön, och Sixten luktade rök och snö.",
-      "Göran satt kvar inne vid pianot. Han ville hellre ha vatten.",
+      "Göran satt kvar inne vid pianot. Han sa tack, och det gör han alltid.",
       "Det tar på alla olika. Själv diskade jag sådant som var rent."
      ],
      "min": "lugn"
@@ -971,7 +1023,7 @@
       "Jag var i logen. Från sjutton över nio till tre över halv tio. Jag tog den. Jag sprättade upp min egen rock.",
       "Men det var någon mer där. Inte i logen. Under.",
       "Det skramlade under golvet. Som ett ankarspel. Klockan på väggen var tjugosex minuter över nio.",
-      "Jag trodde att det var han."
+      "Jag tänkte att det var teatern som sörjde. Skriv inte det."
      ],
      "min": "bruten",
      "ger": 452
@@ -1058,6 +1110,24 @@
       "Det står inte i boken. Jag har letat. Nittiotvå nummer, men inte det här.",
       "(Han låter nästan stolt.)"
      ]
+    },
+    {
+     "pastaende": "a:svarden",
+     "bevis": [
+      443
+     ],
+     "replik": [
+      "Jag fotograferade det. Man får titta med telefonen."
+     ]
+    },
+    {
+     "pastaende": "a:bjuden",
+     "bevis": [
+      532
+     ],
+     "replik": [
+      "Jag är inte med i talet. Jag har letat efter mig själv två gånger."
+     ]
     }
    ],
    "fel": [
@@ -1106,7 +1176,7 @@
      "fraga": "Träffade du någon under tiden?",
      "svar": [
       "Bodil kom med kaffe när jag hade slutat. Hon hade med sig en servett också, och den gällde inte kaffet.",
-      "Annars ingen. En pianist sitter med ryggen mot folk. Det är hela tjusningen med yrket."
+      "Annars ingen. När man spelar ser man bara tangenter. Det är hela tjusningen med yrket."
      ],
      "min": "lugn"
     },

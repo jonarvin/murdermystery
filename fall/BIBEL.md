@@ -328,3 +328,8 @@ Folke: Dancing Script. Harriet: Homemade Apple. Sixten: Permanent Marker. Bodil:
 - Sticket: Folke hade börjat gå, hörde svärdet lyftas ner och vände sig om. Göran knäppte kavajen över skjortan. Sidan 611 skulle han elda upp senare, men rummet blev förseglat.
 - Vendela hörde mellandelen när hon var tillbaka i soffan, från ca 21.27.
 - Nycklarna räckte Harriet till patrullen 21.52.
+- Gången luktar bara snö (spår mot Sixten). Igenmurad gren mot kajen, det drar mellan stenarna.
+- Att Harriet och Vendela såg varandra 21.21–21.27 kommer först i C (Vendela, C04). 455 handlar i B bara om avtalet.
+- Sixtens "man torkar av ett svärd" och "man sopar innan man strör" kommer först i C.
+- Skjortan och den knäppta kavajen berättar Bodil om i C. C04 nämner dem inte.
+- Hissen är tyst ner och skramlar upp. Göran trodde att Folke var död när han gick ner.

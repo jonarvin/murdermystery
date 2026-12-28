@@ -34,7 +34,7 @@
             "boken": {
               "bild": "garderoben-3.webp",
               "alt": "En tjock svart bok i ett uppsprättat foder.",
-              "text": "En tjock svart anteckningsbok med en guldfenix på pärmen. Handstilen är Folkes. På första sidan: ”Den som läser det här har redan förstört det för sig.”",
+              "text": "En tjock svart anteckningsbok med en guldfenix på pärmen. Handstilen är Folkes. På första sidan: ”Den som läser det här har redan förstört det för sig.” Längst in vid ryggen har någon skurit bort ett blad.",
               "beslag": 418
             }
           }
@@ -47,7 +47,7 @@
       "nr": 418,
       "namn": "Svarta boken",
       "bild": "garderoben-3.webp",
-      "text": "Folkes svarta anteckningsbok. Den låg insydd i fodret på en rock märkt L. Vidal."
+      "text": "Folkes svarta anteckningsbok. Den låg insydd i fodret på en rock märkt L. Vidal. Ett blad är bortskuret."
     }
   ]
 }
